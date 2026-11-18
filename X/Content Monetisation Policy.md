@@ -9,8 +9,7 @@ In addition, if you earn money or currency from \>x< via any of our creator mone
 
 If you advertise on \>x<, you must also follow [\>x<’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and if you are a publisher participating in \>x<’s Amplify Program, you must also comply with [\>x<’s Amplify Pre-Roll Guidelines](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) and [Content Monetization Policies.](https://help.x.com/en/rules-and-policies/content-monetization-policy)
 
-Eligibility Standards
----------------------
+##### Eligibility Standards
 
 Creators who monetize on \>x< must meet the following requirements:
 
@@ -33,8 +32,7 @@ Creators who monetize on \>x< must meet the following requirements:
     *   Have posted posts in the past 30 days.
     *   Comply with the [Subscriptions Creator Terms](https://legal.x.com/en/subscriptions-creator-terms.html).
 
-Conduct Standards
------------------
+##### Conduct Standards
 
 Creators participating in \>x<’s monetization products are prohibited from engaging in the following activity:
 
@@ -48,17 +46,15 @@ Creators participating in \>x<’s monetization products are prohibited from eng
 *   **Videos depicting armed conflict:** For any AI generated content depicting armed conflict, you must add a clear disclosure that it is AI generated. Additionally, you must also label realistic video game depictions of armed conflict as a synthetic video. You may not attempt to mislead people about the origin of any depictions of armed conflict, including by claiming they are from a different armed conflict or a different time period. We may adjust our policy as the armed conflict situation evolves.
 *   **Local law:** You are responsible for complying with applicable local laws and regulations while earning revenue on \>x<.
 
-Content Standards
------------------
+##### Content Standards
 
 All content on \>x< must comply with the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
-Prohibited Content
-------------------
+##### Prohibited Content
 
 The following content categories are not eligible for monetization:
 
-### 1\. Deceptive & Illegal Activity
+###### 1\. Deceptive & Illegal Activity
 
 Content that features illegal content, products and services. Please also refer to the \>x< Rules: [Illegal or certain regulated goods or services Policy](https://help.x.com/en/rules-and-policies/illegal-regulated-behaviors.html).
 
@@ -73,12 +69,11 @@ This includes:
 *   Spam, misleading content or online piracy
 *   Promotion or sale of products derived from endangered species
 
-Restricted Content
-------------------
+##### Restricted Content
 
 The following restricted categories may face restricted monetization:
 
-### 1\. Adult or Sexual Content
+###### 1\. Adult or Sexual Content
 
 Content that features overly suggestive or sexually provocative activity, pornography, nudity or implied sexual acts.
 
@@ -91,7 +86,7 @@ This includes:
 *   Adult sites and services such as erotica, pornography, etc.
 *   Sexually explicit accessories and clothing
 
-### 2\. Graphic, Objectionable and Violent Content
+###### 2\. Graphic, Objectionable and Violent Content
 
 Content that features crimes, excessively violent, or shocking content real or fictional.
 
@@ -104,7 +99,7 @@ This includes:
 *   Criminal activity
 *   Harmful acts to individuals or animals
 
-### 3\. Hate or Extremist Content
+###### 3\. Hate or Extremist Content
 
 Content that depicts or portrays hateful activity, harasses, shames, or insults an individual or group on the basis of race, ethnicity, gender, sexual orientation, gender identity, age, ability, nationality, religion, caste, victims and survivors of violent acts and their kin, immigration status or serious disease sufferers.
 
@@ -113,7 +108,7 @@ This includes:
 *   Language with intent to demean, degrade, threaten, or intimate an individual or group belonging to a protected class.
 *   Content promoting, glorifying, or any way affiliated with organizations, groups or individuals who promote hate, extremist or terrorist content.
 
-### 4\. Sensitive Content
+###### 4\. Sensitive Content
 
 Content relating to tragedy, conflict, mass violence, or exploitation of controversial political or social issues.
 
@@ -125,7 +120,7 @@ This includes:
 *   War and armed conflict
 *   Debatable social issues
 
-### 5\. Strong Language
+###### 5\. Strong Language
 
 Content that contains the use of explicit, derogatory, or vulgar language in spoken, written, censored or other forms of representation.
 
@@ -136,16 +131,15 @@ This includes:
 *   Offensive remarks
 *   Crude gestures
 
-Enforcement Philosophy
-----------------------
+##### Enforcement Philosophy
 
 All creators monetizing content on \>x< must comply with the requirements described and referenced on this page. Should you violate any one of these requirements, act in a manner directly counter to \>x<’s purpose or principles, or otherwise act in a way we deem potentially harmful to \>x< or its customers, we may take some or all of the enforcement actions outlined below.
 
-### Eligibility requirement enforcement
+###### Eligibility requirement enforcement
 
 If you do not meet eligibility requirements, you will not be able to participate in \>x<’s content monetization programs. If you are initially accepted but later \>x< finds that you do not meet eligibility requirements, we may pause or revoke your ability to participate.
 
-### Conduct and content requirement enforcement
+###### Conduct and content requirement enforcement
 
 If you violate the requirements described and referenced on this page, and depending on context, severity, and history of violative behavior, we may:
 
@@ -156,7 +150,7 @@ If you violate the requirements described and referenced on this page, and depen
 *   Hide violating content while it is awaiting removal.
 *   Pause or permanently revoke your access to \>x<.
 
-### If your account is compromised
+###### If your account is compromised
 
 If we detect that your account may be compromised, we will disable monetization features temporarily until your account is restored.
 
