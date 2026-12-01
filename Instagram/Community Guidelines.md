@@ -1845,7 +1845,7 @@ Content that depicts real or non-real child nudity where nudity is defined as:
 
 **Non-sexual child abuse**
 
-Videos or photos that depict real or non-real non-sexual child abuse regardless of sharing intent, unless the imagery is from real-world art, cartoons, movies or video games
+Videos or photos that depict real or non-real non-sexual child abuse regardless of sharing intent, unless the imagery is from real-world art and widely recognized, professionally produced , cartoons, movies, tv shows or video games
 
 Content that praises, supports, promotes, advocates for, provides instructions for or encourages participation in non-sexual child abuse
 
