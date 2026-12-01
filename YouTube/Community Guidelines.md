@@ -722,9 +722,10 @@ This Community Guidelines policy applies to videos, video descriptions, comments
 
 #### Don't post the following content:
 
-*   Content promoting or glorifying suicide, self-harm, or eating disorders
-*   Instructions on how to die by suicide, engage in self-harm, or engage in eating disorders (including how to conceal them)
+*   Content promoting or glorifying suicide, self-harm, eating disorders, or eating behaviors with serious risk of egregious harm.
+*   Instructions on how to die by suicide, engage in self-harm, or engage in eating disorders or dangerous weight loss practices (including how to conceal them)
 *   Content related to suicide, self-harm, or eating disorders that is targeted at minors
+*   Content depicting dangerous weight loss practices such as severe and prolonged calorie deprivation
 *   Graphic images of self-harm
 *   Visuals of bodies of suicide victims unless blurred or covered so they are fully obscured
 *   Videos showing the lead-up to a suicide, or suicide attempts and suicide rescue footage without [sufficient context](https://support.google.com/youtube/answer/6345162)
