@@ -15,8 +15,7 @@ Cookies and similar technologies like pixels and local storage provide you with 
 *   Rate how our services perform and identify bugs and other quality issues.
 *   Gather data used to operate our business — from measuring our audience size to enforcing the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
-What are cookies, pixels, and local storage?
---------------------------------------------
+##### What are cookies, pixels, and local storage?
 
 **Cookies** are small files placed on your computer as you browse the web or use a web-enabled app. We use cookies to operate our services, discover how people use our services, understand how to make them work better and more. See above for more examples of how we use cookies.
 
@@ -24,8 +23,7 @@ What are cookies, pixels, and local storage?
 
 We use **local storage** to save data on your computer or mobile device. We use data from local storage to turn on web navigation, maintain video player preferences, customize what we show you based on your past interactions with our services, remember your preferences, and measure ad effectiveness. We may also use local storage on other websites, where necessary to provide you certain features, to obtain information about your visits to those sites.
 
-Why do our services use these technologies?
--------------------------------------------
+##### Why do our services use these technologies?
 
 Cookies, pixels, and local storage work to operate and support our business, and to help provide you with an improved experience. They're used across the following categories:
 
@@ -88,13 +86,11 @@ Keep in mind, if you ever log in to \>x< with your device, we associate and will
 
 To see more about the devices and web browsers associated with your \>x< account, take a look at [Your \>x< Data](https://x.com/your_twitter_data) when you're logged in **and** when you're logged out of your account.
 
-Where are these technologies used?
-----------------------------------
+##### Where are these technologies used?
 
 We (along with third parties) use these technologies on \>x< services, which includes our websites, applications, and services and on other websites, applications, and services that have integrated \>x< services, including third-party properties that incorporate our advertising technology. This includes our ad partners’ websites and sites that use our embeds, including embedded timelines. Third parties may also use these technologies, for example, when you click on links from \>x< services, view or interact with third-party content in \>x< services, or visit third-party websites that incorporate our advertising technology.
 
-What are my privacy options?
-----------------------------
+##### What are my privacy options?
 
 We're committed to giving you meaningful privacy options to control or limit how we, our partners, and other third-parties use cookies and cookie-related data:
 
@@ -119,8 +115,7 @@ You will always see ads on \>x< based on your \>x< activity. There are a variety
 *   **Cookie settings through web browsers**  
     Most browsers will request your permission to use cookies. Note that if you turn off cookies entirely, \>x< services may not work correctly or you might have trouble logging into x.com.
 
-More privacy options
---------------------
+##### More privacy options
 
 Along with [optout.aboutads.info](https://optout.aboutads.info/?c=2&lang=EN), you can read more about opting out of interest-based ads at [networkadvertising.org/choices](https://optout.networkadvertising.org/?c=1). Lastly, you can opt-out of interest-based Google ads using [Google's Ads Settings](https://adssettings.google.com/u/0/authenticated).
 
