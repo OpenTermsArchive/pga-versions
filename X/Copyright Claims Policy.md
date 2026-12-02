@@ -53,8 +53,7 @@ Copyright policy
     In an effort to be as transparent as possible regarding the removal or restriction of access to user-posted content, we clearly mark withheld posts and media to indicate to viewers when content has been withheld (examples below).
     
 
-My content was removed from \>x<
---------------------------------
+##### My content was removed from \>x<
 
 *   If you receive a copyright complaint, it means that access to the content described in the complaint has been restricted. Please take the time to read through our correspondence to you, which includes information on the complaint we received as well as instructions on how to file a counter-notice. Please ensure that you are monitoring the email address associated with your \>x< account.
     
