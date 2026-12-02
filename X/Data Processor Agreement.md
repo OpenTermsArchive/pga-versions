@@ -5,8 +5,7 @@ This article explains the legal bases under which \>x< collects and processes yo
 
 This supplements the [\>x< Privacy Policy](https://x.com/privacy) to provide additional information about the types of data we collect, where we get it, and how we process and share it.
 
-Data processing summary
------------------------
+##### Data processing summary
 
 The table below contains a list of the general purposes for which we process personal data. For data from the European Union, EFTA States, and the United Kingdom, the third column in the table below contains the primary legal bases we rely on for such processing.
 
@@ -41,8 +40,7 @@ Some processing activities may be accounted for in multiple rows if the processi
 
 ❖\>x< also shares non-public personal information with advertisers that are not acting as data processors in order to enable those advertisers to measure their own advertising. As described above, \>x< treats such partnerships as consent-based data processing and \>x< customers located in the European Union, an EFTA state, or the United Kingdom must have their “Allow additional information sharing with business partners” setting enabled in order for \>x< and its data processors to share their non-public personal information with non-data-processors in such circumstances.
 
-Legitimate interests analysis summary – inferences about your account
----------------------------------------------------------------------
+##### Legitimate interests analysis summary – inferences about your account
 
 \>x< uses information that individuals provide and data that it receives (as described in [\>x<’s Privacy Policy](https://x.com/privacy)) to make inferences about the people who use \>x< and content on the platform. This includes inferences like what [topics](https://help.x.com/using-x/follow-and-unfollow-topics) people may be interested in, how old a person is, what languages a person speaks, and whether the content of one account may be of interest to others on the platform. This helps \>x< offer better services and personalize the content \>x< shows, including ads.
 
@@ -58,8 +56,7 @@ This enables \>x< to give individuals a better product experience that is more i
 
 To safeguard the rights of those who use our services, \>x< offers individuals a variety of controls over the ads they see on \>x<. Individuals may block or mute specific advertisers if they do not wish to see ads from those advertisers, report bad or offensive ads, and flag ads that they do not like. In addition, every ad on \>x< provides a dropdown “Why am I seeing this ad?” option to let the individual see the basis on which the ad was shown to them, such as inferred age, gender, and interests. The individual may then modify that information in [Your \>x< data](https://help.x.com/managing-your-account/accessing-your-x-data) to affect future ads that they see. This service is available both to individuals with a \>x< account and those who do not have an account or are logged out of \>x<.
 
-Legitimate interests analysis summary – Measuring the effectiveness of advertising we show you
-----------------------------------------------------------------------------------------------
+##### Legitimate interests analysis summary – Measuring the effectiveness of advertising we show you
 
 \>x< uses information that individuals provide and data that it receives (as described in [\>x<’s Privacy Policy](https://x.com/privacy)) to measure the effectiveness of the advertising \>x< shows to individuals.
 
@@ -69,8 +66,7 @@ To safeguard the rights of those who use our services, \>x< primarily offers adv
 
 \>x< also shares non-public personal information with advertisers that are not acting as data processors in order to enable those advertisers to measure their own advertising. As described above, \>x< treats such partnerships as consent-based data processing and \>x< customers located in the European Union, an EFTA state, or the United Kingdom must have their “Allow additional information sharing with business partners” setting enabled in order for \>x< and its data processors to share their non-public personal information with non-data-processors in such circumstances.
 
-Legitimate interests analysis summary – enabling advertisers to exclude an advertiser-submitted audience from being eligible for an advertising campaign
---------------------------------------------------------------------------------------------------------------------------------------------------------
+##### Legitimate interests analysis summary – enabling advertisers to exclude an advertiser-submitted audience from being eligible for an advertising campaign
 
 \>x< uses information that individuals provide and data that it receives (as described in [\>x<’s Privacy Policy](https://x.com/privacy)) to enable advertisers to exclude an advertiser-submitted audience from being eligible for an advertising campaign.
 
@@ -86,8 +82,7 @@ Without these notifications, people would have a harder time learning of content
 
 To safeguard the rights of those who use our services, each non-service related email notification contains an opt out link that enables the individual to disable any or all such notifications. An individual can similarly update his or her preferences at any time while logged into x.com or our mobile apps. For individuals in the European Union, an EFTA State, and the United Kingdom, control is also provided during the registration process in which the individual’s email address is first collected.
 
-Legitimate interests analysis summary – processing public post data to train machine learning and artificial intelligence models, including generative models
--------------------------------------------------------------------------------------------------------------------------------------------------------------
+##### Legitimate interests analysis summary – processing public post data to train machine learning and artificial intelligence models, including generative models
 
 \>x< may use information that individuals provide and data that it receives (as described in \>x<’s Privacy Policy) to train machine learning and artificial intelligence models, including generative models. This includes public \>x< posts and associated metadata of \>x< users. This helps \>x< offer better services, including summaries of search results and content.
 
@@ -95,8 +90,7 @@ Without this training and processing, people would not have access to a large ra
 
 To safeguard the rights of those who use our services, users can easily “protect” (limit to a followers-only audience) their posts, or delete their posts at any time, thereby removing their posts and related metadata from being used. \>x< also provides [information and user controls](https://help.x.com/en/using-x/about-grok) to enable \>x< users to opt out of their public post data being used to train an underlying generative model.
 
-Sources of personal data we process
------------------------------------
+##### Sources of personal data we process
 
 The table below describes the categories of sources from which we may receive personal data.
 
@@ -111,8 +105,7 @@ The table below describes the categories of sources from which we may receive pe
 | Location Data | *   Location information<br>*   [Precise location data](https://help.x.com/safety-and-security/x-location-services-for-mobile)<br><br>For details regarding information we collect when you use \>x<, please refer to Section 1 ("Information We Collect") of our [Privacy Policy](https://x.com/privacy). | *   You or your devices, for example, through your use of our services |
 | [Inferences](https://help.x.com/rules-and-policies/data-processing-legal-bases#inferences)<br><br>(Inferences drawn to create a profile about you reflecting your preferences, characteristics, predispositions, behavior, and attitudes) | *   [Devices we infer belong to you](https://help.x.com/about-personalization-across-your-devices)<br>*   Age<br>*   Gender<br>*   [Topics](https://help.x.com/using-x/follow-and-unfollow-topics) you may be interested in<br><br>For details regarding information we collect when you use \>x<, please refer to Section 1 ("Information We Collect") of our [Privacy Policy](https://x.com/privacy). | *   You or your devices, for example, through your use of our services or third-party services<br>*   Other people on \>x<, through their use of our services, such as by tagging you in a photo (if your settings allow), mentioning you in a post, or sending you Direct Messages<br>*   Third-party services that integrate \>x< content, [such as embedded timelines or post buttons](https://developer.x.com/docs/twitter-for-websites)<br>*   Our [corporate affiliates](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates)<br>*   Vendors who provide services on our behalf<br>*   Advertisers and other ad partners |
 
-Categories of third parties with whom we may share personal data
-----------------------------------------------------------------
+##### Categories of third parties with whom we may share personal data
 
 The table below describes the categories of third parties with whom we may share certain personal data from the listed data categories. For details regarding how we share personal data, including the purposes for which we share it, please refer to Section 3 ("Sharing Information") of our [Privacy Policy](https://x.com/privacy).
 
