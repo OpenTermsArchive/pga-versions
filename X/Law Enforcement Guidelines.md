@@ -5,8 +5,7 @@ These guidelines help law enforcement authorities request user information from 
 
 These guidelines are intended for law enforcement authorities seeking information about \>x< accounts. Information concerning requests to [withhold content on \>x<](https://help.x.com/en/rules-and-policies/post-withheld-by-country) is available. More general information is available in our [Privacy Policy](https://x.com/en/privacy), [Terms of Service](https://x.com/en/tos), and [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
-Topics Covered:
----------------
+##### Topics Covered:
 
 *   [What is \>x<?](#what-is-x)
 *   [Account information requests](#account-information-requests)
@@ -32,21 +31,19 @@ Topics Covered:
 *   [Where to submit requests](#where-to-submit-requests)
 *   [Contact information](#contact-information)
 
-What is \>x<?
--------------
+##### What is \>x<?
 
 \>x< is a real-time global information network that lets users create and share ideas and information instantly to serve the public conversation. \>x< is what’s happening in the world and what people are talking about right now. When it happens, it happens on \>x<.
 
 For more information, please visit [about.x.com](https://about.x.com/). For the latest on \>x<'s features and functionality, please visit our [Help Center](https://help.x.com/en.html).
 
-Account Information Requests
-----------------------------
+##### Account Information Requests
 
-### What account information does \>x< have?
+###### What account information does \>x< have?
 
 A \>x< account profile often contains a profile photo, header photo, background image, and status updates, called posts. In addition, the account holder has the option to fill out a location (e.g., San Francisco), a URL (e.g., \>x<.com), and a short "bio" section about the account for display on their public profile. We offer strong privacy controls for everyone. Please see our [Privacy Policy](https://x.com/en/privacy) for more information on the data we collect from and about users.
 
-#### Does \>x< have access to user-generated photos or videos?
+###### Does \>x< have access to user-generated photos or videos?
 
 \>x< provides photo hosting for some image uploads (i.e., pic.x.com images) as well as \>x< account profile photos, and header photos. However, \>x< is not the sole photo provider for images that may appear on the \>x< platform. More information about [posting photos on \>x<](https://help.x.com/en/using-x/posting-gifs-and-pictures).
 
@@ -54,33 +51,33 @@ A \>x< account profile often contains a profile photo, header photo, background 
 
 Links shared on \>x<, including links shared in Direct Messages, will automatically be processed and shortened to an [https://t.co](https://t.co/) link. When you see a [https://t.co](https://t.co/) link, this is not an indication that the video or image is hosted by \>x<.
 
-#### What is Periscope?
+###### What is Periscope?
 
 Periscope is a standalone mobile service that lets users create and share real-time video broadcasts. Please see the [Periscope Privacy Statement](https://www.pscp.tv/privacy) for more information on the data we collect from and about Periscope users, and visit the [Periscope Help Center](https://help.pscp.tv/) for more information about Periscope. Users may sign up for a Periscope account without having or associating a corresponding \>x< account.
 
 Read our instructions on [how to locate a Periscope username](https://help.x.com/en/rules-and-policies/x-report-violation#periscope-info).
 
-### Data retention information
+###### Data retention information
 
-#### \>x<
+###### \>x<
 
 \>x< retains different types of information for different lengths of time, and in accordance with our [Terms of Service](https://x.com/en/tos) and [Privacy Policy](https://x.com/en/privacy). Given \>x<'s real-time nature, some information (e.g., IP logs) may only be stored for a very brief period of time.
 
 Some information we store is automatically collected, while other information is provided at the user’s discretion. Though we do store this information, we cannot guarantee its accuracy. For example, the user may have created a fake or anonymous profile. \>x< doesn’t require real name use, email verification, or identity authentication. More information on \>x<’s retention policies can be found in our [Privacy Policy](https://x.com/en/privacy).
 
-NOTE
+###### NOTE
 
 Once an account has been deactivated, there is a very brief period in which we may be able to access account information, including posts. More information about [deactivated accounts](https://help.x.com/en/managing-your-account/how-to-deactivate-x-account) is available here. Content removed by account holders (e.g., posts) is generally not available.
 
-#### Periscope
+###### Periscope
 
 Periscope retains different types of information for different time periods. Broadcasts and broadcast information may only be stored for a brief period of time. Information on the availability of broadcasts can be found in the [Periscope Help Center](https://help.pscp.tv/customer/en/portal/articles/2017799-how-long-are-broadcasts-available-). More information on our retention policies can be found in [Periscope's Privacy Policy](https://www.periscope.tv/privacy).
 
-#### Data Controller
+###### Data Controller
 
 For people who live in the United States or any other country outside of the European Union or the European Economic Area, the data controller responsible for personal data is \>x< Corp. based in Austin, Texas. For people who live in the European Union or the European Economic Area, the data controller is \>x< Internet Unlimited Company based in Dublin, Ireland.
 
-### Preservation requests
+###### Preservation requests
 
 Where legally appropriate, we accept requests from law enforcement to preserve records that constitute potentially relevant evidence in legal proceedings. We will preserve, but not disclose, a temporary snapshot of the relevant account records for 90 days pending service of valid legal process.
 
@@ -97,23 +94,23 @@ If you will be submitting a preservation extension request, we recommend that yo
 
 Law enforcement and government preservation requests for user information may be submitted through our Legal Request Submissions site (t.co/lr or [http://legalrequests.x.com](https://legalrequests.x.com/forms/landing_disclaimer)). Please submit preservation extensions as a separate request. You can find further instructions [below](#17.5).
 
-### Requests for \>x< account information
+###### Requests for \>x< account information
 
 Requests for user account information from law enforcement should be directed to \>x< Corp. in Austin, Texas or \>x< Internet Unlimited Company in Dublin, Ireland. \>x< responds to valid legal process issued in compliance with applicable law.
 
-#### Private information requires a subpoena or court order
+###### Private information requires a subpoena or court order
 
 Non-public information about \>x< users will not be released to law enforcement except in response to appropriate legal process such as a subpoena, court order, other valid legal process, or in response to a valid emergency request, as described below.
 
-#### Contents of communications requires a search warrant
+###### Contents of communications requires a search warrant
 
 Requests for the contents of communications (e.g., posts or photos) require a valid search warrant or equivalent from an agency with proper jurisdiction over \>x<.
 
-#### Will \>x< notify users of requests for account information?
+###### Will \>x< notify users of requests for account information?
 
 Yes. For purposes of [transparency and due process](https://help.x.com/en/rules-and-policies/defending-and-respecting-our-users-voice), \>x<'s policy is to notify users (e.g., prior to disclosure of account information) of requests for their \>x< or Periscope account information, including a copy of the request, unless we are prohibited from doing so (e.g., an order under [18 U.S.C. § 2705(b)](https://www.law.cornell.edu/uscode/text/18/2705)). We ask that any non-disclosure provisions include a specified duration (e.g., 90 days) during which \>x< is prohibited from notifying the user. Exceptions to our user notice policy may include exigent or counterproductive circumstances, such as emergencies regarding imminent threat to life, child sexual exploitation, or terrorism.
 
-#### What details must be included in account information requests?
+###### What details must be included in account information requests?
 
 Requests for user account information in accordance with applicable law, are required to include the following information:
 
@@ -126,25 +123,25 @@ Requests for user account information in accordance with applicable law, are req
 
 Law enforcement and government requests for user information may be submitted through our Legal Request Submissions site (https://t.co/lr or [https://legalrequests.x.com](https://legalrequests.x.com/forms/landing_disclaimer)). You can find further instructions below.
 
-#### Production of records
+###### Production of records
 
 Unless otherwise agreed upon, we provide responsive records in electronic format (i.e., text files that can be opened with any word processing software such as Word or TextEdit).
 
-#### Records authentication
+###### Records authentication
 
 The records that we produce are electronically signed to ensure their integrity at the time of production. If you require a declaration, please indicate it in your submission.
 
-#### Cost reimbursement
+###### Cost reimbursement
 
 \>x< may seek reimbursement for costs associated with information produced pursuant to legal process and as permitted by law (e.g., [under 18 U.S.C. §2706](https://www.law.cornell.edu/uscode/text/18/2706)).
 
-### Emergency disclosure requests
+###### Emergency disclosure requests
 
 In line with our [Privacy Policy](https://x.com/en/privacy), we may disclose account information to law enforcement in response to a valid emergency disclosure request.
 
 \>x< evaluates emergency disclosure requests on a case-by-case basis in compliance with relevant law. If we receive information that provides us with a good faith belief that there is an exigent emergency involving a danger of death or serious physical injury to a person, we may provide any available information necessary to prevent that harm.
 
-#### How to make an emergency disclosure request
+###### How to make an emergency disclosure request
 
 If there is an exigent emergency that involves the danger of death or serious physical injury to a person that \>x< may have information necessary to prevent, **law enforcement officers can submit an emergency disclosure request through our [Legal Request Submissions site](https://legalrequests.x.com/forms/landing_disclaimer)** (the quickest and most efficient method).
 
@@ -159,18 +156,17 @@ Please include all of the following information:
 *   The signature of the submitting law enforcement officer; and
 *   All other available details or context regarding the particular circumstances.
 
-### Mutual legal assistance treaties
+###### Mutual legal assistance treaties
 
 \>x<’s policy is to promptly respond to requests that are properly issued via mutual legal assistance treaty (“MLAT”) or letters rogatory, upon proper service of process. When submitting requests through an MLAT procedure, please make clear that the request is coming by way of MLAT and include the name of the originating country.
 
-Content removal requests
-------------------------
+##### Content removal requests
 
-### How to request a terms of service review
+###### How to request a terms of service review
 
 If you are a law enforcement agent or government official and have concerns about the content on \>x<, please first review the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules) and, if applicable, submit a request to have the content reviewed for possible violations of our [Terms of Service](https://x.com/en/tos). An overview on [how to report potential violations](https://help.x.com/en/rules-and-policies/x-report-violation) of the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules) and [Terms of Service](https://x.com/en/tos) is available here. Reporting possible violations of our [Terms of Service](https://x.com/en/tos) will ensure that your request is routed to the appropriate team and processed expeditiously. We disclose this data every six months in the \>x< Transparency Report.
 
-### How to submit a legal request to withhold content
+###### How to submit a legal request to withhold content
 
 If you have already submitted a request to have content reviewed for possible violations of our [Terms of Service](https://x.com/en/tos), and have received a response from \>x< indicating that the reported content does not currently violate our Terms of Service, you can submit a valid and properly scoped legal request to ask for content to be withheld through our [Legal Request Submissions](https://legalrequests.x.com/forms/landing_disclaimer) site. This is the quickest and most efficient method for submitting a request to withhold content based on local law(s). Please do not submit a request to withhold content if you have not first reported it for a review of possible violations of our [Terms of Service](https://x.com/en/tos).
 
@@ -182,23 +178,21 @@ Government and law enforcement reporters may also request the withholding of con
 
 Find more information on our Country Withheld Content policy [here](https://help.x.com/en/rules-and-policies/post-withheld-by-country).
 
-Assisting an \>x< user
-----------------------
+##### Assisting an \>x< user
 
 Registered \>x< users can obtain a download of their own account information, including posts posted to his or her \>x< account. Directions on how a user can request that information are available in our [Help Center](https://help.x.com/en/managing-your-account/how-to-download-your-x-archive).
 
 Users may also obtain IP logs and other data directly via his or her \>x< account, as explained in our [Help Center](https://help.x.com/en/managing-your-account/accessing-your-x-data). If a \>x< user has attempted, unsuccessfully, to self-download the data they seek, please direct the user to send a request to \>x< via our [privacy form](https://help.x.com/forms/privacy).
 
-### Other issues
+###### Other issues
 
 Most issues can be resolved by having \>x< account holders submit inquiries directly to us through our Help Center. More information on how to report violations is available [here](https://help.x.com/en/rules-and-policies/x-report-violation).
 
-### General inquiries
+###### General inquiries
 
 General inquiries from law enforcement or government officials (not requesting user data or content removal) can be submitted through our [web form](https://support.x.com/forms/lawenforcement).
 
-Where to submit requests
-------------------------
+##### Where to submit requests
 
 All legal requests, including preservations, requests for account information (routine and emergency), and content removal requests may be submitted via \>x<’s Legal Request Submissions site available at: t.co/lr or [legalrequests.x.com](https://legalrequests.x.com/forms/landing_disclaimer).
 
@@ -212,8 +206,7 @@ Receipt of correspondence by this means does not waive any objections, including
 
 **Non-law enforcement requests should be submitted through our Help Center.**
 
-Contact information
--------------------
+##### Contact information
 
 Our address details are:
 
