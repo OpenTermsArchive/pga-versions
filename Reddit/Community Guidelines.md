@@ -287,7 +287,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -473,7 +473,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -482,7 +482,7 @@ What are some of the criteria taken into consideration when determining violatio
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
