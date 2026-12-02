@@ -349,8 +349,7 @@ Table of contents
 *   [GDPR and the UK GDPR](#gdpr-and-the-uk-gdpr)
 *   [California and other US State Privacy Laws](#california-and-other-us-state-privacy-laws)
 
-\>x<’s approach to privacy
---------------------------
+##### \>x<’s approach to privacy
 
 Protecting and defending user privacy is at the heart of our work. From protecting user anonymity, to offering meaningful [privacy and security controls](https://gdpr.x.com/en), and being [committed to transparency](https://transparency.x.com/), our foundational principles are built into \>x<’s core DNA.
 
@@ -364,15 +363,13 @@ Our teams are consistently working behind the scenes to understand new legal req
 
 **If you are an \>x< for Business client** - Please refer to our [\>x< for Business FAQs](https://gdpr.x.com/en/gdpr/faq), which would likely include answers to a number of your questions including information about \>x<’s compliance with specific laws that may also apply to your business, and \>x<’s different Data Processing Agreements (DPAs).
 
-GDPR and the UK GDPR
---------------------
+##### GDPR and the UK GDPR
 
 The [General Data Protection Regulation](http://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32016R0679) (GDPR) has been in effect since 2018 but it built upon, standardized and modernized the European Union (EU)’s existing comprehensive approach to data privacy and protection.
 
 Since 2021, the United Kingdom (UK) is no longer part of the EU, but has adopted the UK General Data Protection Regulation (UK GDPR), which is similar to the GDPR. Both specifically address the export of personal data of their citizens outside their relative jurisdictions and set clear guidelines for companies who operate between their jurisdictions and other global markets with different legal structures.
 
-California and other US State Privacy Laws
-------------------------------------------
+##### California and other US State Privacy Laws
 
 In 2020, California was the first of a series of US States passing comprehensive state privacy legislation. With the [California Consumer Privacy Act of 2018 (CCPA)](http://leginfo.legislature.ca.gov/), Californians were granted individual (GDPR-like) privacy rights. A number of US States have since followed suit, creating a patchwork of different privacy regimes across the country. We continue to monitor this rapidly evolving space and nuances brought by these different pieces of legislation to make sure our products and services keep meeting what is expected and required of us.
 
@@ -388,8 +385,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -400,8 +396,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -409,8 +404,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -418,8 +412,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -428,16 +421,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
