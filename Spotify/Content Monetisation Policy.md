@@ -1,3 +1,5 @@
+You're engaging with an AI-powered tool. [Learn](https://www.spotify.com/legal/privacy-policy/) how your data is managed and shared.
+
 Spotify Partner Program Monetization Policies
 =============================================
 
