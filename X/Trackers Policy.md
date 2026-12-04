@@ -1,10 +1,10 @@
-How cookies are used on \>x<
-============================
+How cookies are used on ‎\>x<‎
+==============================
 
-Cookies and similar technologies like pixels and local storage provide you with a better, faster, and safer experience on \>x<. Cookies are also used to operate our services, which include our websites, applications, APIs, pixels, embeds, and email communications. Specifically, \>x< uses these technologies to:
+Cookies and similar technologies like pixels and local storage provide you with a better, faster, and safer experience on ‎\>x<‎. Cookies are also used to operate our services, which include our websites, applications, APIs, pixels, embeds, and email communications. Specifically, ‎\>x<‎ uses these technologies to:
 
-*   Keep you logged in to \>x<.
-*   Deliver features and functionality of \>x< services.
+*   Keep you logged in to ‎\>x<‎.
+*   Deliver features and functionality of ‎\>x<‎ services.
 *   Save and honor your preferences.
 *   Personalize the content you see.
 *   Protect you against spam and abuse.
@@ -13,7 +13,7 @@ Cookies and similar technologies like pixels and local storage provide you with 
 *   Understand how you interact with our services and where we can improve.
 *   Measure the effectiveness of our advertising and marketing.
 *   Rate how our services perform and identify bugs and other quality issues.
-*   Gather data used to operate our business — from measuring our audience size to enforcing the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules).
+*   Gather data used to operate our business — from measuring our audience size to enforcing the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
 ##### What are cookies, pixels, and local storage?
 
@@ -40,12 +40,12 @@ Cookies, pixels, and local storage work to operate and support our business, and
 **Within each of these categories, cookies, pixels, and local storage help us:**
 
 **Authentication and security  
-**Authenticate your \>x< access to show you relevant content. They also help prevent unauthorized parties from accessing your account. We use these technologies to:
+**Authenticate your ‎\>x<‎ access to show you relevant content. They also help prevent unauthorized parties from accessing your account. We use these technologies to:
 
-*   Log you in to \>x< and our services.
+*   Log you in to ‎\>x<‎ and our services.
 *   Help protect your security and the security of our services.
 *   Let you view content with limited distribution.
-*   Help us detect and fight spam, abuse, and other activities that break the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules).
+*   Help us detect and fight spam, abuse, and other activities that break the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
 **Functionality  
 **Deliver error messages, allow you to switch between accounts, coordinate our service across tabs in a browser, and provide certain features on partner websites.
@@ -62,18 +62,18 @@ Cookies, pixels, and local storage work to operate and support our business, and
 **Research and development**
 
 *   Gather data about how you use our services, including how our services perform. This helps us detect issues, understand where we may improve, or develop new products or services.
-*   Test updates to \>x< services, as well as build new features, functionality, and services.
+*   Test updates to ‎\>x<‎ services, as well as build new features, functionality, and services.
 
 **Personalized content**  
 Personalize our services in areas like trends, stories, ads, and suggestions for people to follow with more relevant content. We also use:
 
-*   Local storage to tell us which parts of your \>x< timeline you've viewed already so that we can show you new content.
-*   Cookies to suggest who you might enjoy following based on your visits to websites with integrated \>x< services.
+*   Local storage to tell us which parts of your ‎\>x<‎ timeline you've viewed already so that we can show you new content.
+*   Cookies to suggest who you might enjoy following based on your visits to websites with integrated ‎\>x<‎ services.
 
 **Advertising**  
 Personalize ads and measure performance, like showing you ads and evaluating their effectiveness based on your visits to our ad partners' websites. This helps advertisers provide you with high-quality ads and content that may be more interesting to you. We'll also:
 
-*   Deliver ads, measure their performance, and make them more relevant to you based on criteria, like your activity on \>x< and visits to our ad partners' websites.
+*   Deliver ads, measure their performance, and make them more relevant to you based on criteria, like your activity on ‎\>x<‎ and visits to our ad partners' websites.
 *   Work with third-party advertising partners, including Google, to market our services.
 
 **Marketing  
@@ -82,26 +82,26 @@ Personalize ads and measure performance, like showing you ads and evaluating the
 **Personalization across devices  
 **Understand which devices you used so that we can personalize your experience on all of your devices.
 
-Keep in mind, if you ever log in to \>x< with your device, we associate and will continue to associate that device with your account. This means whether or not you're logged in, we'll receive information about your device(s) when information is shared by a partner, you visit x.com or third-party websites that integrate \>x< services, or you visit a \>x< advertiser's website or mobile application. Most commonly, IP addresses and the time we receive the data, are used to link that specific device with you.
+Keep in mind, if you ever log in to ‎\>x<‎ with your device, we associate and will continue to associate that device with your account. This means whether or not you're logged in, we'll receive information about your device(s) when information is shared by a partner, you visit x.com or third-party websites that integrate ‎\>x<‎ services, or you visit a ‎\>x<‎ advertiser's website or mobile application. Most commonly, IP addresses and the time we receive the data, are used to link that specific device with you.
 
-To see more about the devices and web browsers associated with your \>x< account, take a look at [Your \>x< Data](https://x.com/your_twitter_data) when you're logged in **and** when you're logged out of your account.
+To see more about the devices and web browsers associated with your ‎\>x<‎ account, take a look at [Your ‎\>x<‎ Data](https://x.com/your_twitter_data) when you're logged in **and** when you're logged out of your account.
 
 ##### Where are these technologies used?
 
-We (along with third parties) use these technologies on \>x< services, which includes our websites, applications, and services and on other websites, applications, and services that have integrated \>x< services, including third-party properties that incorporate our advertising technology. This includes our ad partners’ websites and sites that use our embeds, including embedded timelines. Third parties may also use these technologies, for example, when you click on links from \>x< services, view or interact with third-party content in \>x< services, or visit third-party websites that incorporate our advertising technology.
+We (along with third parties) use these technologies on ‎\>x<‎ services, which includes our websites, applications, and services and on other websites, applications, and services that have integrated ‎\>x<‎ services, including third-party properties that incorporate our advertising technology. This includes our ad partners’ websites and sites that use our embeds, including embedded timelines. Third parties may also use these technologies, for example, when you click on links from ‎\>x<‎ services, view or interact with third-party content in ‎\>x<‎ services, or visit third-party websites that incorporate our advertising technology.
 
 ##### What are my privacy options?
 
 We're committed to giving you meaningful privacy options to control or limit how we, our partners, and other third-parties use cookies and cookie-related data:
 
-\>x< [stores information](https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads) about other websites where you've seen \>x< content or accessed our services. For most \>x< features you can adjust this by going to: _Settings and privacy > Privacy and safety > Off-\>x< activity > Allow use of where you see \>x< content across the web_. However, for certain paid subscription features, even if you make this adjustment we will still store certain information where doing so is necessary for that feature to work. We will tell you about this storage when you sign up for these features.
+‎\>x<‎ [stores information](https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads) about other websites where you've seen ‎\>x<‎ content or accessed our services. For most ‎\>x<‎ features you can adjust this by going to: _Settings and privacy > Privacy and safety > Off-‎\>x<‎ activity > Allow use of where you see ‎\>x<‎ content across the web_. However, for certain paid subscription features, even if you make this adjustment we will still store certain information where doing so is necessary for that feature to work. We will tell you about this storage when you sign up for these features.
 
 If you’ve turned this off, or are in the EU, Iceland, Liechtenstein, Norway or Switzerland, we won't store or use these web page visits to improve your experience in the future. However, if we've previously stored your web browsing history, we may continue to personalize your experience based on information we've already learned from that history.
 
-You will always see ads on \>x< based on your \>x< activity. There are a variety of ways you can adjust the way \>x< uses your data for ads. You can use the following tools:
+You will always see ads on ‎\>x<‎ based on your ‎\>x<‎ activity. There are a variety of ways you can adjust the way ‎\>x<‎ uses your data for ads. You can use the following tools:
 
-*   **Personalized ads setting in \>x<  
-    **Adjust your setting for use of off-\>x< data by going to _Settings and privacy > Privacy and safety > Ads preferences > Personalized ads_.
+*   **Personalized ads setting in ‎\>x<‎  
+    **Adjust your setting for use of off-‎\>x<‎ data by going to _Settings and privacy > Privacy and safety > Ads preferences > Personalized ads_.
 *   **Interest-based advertising for web  
     **Opt-out in your current browser through the Digital Advertising Alliance's consumer choice tool at [optout.aboutads.info](https://optout.aboutads.info/?c=2&lang=EN).
 *   **Limit ad tracking for iOS version 13 and earlier**  
@@ -110,18 +110,18 @@ You will always see ads on \>x< based on your \>x< activity. There are a variety
     Opt out through your device settings (precise instructions vary by version).
 *   **Allow apps to request to track for iOS version 14 and later**  
     Turn off the setting through your device settings (precise instructions vary by version).
-*   **Personalize based on your inferred identity setting in \>x<**  
-    Adjust the setting by going to _Settings and privacy > Privacy and safety > Off-\>x< activity > Personalize based on your inferred identity_. This controls whether we link your account to browsers or devices other than the ones you use to log into \>x< (or if you're logged out, whether we link the browser or device you're currently using to any other browsers or devices).
+*   **Personalize based on your inferred identity setting in ‎\>x<‎**  
+    Adjust the setting by going to _Settings and privacy > Privacy and safety > Off-‎\>x<‎ activity > Personalize based on your inferred identity_. This controls whether we link your account to browsers or devices other than the ones you use to log into ‎\>x<‎ (or if you're logged out, whether we link the browser or device you're currently using to any other browsers or devices).
 *   **Cookie settings through web browsers**  
-    Most browsers will request your permission to use cookies. Note that if you turn off cookies entirely, \>x< services may not work correctly or you might have trouble logging into x.com.
+    Most browsers will request your permission to use cookies. Note that if you turn off cookies entirely, ‎\>x<‎ services may not work correctly or you might have trouble logging into x.com.
 
 ##### More privacy options
 
 Along with [optout.aboutads.info](https://optout.aboutads.info/?c=2&lang=EN), you can read more about opting out of interest-based ads at [networkadvertising.org/choices](https://optout.networkadvertising.org/?c=1). Lastly, you can opt-out of interest-based Google ads using [Google's Ads Settings](https://adssettings.google.com/u/0/authenticated).
 
-**Important:** To view or change web settings for your \>x< account, you'll need to log in to the web browser. Changing your \>x< settings in the web browser when you’re logged out will only affect behavior on that browser while you aren't logged in to \>x<. Read our article on how to access your [personalization and data settings](https://help.x.com/en/personalization-data-settings) for more.
+**Important:** To view or change web settings for your ‎\>x<‎ account, you'll need to log in to the web browser. Changing your ‎\>x<‎ settings in the web browser when you’re logged out will only affect behavior on that browser while you aren't logged in to ‎\>x<‎. Read our article on how to access your [personalization and data settings](https://help.x.com/en/personalization-data-settings) for more.
 
-The cookies you encounter depend on the features and functionality you use. The most commonly used cookies on \>x< services are described in this [chart](https://cdn.sanity.io/files/kjy2lb0k/production/7e858e112eba12cdc56315b5c2cb0315f04a3b02.pdf?dl=), which we update from time to time. Cookie lifespans are capped at 13 months in certain areas.
+The cookies you encounter depend on the features and functionality you use. The most commonly used cookies on ‎\>x<‎ services are described in this [chart](https://cdn.sanity.io/files/kjy2lb0k/production/7e858e112eba12cdc56315b5c2cb0315f04a3b02.pdf?dl=), which we update from time to time. Cookie lifespans are capped at 13 months in certain areas.
 
 | Name | Description | Controller | Learn More (Privacy Policy URL) | Web Domain |
 | --- | --- | --- | --- | --- |
