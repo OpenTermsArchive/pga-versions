@@ -76,7 +76,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -86,7 +86,7 @@ Some examples of policy violations
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
@@ -190,7 +190,7 @@ The following are some examples of violations that apply under this policy when 
 
 Note: Context is critical. When evaluating a report, we assess the activity of a community or an individual user, their pattern of behavior, and the content itself. This allows us to distinguish genuine hateful attacks, bad faith “humor,” or coded language from content shared for purposes like social or political commentary, educational uses, or condemnation of hate.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A comment alleging that an ethnic group is disgusting and shouldn't exist.
 *   Posting an image of a hateful symbol (e.g., swastika) without context.
@@ -202,7 +202,7 @@ Some examples of policy violations
 *   A comment stating that a specific individual is too stupid to lead a country because of their gender or racial identity.
 *   Creating an account with a hateful username that targets a protected group (e.g., u/KillAll\[EthnicGroup\]).
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A comment in a heated debate insulting one's political party.
 *   Reposting (fka crossposting) a news article to a relevant community to discuss a statement made by a public official.
@@ -235,7 +235,7 @@ What are some things that may violate this policy?
 *   Link-masking or redirecting to harmful domains.
 *   Leveraging multiple accounts to artificially inflate the subscriber count of a subreddit. 
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Programming a bot that continuously promotes specific products or services within a community or across many communities.
 *   Sending large amounts of unsolicited private messages to expose others to harmful links, such as malware, phishing, deceptive pop-ups, etc.
@@ -287,7 +287,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -473,7 +473,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -482,7 +482,7 @@ Some examples of policy violations
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
