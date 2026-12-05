@@ -784,7 +784,7 @@ Updated: October 30, 2025
 
 All merchants who list their merchandise on ‎\>x<‎’s Shopping products must also comply with ‎\>x<‎’s Shopping Policy detailed on this page. Please note that ‎\>x<‎ may modify this policy at any time.
 
-In addition, all people who use ‎\>x<‎ must adhere to [‎\>x<‎’s User Agreement](https://x.com/en/tos.html), which includes the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Advertisers must also follow [‎\>x<‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and publishers participating in [‎\>x<‎’s Amplify Program](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) must also comply with [‎\>x<‎’s Content Monetization Policy](https://help.x.com/en/rules-and-policies/content-monetization-policy).
+In addition, all people who use ‎\>x<‎ must adhere to [‎\>x<‎’s User Agreement](https://x.com/en/tos.html), which includes the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Advertisers must also follow [‎\>x<‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and publishers participating in [‎\>x<‎’s Amplify Program](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) must also comply with [‎\>x<‎’s Content Monetization Policy](https://help.x.com/en/business-and-advertising/content-monetization-policy).
 
 _‎\>x<‎’s Shopping products are currently available to select merchants and managed partners._
 
