@@ -1,21 +1,23 @@
 X Ads policies
 ==============
 
-##### X Advertising Policies
-
 ##### Overview
 
 X Advertising Policies apply to monetization on X and X’s paid advertising products.
 
-In addition to X Ads Policies, advertisers must follow X’s [Terms of Service](https://twitter.com/en/tos), X Rules, and all the policies on our Help Center governing use of our services. Please take a moment to review them.
+###### Note
+
+Advertisers on X are responsible for their [X Ads](https://business.x.com/en/business-and-advertising/how-x-ads-work). This means following all applicable laws and regulations, creating honest ads, and advertising safely and respectfully. This article describes our advertising policies. Our policies require you to follow the law, but they are not legal advice.
+
+In addition to X Ads Policies, advertisers must follow X’s [Terms of Service](https://twitter.com/en/tos), [X Rules](https://business.x.com/en/rules-and-policies/x-rules), and all the policies on our [Help Center](https://business.x.com/en/business-and-advertising) governing use of our services. Please take a moment to review them.
 
 ###### X Ads Review Process
 
-When advertisers on X choose to promote their content with X Ads, their account and content become subject to an approval process. The approval process is designed to support the quality and safety of the X Ads platform. This process helps X check that advertisers are complying with our advertising policies. Learn more about our approval process.
+When advertisers on X choose to promote their content with X Ads, their account and content become subject to an approval process. The approval process is designed to support the quality and safety of the X Ads platform. This process helps X check that advertisers are complying with our advertising policies. Learn more about our [approval process](https://business.x.com/en/business-and-advertising/about-x-ads-approval).
 
 ###### X Ads Account Eligibility
 
-X accounts must meet certain criteria in order to be eligible to participate in X Ads and use our suite of advertising products. Learn about common reasons why accounts may be ineligible to advertise, along with steps on how to become eligible in the future.
+X accounts must meet certain criteria in order to be eligible to participate in X Ads and use our suite of advertising products. Learn about common reasons why [accounts may be ineligible](https://business.x.com/en/business-and-advertising/about-eligibility-for-x-ads) to advertise, along with steps on how to become eligible in the future.
 
 ##### Ads Policies
 
@@ -55,28 +57,30 @@ _Example: Advertisers in the UK should be aware of additional marketing regulati
 
 ##### Product Policies
 
-*   Amplify Pre-Roll Publisher Program FAQ
-*   [Content Monetization Policy](https://business.x.com/en/rules-and-policies/content-monetization-policy)
-*   How X Ads Work
-*   Interest-based Opt-out Policy
-*   X Takeover Guidelines
-*   X Takeover Transparency: X is committed to our ads transparency efforts, including the [Ads Transparency Center](https://ads.twitter.com/transparency). As we work to implement our new Political Ads Policy transparency around the following premium products will be detailed temporarily on this page.
-*   Policies for conversion tracking and custom audiences
+*   [Amplify Pre-Roll Publisher Program FAQ](https://business.x.com/en/business-and-advertising/amplify-publisher-faqs)
+*   [Content Monetization Policy](https://business.x.com/en/business-and-advertising/content-monetization-policy)
+*   [How X Ads Work](https://business.x.com/en/business-and-advertising/how-x-ads-work)
+*   [Interest-based Opt-out Policy](https://business.x.com/en/business-and-advertising/interest-based-opt-out-policy)
+*   [X Takeover Guidelines](https://business.x.com/en/business-and-advertising/trend-takeover-guidelines)
+*   [X Takeover Transparency](https://business.x.com/en/business-and-advertising/ads-transparency): X is committed to our ads transparency efforts, including the [Ads Transparency Center](https://ads.twitter.com/transparency). As we work to implement our new [Political Ads Policy](https://business.x.com/en/business-and-advertising/political-content) transparency around the following premium products will be detailed temporarily on this page.
+*   [Policies for conversion tracking and custom audiences](https://business.x.com/en/business-and-advertising/policies-for-conversion-tracking-and-custom-audiences)
 
 ##### Campaign Considerations
 
 *   [Automation Rules](https://business.x.com/en/rules-and-policies/x-automation)
-*   Anti-Discriminatory Targeting Policy
-*   Housing, Lending, and Credit Opportunities
-*   Illegal Products and Services
-*   Targeting Sensitive Categories Policy
+*   [Anti-Discriminatory Targeting Policy](https://business.x.com/en/business-and-advertising/anti-discriminatory-targeting-policy)
+*   [Housing, Lending, and Credit Opportunities](https://business.x.com/en/business-and-advertising/housing-lending-and-employment-opportunities)
+*   [Illegal Products and Services](https://business.x.com/en/business-and-advertising/illegal-products-and-services)
+*   [Targeting Sensitive Categories Policy](https://business.x.com/en/business-and-advertising/targeting-of-sensitive-categories)
 *   [Paid Partnerships policy](https://business.x.com/en/rules-and-policies/paid-partnerships-policy)
 
 ##### X Ads Offboarding
 
-X follows processes and principles when removing advertisers from the X Ads platform. We call this process “offboarding,” and we strive to make it as transparent and seamless as possible for everyone involved. Learn more about offboarding.
+X follows processes and principles when removing advertisers from the X Ads platform. We call this process “offboarding,” and we strive to make it as transparent and seamless as possible for everyone involved. Learn more about [offboarding](https://business.x.com/en/business-and-advertising/about-x-ads-offboarding).
 
 ##### Ready to get started?
+
+[Create your ad](https://ads.twitter.com/)
 
 - - -
 
