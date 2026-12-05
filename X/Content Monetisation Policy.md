@@ -7,7 +7,7 @@ To earn money on ‎\>x<‎, you must meet eligibility standards and comply with
 
 In addition, if you earn money or currency from ‎\>x<‎ via any of our creator monetization products, you are subject to ‎\>x<‎’s **Creator Monetization Standards**, which includes eligibility, content and conduct standards, as outlined on this page. These rules mitigate risk of harm to ‎\>x<‎ and its customers, while ensuring that creators derive the utmost value from monetization features.
 
-If you advertise on ‎\>x<‎, you must also follow [‎\>x<‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and if you are a publisher participating in ‎\>x<‎’s Amplify Program, you must also comply with [‎\>x<‎’s Amplify Pre-Roll Guidelines](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) and [Content Monetization Policies.](https://help.x.com/en/rules-and-policies/content-monetization-policy)
+If you advertise on ‎\>x<‎, you must also follow [‎\>x<‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and if you are a publisher participating in ‎\>x<‎’s Amplify Program, you must also comply with [‎\>x<‎’s Amplify Pre-Roll Guidelines](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) and [Content Monetization Policies.](https://help.x.com/en/business-and-advertising/content-monetization-policy)
 
 ##### Eligibility Standards
 
