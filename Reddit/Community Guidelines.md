@@ -122,7 +122,7 @@ What are some things that may violate this policy?
 
 Note: Content that depicts violence but doesn't violate this policy (as described above) should be labeled Not Safe for Work (“NSFW”). Additionally, we may allow appropriately labelled graphic content that has public interest value, such as legitimate news reporting, historical documentation, or citizen journalism, provided it is not used to mock victims, celebrate violence, or promote a perpetrator’s message or ideology.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A post including violent imagery that encourages others to take action against an individual or a group.
 *   Creating a community that praises a mass shooter as a hero.
@@ -134,7 +134,7 @@ Note: Content that depicts violence but doesn't violate this policy (as describe
 *   A post sharing a meme or image meant to celebrate a known killer. 
 *   A community dedicated to so-called consensual non-consent ("CNC") sexual interactions.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A post discussing a war, with graphic images from the event correctly labeled as NSFW.
 *   A user expressing thoughts of self-harm in the context of seeking help in a support community.
@@ -190,7 +190,7 @@ The following are some examples of violations that apply under this policy when 
 
 Note: Context is critical. When evaluating a report, we assess the activity of a community or an individual user, their pattern of behavior, and the content itself. This allows us to distinguish genuine hateful attacks, bad faith “humor,” or coded language from content shared for purposes like social or political commentary, educational uses, or condemnation of hate.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment alleging that an ethnic group is disgusting and shouldn't exist.
 *   Posting an image of a hateful symbol (e.g., swastika) without context.
@@ -202,7 +202,7 @@ Note: Context is critical. When evaluating a report, we assess the activity of a
 *   A comment stating that a specific individual is too stupid to lead a country because of their gender or racial identity.
 *   Creating an account with a hateful username that targets a protected group (e.g., u/KillAll\[EthnicGroup\]).
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate insulting one's political party.
 *   Reposting (fka crossposting) a news article to a relevant community to discuss a statement made by a public official.
@@ -287,7 +287,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -521,7 +521,7 @@ It is not allowed to buy, sell, gift, or encourage the transaction of the follow
 
 Note: **Discussing how to legally access controlled goods or sharing external links to appropriately licensed vendors of legal goods and services are allowed**. This includes, for example, licensed pharmacies filling valid prescriptions, licensed vendors of controlled substances, online or offline firearm dealers  holding the necessary government-issued license, or licensed animal welfare organizations providing adoption services. If you decide to arrange non-prohibited transactions (e.g., selling camping gear, photography shoot, etc.) with other users, please understand that you're doing so at your own risk.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Suggesting to move to private messaging methods with an implication to transact drugs. 
 *   A post depicting controlled substances and providing contact information or other implicit indication that they are for sale.
@@ -533,7 +533,7 @@ Note: **Discussing how to legally access controlled goods or sharing external li
 *   Promoting a website that offers to fabricate school transcripts or degrees.
 *   A comment offering hacking services or the sale of hacked materials.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A scientific discussion about compounds used in specific drugs in a chemistry subreddit. 
 *   A comment asking for or offering health resources, including the location of licensed pharmacies where prescribed medications can be legally obtained.
