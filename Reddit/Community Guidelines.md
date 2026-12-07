@@ -473,7 +473,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -482,7 +482,7 @@ Some examples of policy violations
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
