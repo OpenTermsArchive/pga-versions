@@ -203,7 +203,7 @@ If your ads account is halted, contact X Ads Support to request a review of your
 
 If your account is reinstated, you'll need to fix or remove any ads that don't follow the X Ads policies before they can run again.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -258,7 +258,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or Posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -275,7 +275,7 @@ This policy prohibits ads containing unacceptable content such as hate speech, i
 
 Categories of content we consider unacceptable for advertising include:
 
-##### Derogatory Content
+###### Derogatory Content
 
 Ads must not promote content that is disrespectful, discriminatory, or harmful towards an individual, group, or organization, including hate speech or advocacy against protected groups, individuals, or organizations based on characteristics such as: race, ethnicity, color, national origin, sexual orientation, sex, gender identity, religious affiliation, age, disability, medical or genetic condition, status as a veteran, status as a refugee, status as an immigrant. Examples:
 
@@ -285,7 +285,7 @@ Ads must not promote content that is disrespectful, discriminatory, or harmful t
 *   Promotion of, support for, or affiliation with, organizations, groups or individuals associated with promoting hate, criminal and/or terrorist-related content
 *   Degrading, mocking, or harassing references to events or practices that negatively affected a protected group
 
-##### Inflammatory, Profane, or Offensive Content
+###### Inflammatory, Profane, or Offensive Content
 
 Ads must not promote content that is inflammatory, profane or offensive for the general audience. Examples:
 
@@ -294,18 +294,18 @@ Ads must not promote content that is inflammatory, profane or offensive for the 
 *   Shocking or distasteful content
 *   Dangerous content or content likely to cause injury or harm
 
-##### Harmful Weight Loss or Body Image Content
+###### Harmful Weight Loss or Body Image Content
 
 Ads must not promote weight loss content that impacts physical and mental health and body image. Examples:
 
 *   Content that is reasonably considered to 'body-shame' the customer.
 *   Content that encourages, glamorizes, or promotes unhealthy or unsafe eating behaviors or eating disorders
 
-##### Sensitive Event & Controversial Issues
+###### Sensitive Event & Controversial Issues
 
 Ads must not profit or exploit a sensitive event, topics, or controversial issues such as natural/industrial disasters, violent attacks etc. that have significant social or political impact.
 
-##### Unauthorized References
+###### Unauthorized References
 
 Ads must not imply or suggest unauthorized connections to brands, products, services, or platforms without authorization. Examples:
 
@@ -327,7 +327,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or Posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -361,7 +361,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -371,8 +371,6 @@ Adult or sexual products and services
 =====================================
 
 Understand ‎\>x<‎ Ads policies on adult and sexually explicit content, and learn how to promote age-restricted products appropriately.
-
-##### Adult Sexual Content
 
 This policy applies to monetization on ‎\>x<‎ and ‎\>x<‎’s paid advertising products.
 
@@ -414,9 +412,8 @@ Kindly refer to the Country Specific Policies section below for details.
 *   Dating and/or marriage brokerage services
 *   Condoms, lubricants and other non-prescription contraceptives
 
-*   *   Offline dating / matching services are permitted.
-    *   Marriage consulting services and online dating / matching services are permitted with prior authorization from ‎\>x<‎. Advertisers must obtain a pre-approval by getting [certified](https://ads.x.com/en/help?ref=BTCScbhp1L0ttrA6xPjwt3ty5zN3euy3SLgrsTFC_o0KgHIKQaRg/viewform) if interested in promoting such services.
-    
+###### Country Specific Policies
+
 *   *   Offline dating / matching services are permitted.
     *   Marriage consulting services and online dating / matching services are permitted with prior authorization from ‎\>x<‎. Advertisers must obtain a pre-approval by getting [certified](https://ads.x.com/en/help?ref=BTCScbhp1L0ttrA6xPjwt3ty5zN3euy3SLgrsTFC_o0KgHIKQaRg/viewform) if interested in promoting such services.
     
@@ -433,7 +430,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or Posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](https://ads.x.com/) and [file a support ticket](https://ads.x.com/help).
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -504,161 +501,44 @@ Branding and online sales ads are allowed when targeting the countries below. On
 
 Please check country-specific policies for further information.
 
-Africa and Middle East
-
-Asia Pacific
-
-Europe
-
-Latin America
-
-North America
-
-Ghana
-
-Australia
-
-Albania
-
-Argentina
-
-Canada
-
-Kenya
-
-Cambodia
-
-Austria
-
-Bolivia
-
-U.S.
-
-Nigeria
-
-Hong Kong
-
-Belgium
-
-Brazil
-
-Senegal
-
-India\*
-
-Bosnia Herzegovina
-
-Chile
-
-South Africa
-
-Japan
-
-Bulgaria\*
-
-Colombia
-
-Uganda
-
-New Zealand
-
-Croatia\*
-
-Costa Rica
-
-Zambia\*
-
-Philippines
-
-Cyprus
-
-Dominican Republic
-
-Malaysia
-
-Czech Republic
-
-Ecuador
-
-Singapore
-
-Denmark
-
-El Salvador
-
-South Korea\*
-
-Estonia
-
-Honduras
-
-Taiwan\*
-
-France
-
-Mexico
-
-Finland\*
-
-Nicaragua
-
-Germany
-
-Panama
-
-Greece
-
-Paraguay\*
-
-Hungary
-
-Peru
-
-Iceland
-
-Uruguay
-
-Ireland
-
-Venezuela
-
-Israel
-
-Italy
-
-Latvia
-
-Lithuania
-
-Luxembourg
-
-Macedonia\*
-
-Malta
-
-Montenegro
-
-Netherlands
-
-Portugal
-
-Romania
-
-Slovenia\*
-
-Serbia\*
-
-Slovakia
-
-Spain
-
-Sweden
-
-Switzerland
-
-UK and jurisdictions
-
-Ukraine\*
+| Africa and Middle East | Asia Pacific | Europe | Latin America | North America |
+| --- | --- | --- | --- | --- |
+| Ghana | Australia | Albania | Argentina | Canada |
+| Kenya | Cambodia | Austria | Bolivia | U.S. |
+| Nigeria | Hong Kong | Belgium | Brazil |     |
+| Senegal | India\* | Bosnia Herzegovina | Chile |     |
+| South Africa | Japan | Bulgaria\* | Colombia |     |
+| Uganda | New Zealand | Croatia\* | Costa Rica |     |
+| Zambia\* | Philippines | Cyprus | Dominican Republic |     |
+|     | Malaysia | Czech Republic | Ecuador |     |
+|     | Singapore | Denmark | El Salvador |     |
+|     | South Korea\* | Estonia | Honduras |     |
+|     | Taiwan\* | France | Mexico |     |
+|     |     | Finland\* | Nicaragua |     |
+|     |     | Germany | Panama |     |
+|     |     | Greece | Paraguay\* |     |
+|     |     | Hungary | Peru |     |
+|     |     | Iceland | Uruguay |     |
+|     |     | Ireland | Venezuela |     |
+|     |     | Israel |     |     |
+|     |     | Italy |     |     |
+|     |     | Latvia |     |     |
+|     |     | Lithuania |     |     |
+|     |     | Luxembourg |     |     |
+|     |     | Macedonia\* |     |     |
+|     |     | Malta |     |     |
+|     |     | Montenegro |     |     |
+|     |     | Netherlands |     |     |
+|     |     | Portugal |     |     |
+|     |     | Romania |     |     |
+|     |     | Slovenia\* |     |     |
+|     |     | Serbia\* |     |     |
+|     |     | Slovakia |     |     |
+|     |     | Spain |     |     |
+|     |     | Sweden |     |     |
+|     |     | Switzerland |     |     |
+|     |     | UK and jurisdictions |     |     |
+|     |     | Ukraine\* |     |     |
 
 **The following additional requirements apply to alcohol advertisements targeting certain countries:**
 
@@ -818,7 +698,7 @@ Using our [Ads Policy](https://support.x.com/articles/20169693-twitter-ads-polic
 
 If you are interested in advertising on ‎\>x<‎ and want to learn more, please visit [business.x.com](https://business.x.com/).
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -827,7 +707,7 @@ If you are interested in advertising on ‎\>x<‎ and want to learn more, pleas
 Drugs and drug paraphernalia
 ============================
 
-We prohibit advertising of drugs and drug paraphernalia globally, with limited exemptions for approved cannabis advertisers in Canada and Thailand.
+We prohibit advertising of drugs and drug paraphernalia globally, with limited exemptions for approved cannabis advertisers in Canada, Thailand and the United States.
 
 This policy applies to monetization on ‎\>x<‎ and ‎\>x<‎’s paid advertising products.
 
@@ -846,7 +726,7 @@ Examples of drugs and drug paraphernalia include:
 
 This is a global prohibition, except for the country specific exemptions below. Advertisers must obtain pre-approval to run Drug and Drug Paraphernalia ads by first getting [certified](https://ads.x.com/en/help).
 
-##### Canada
+###### Canada
 
 We permit approved cannabis advertisers to target Canada, subject to the following restrictions:
 
@@ -862,7 +742,7 @@ We permit approved cannabis advertisers to target Canada, subject to the followi
 
 Contact ‎\>x<‎ if you are interested in this option.
 
-##### Thailand
+###### Thailand
 
 We permit approved cannabis advertisers to target Thailand, subject to the following restrictions:
 
@@ -881,7 +761,7 @@ We permit approved cannabis advertisers to target Thailand, subject to the follo
 *   Advertisers are responsible for complying with all laws and regulations and inserting the necessary warnings and disclosures prescribed by the law.
 *   Contact ‎\>x<‎ if you are interested in this option.
 
-##### United States
+###### United States
 
 We permit approved Cannabis (including CBD– cannabinoids) advertisers to target the United States, subject to the following restrictions:
 
@@ -915,7 +795,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or Posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -936,7 +816,7 @@ This policy applies to monetization on ‎\>x<‎ and ‎\>x<‎’s paid advert
 
 ###### Note
 
-**Note**: _Please refer to the country-specific policies section to determine restrictions which may be applicable per jurisdiction and obtain a prior authorization from ‎\>x<‎ by getting_ [certified](https://ads.x.com/en/help?ref=BTC)_._
+_Please refer to the country-specific policies section to determine restrictions which may be applicable per jurisdiction and obtain a prior authorization from ‎\>x<‎ by getting_ [certified](https://ads.x.com/en/help?ref=BTC)_._
 
 _A new certification request should be submitted for advertising different categories of content covered under this policy. Example: approval for NFTs and related products does not extend to cryptocurrency products or services; that request should be submitted separately._
 
@@ -944,11 +824,11 @@ Advertisements for financial products and services can target the below countrie
 
 **Asia Pacific**: Australia, Hong Kong, India, Indonesia, Japan, Malaysia, New Zealand, Philippines, Singapore\*, South Korea, Taiwan, Thailand, Vietnam
 
-**Europe, Middle East, and Africa**: Austria, Belgium\*, Bosnia and Herzegovina, Bulgaria, Croatia, Czech Republic, Denmark, Egypt, France, Germany, Ghana, Greece\*, Finland, Ireland, Israel, Italy, Kenya, Kuwait, Macedonia, Morocco, Netherlands, Nigeria, Norway, Oman, Pakistan, Poland, Portugal, Qatar\*, Romania, Russia\*, Saudi Arabia, Slovenia\*, Serbia, South Africa, Spain, Switzerland, Sweden, Tanzania, Turkey, Uganda, United Arab Emirates, UK and jurisdictions, Ukraine\*, Zambia.
+**Europe, Middle East, and Africa**: Austria, Belgium\*, Bosnia and Herzegovina, Bulgaria, Croatia, Czech Republic, Denmark, Egypt, France, Finland, Germany, Ghana, Greece, Hungary\*, Ireland, Israel, Italy, Kenya, Kuwait, Macedonia, Morocco, Netherlands, Nigeria, Norway, Oman, Pakistan, Poland, Portugal, Qatar\*, Romania, Russia\*, Saudi Arabia, Slovenia\*, Serbia, South Africa, Spain, Switzerland, Sweden, Tanzania, Turkey, Uganda, United Arab Emirates, UK and jurisdictions, Ukraine\*, Zambia.
 
 **North America and Latin America**: Argentina, Aruba, The Bahamas, Barbados, Bermuda, Brazil, Canada, Chile, Colombia, Costa Rica, Curacao, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Trinidad & Tobago, U.S., Uruguay, Venezuela
 
-_\*Belgium, Greece, Qatar, Russia, Singapore, Slovenia and Ukraine are not available for advertising cryptocurrency & DeFi products and services_
+_\*Belgium, Greece, Hungary, Qatar, Russia, Singapore, Slovenia and Ukraine are not available for advertising cryptocurrency & DeFi products and services_
 
 ###### What products or services are subject to this policy?
 
@@ -1009,6 +889,9 @@ _\* Financial Aggregators are only permitted in Australia, France, Japan, South 
     *   Financial instruments such as securities, trading services, asset management, and credit rating services
         *   Advertiser holds a license from the Hong Kong Securities and Futures Commission (“HSFC”)
     
+*   *   Banking, financial entities, credit and investment products/services
+        *   Advertiser holds the relevant authorisation for the activity advertised (Magyar Nemzeti Bank authorisation, or EU/EEA authorisation that validly passports that activity into Hungary).
+    
 *   *   Promotion of securities is prohibited.
     *   Peer to peer lending
         *   Advertiser holds an authorization from the Otoritas Jasa Keuangan (“OJK”)
@@ -1050,8 +933,8 @@ _\* Financial Aggregators are only permitted in Australia, France, Japan, South 
         *   Advertiser holds an authorization from a competent local authority or the Financial Supervisory Service
     
 *   *   Only financial entities, including entities providing investment and Financial Instrument services:
-    *   Advertiser holds a license directly from a Spanish regulator, or,
-    *   Advertiser holds one of the approved EU/EEA countries authorisation/registration covered by the MIFID
+        *   Advertiser holds a license directly from a Spanish regulator, or,
+        *   Advertiser holds one of the approved EU/EEA countries authorisation/registration covered by the MIFID
     
 *   *   Financial products and services
         *   Advertiser holds a Financial license
@@ -1186,10 +1069,10 @@ Advertising of below cryptocurrency and DeFI products or services is regulated a
 *   *   Advertiser holds a license(s) from the Minister of Finance through the Securities and Exchange Commission (“SEC”)
     
 *   *   Advertiser holds at least one of the below licenses:
-    *   Stored Value Facility license from Central Bank, UAE
-    *   Securities and Commodities Authority, UAE
-    *   Financial Services Regulatory Authority (“FSRA”)
-    *   Dubai Financial Services Authority (“DFSA”)
+        *   Stored Value Facility license from Central Bank, UAE
+        *   Securities and Commodities Authority, UAE
+        *   Financial Services Regulatory Authority (“FSRA”)
+        *   Dubai Financial Services Authority (“DFSA”)
     
 *   *   Advertiser holds a proof of registration or authorization with the Financial Conduct Authority (“FCA”)
     *   Promotion of crypto derivatives is prohibited
@@ -1208,7 +1091,7 @@ Advertising of the below NFT related content is permitted
 
 ###### Note
 
-**Note**_: Advertisers also remain subject to all other Ads Policies, including the [Deceptive and Fraudulent Content](https://business.x.com/en/business-and-advertising/deceptive-and-fraudulent-content) Policy._
+_Advertisers also remain subject to all other Ads Policies, including the [Deceptive and Fraudulent Content](https://business.x.com/en/business-and-advertising/deceptive-and-fraudulent-content) Policy._
 
 *   *   Advertiser holds a license or authorization from the Securities and Exchange Commission (CVM) for NFTs related to securities and from the Central Bank of Brazil (BCB) for NFTs related to tradable tokens
     
@@ -1225,7 +1108,7 @@ Advertising of Blockchain games is only permitted once the advertiser meets coun
 
 ###### Note
 
-**Note**_: Advertisers need to obtain a prior authorization from ‎\>x<‎ by getting [certified](https://ads.x.com/en/help?ref=BTC)._
+_Advertisers need to obtain a prior authorization from ‎\>x<‎ by getting [certified](https://ads.x.com/en/help?ref=BTC)._
 
 *   *   Pay-to-play Blockchain games based on chance are prohibited
     *   Free-to-play Blockchain games based on chance are permitted
@@ -1271,7 +1154,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -1294,7 +1177,7 @@ This policy applies to monetization on ‎\>x<‎ and ‎\>x<‎’s paid advert
 
 ###### Note
 
-**Note**: In certain cases listed below, advertisers are only permitted if they have prior authorization from ‎\>x<‎. Authorization starts with being in touch with a ‎\>x<‎ account team. Instructions for contacting ‎\>x<‎ are included in each case.
+In certain cases listed below, advertisers are only permitted if they have prior authorization from ‎\>x<‎. Authorization starts with being in touch with a ‎\>x<‎ account team. Instructions for contacting ‎\>x<‎ are included in each case.
 
 ##### What products or services are subject to this policy?
 
@@ -1351,12 +1234,12 @@ The following additional requirements apply to gambling content advertisements t
 ###### Australia
 
 *   The following are permitted with restrictions:
-*   Fantasy Sports
-*   Daily fantasy sports
-*   Sports betting
-*   Online lotteries
-*   Licensed brick-and-mortar casinos
-*   Racing boards
+    *   Fantasy Sports
+    *   Daily fantasy sports
+    *   Sports betting
+    *   Online lotteries
+    *   Licensed brick-and-mortar casinos
+    *   Racing boards
 
 ###### Austria
 
@@ -1364,7 +1247,7 @@ The following additional requirements apply to gambling content advertisements t
 
 ###### Belgium
 
-*   Brick-and-mortar casinos, online poker advertisements are permitted long as the advertiser is licensed by the [Belgium Gaming Commission](https://www.gamingcommission.be/opencms/opencms/jhksweb_en/home/). These advertisers are only allowed with prior authorization from ‎\>x<‎.
+*   Brick-and-mortar casinos, online poker advertisements are permitted long as the advertiser is licensed by the [Belgium Gaming Commission](https://www.gamingcommission.be/en/homepage). These advertisers are only allowed with prior authorization from ‎\>x<‎.
 *   Fantasy Sports ads are permitted.
 *   Sites driving traffic to gambling operators in Belgium (except lottery aggregators) -- such as affiliates, tips or odds sites -- are permitted as long as they do not require a licence or other permission for their activities. These advertisers are only allowed with prior authorization from ‎\>x<‎. If an advertiser’s status changes in this regard, or the advertiser is the subject of any ruling of a legal, regulatory authority, or industry body pertinent to their activities, the advertiser must inform ‎\>x<‎ immediately.
 
@@ -1378,7 +1261,7 @@ The following additional requirements apply to gambling content advertisements t
 
 ###### Bulgaria
 
-*   Advertisers must be licensed by the [State Commission for Gambling in Bulgaria](http://www.dkh.minfin.bg/en/).
+*   Advertisers must be licensed by the State Commission for Gambling in Bulgaria.
 *   Ads for sports, culture, healthcare, education, or social welfare events sponsored by gambling operators are allowed.
 
 ###### Canada
@@ -1437,7 +1320,7 @@ The following additional requirements apply to gambling content advertisements t
 
 ###### France
 
-*   Online casino games, sports betting, and lottery ads are permitted provided advertisers targeting France are licensed by the Autorité de Régulation des Jeux en Ligne ([ARJEL](http://www.arjel.fr/-Liste-des-operateurs-agrees-.html)). These advertisers are only allowed with prior authorization from ‎\>x<‎.
+*   Online casino games, sports betting, and lottery ads are permitted provided advertisers targeting France are licensed by the Autorité de Régulation des Jeux en Ligne ([ARJEL](https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees)). These advertisers are only allowed with prior authorization from ‎\>x<‎.
 *   Fantasy sports ads are permitted.
 *   Sites driving traffic to gambling operators in France -- (except lottery aggregators) such as affiliates, tips or odds sites -- are permitted, as long as they do not require a license or other permission for their activities. If an advertiser’s status changes in this regard, or they are the subject of any ruling of a legal, regulatory authority, or industry body pertinent to their activities, they must inform ‎\>x<‎ immediately. These advertisers are only allowed with prior authorization from ‎\>x<‎.
 *   Advertisers are responsible for ensuring that their landing pages provide a warning against excessive or pathological gambling, and that their websites operate on a “.fr” domain
@@ -1507,9 +1390,9 @@ The following additional requirements apply to gambling content advertisements t
 ###### Macedonia
 
 *   Online gambling, sports betting, bingos and brick and mortar casinos ads are permitted provided:
-*   The advertisers targeting Macedonia are licensed by the [Ministry of Finance of the Republic of Macedonia](http://www.finance.gov.mk/)
-*   Ads and landing pages must comply with all rules and regulations as set out by the Ministry of Finance of the Republic of Macedonia
-*   These advertisers are only allowed with prior authorization from ‎\>x<‎.
+    *   The advertisers targeting Macedonia are licensed by the [Ministry of Finance of the Republic of Macedonia](http://www.finance.gov.mk/)
+    *   Ads and landing pages must comply with all rules and regulations as set out by the Ministry of Finance of the Republic of Macedonia
+    *   These advertisers are only allowed with prior authorization from ‎\>x<‎.
 
 ###### Mexico
 
@@ -1627,7 +1510,7 @@ The following additional requirements apply to gambling content advertisements t
 
 ###### UK
 
-*   Online casinos, sports betting, bingo, and lottery advertising targeting the United Kingdom are permitted provided advertisers are licensed by the [UK Gambling Commission](http://www.gamblingcommission.gov.uk/Home.aspx).
+*   Online casinos, sports betting, bingo, and lottery advertising targeting the United Kingdom are permitted provided advertisers are licensed by the [UK Gambling Commission](https://www.gamblingcommission.gov.uk/).
 *   Operators licensed solely by a white listed UK Jurisdiction (currently Antigua & Barbuda, Alderney, Gibraltar, Guernsey, the Isle of Man, Jersey, Malta, and Tasmania) may only target the jurisdiction the license is from.
 *   Sites driving traffic to gambling operators in the UK -- (except lottery aggregators) such as affiliates, tips or odds sites -- are permitted, as long as they do not require a license or other permission for their activities. If an advertiser’s status changes in this regard, or they are the subject of any ruling of a legal, regulatory authority, or industry body pertinent to their activities, they must inform ‎\>x<‎ immediately. These advertisers are only allowed with prior authorization from ‎\>x<‎.
 *   Fantasy sports ads are permitted.
@@ -1677,7 +1560,7 @@ Using our [Ads Policy](https://help.x.com/business-and-advertising/ads-policies)
 
 If you are interested in advertising on ‎\>x<‎ and want to learn more, please visit [business.x.com](https://business.x.com/).
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -1687,8 +1570,6 @@ Health and pharmaceutical products and services
 ===============================================
 
 We allow healthcare advertising in select regions with restrictions on claims and treatments. See where healthcare ads are allowed and what rules apply.
-
-##### Healthcare
 
 This policy applies to monetization on ‎\>x<‎ and ‎\>x<‎’s paid advertising products.
 
@@ -1705,30 +1586,30 @@ In certain cases listed below, accounts are only permitted to advertise if they 
 This policy applies, but is not limited, to:
 
 *   Pharmacies
-*   Online pharmacies
-*   Brick and mortar pharmacies
-*   Compounding (custom prescription) pharmacies
-*   Pet pharmacies
+    *   Online pharmacies
+    *   Brick and mortar pharmacies
+    *   Compounding (custom prescription) pharmacies
+    *   Pet pharmacies
 *   Pharmaceutical and medical products
-*   Controlled, prescription, and non-prescription pharmaceuticals
-*   Pharmaceutical manufacturers
-*   Informational sites or blogs focusing on prescription drugs
-*   Regulated medical devices
-*   Prescription medication discount cards
-*   Clinical trials
-*   Emergency contraceptives, such as the morning-after pill and birth control pills
+    *   Controlled, prescription, and non-prescription pharmaceuticals
+    *   Pharmaceutical manufacturers
+    *   Informational sites or blogs focusing on prescription drugs
+    *   Regulated medical devices
+    *   Prescription medication discount cards
+    *   Clinical trials
+    *   Emergency contraceptives, such as the morning-after pill and birth control pills
 *   Products which imply or claim to diagnose, cure, mitigate, treat or prevent disease, medical conditions, or addiction, and/or significantly influence mood or the speed or extent of recovery, weight loss, or muscle growth
 *   Health and wellness supplements and substances (also known as health, dietary, food, nutrition, or weight loss supplements)
-*   Supplements which contain anabolic steroids, or are marketed using references to steroid or steroid-like substances
-*   Supplements which look distinctly similar to prescription drugs (e.g. by look or name), cause doubt on the safety or adequacy of an approved medical product, or promote excessive or unsafe consumption
+    *   Supplements which contain anabolic steroids, or are marketed using references to steroid or steroid-like substances
+    *   Supplements which look distinctly similar to prescription drugs (e.g. by look or name), cause doubt on the safety or adequacy of an approved medical product, or promote excessive or unsafe consumption
 *   Healthcare communications (Disease Awareness)
 *   Medical and cosmetic services
-*   Abortion clinics
-*   Abortion advocacy
-*   Botox treatment
-*   Prenatal gender selection products and services
-*   Telemedicine
-*   Mail order pharmacy
+    *   Abortion clinics
+    *   Abortion advocacy
+    *   Botox treatment
+    *   Prenatal gender selection products and services
+    *   Telemedicine
+    *   Mail order pharmacy
 
 ###### What products and services are not subject to this policy?
 
@@ -1739,7 +1620,7 @@ This policy generally does not apply to:
 *   STI/STD clinics
 *   Non-prescription contraceptives, such as condoms or over-the-counter spermicides, vaginal sponges, etc., if available in a targeted country.
 *   Lubricants
-*   Ads cannot contain sexual content, link to sexual content, or link to any other prohibited content. See our [adult and sexual products and services policy](https://business.x.com/en/business-and-advertising/adult-or-sexual-products-and-services)for information on sexual content in ads.
+*   Ads cannot contain sexual content, link to sexual content, or link to any other prohibited content. See our [adult and sexual products and services policy](https://business.x.com/en/business-and-advertising/adult-or-sexual-products-and-services) for information on sexual content in ads.
 
 ###### How does this policy vary from country to country?
 
@@ -1825,7 +1706,7 @@ Advertisements for licensed over-the-counter (“OTC”) medications are permitt
 *   The advertising of prenatal gender determination technology, medicines, or kits are not permitted.
 *   Promotion of OTC drugs is permitted. The advertisers may only target India and all ads should comply with [The Drug and Cosmetic Act, 1940](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf), [The Drugs and Magic Remedies (Objectionable Advertisement) Act, 1954](https://www.indiacode.nic.in/bitstream/123456789/1412/1/195421.pdf) and [The Drugs and Cosmetics Rules, 1945](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf) or any law for time being in force.
 *   Promotion of telemedicine is permitted. The advertisers may only target India and are only allowed with prior authorization from ‎\>x<‎.
-    *   **Note**: Telemedicine ads promoting individual doctors/ practitioners are prohibited. Ads must conform to the provisions of [Telemedicine Guidelines 2020](https://www.mohfw.gov.in/pdf/Telemedicine.pdf) and the regulations of the [National Medical Commission](https://www.nmc.org.in/rules-regulations/code-of-medical-ethics-regulations-2002)
+    *   **Note**: Telemedicine ads promoting individual doctors/ practitioners are prohibited. Ads must conform to the provisions of [Telemedicine Guidelines 2020](https://www.mohfw.gov.in/pdf/Telemedicine.pdf) and the regulations of the [National Medical Commission](https://www.nmc.org.in/page/rules-regulations-rules-regulations-of-erstwhile-mci-code-of-medical-ethics-regulations-2002)
 
 ###### Indonesia
 
@@ -1913,7 +1794,7 @@ Advertisements for licensed over-the-counter (“OTC”) medications are permitt
 
 ###### Poland
 
-*   OTC drugs advertised must not be included on the [Government Reimbursement Drugs List](http://bil.aptek.pl/servlet/specjalista_f/list?newSearch=true).
+*   OTC drugs advertised must not be included on the [Government Reimbursement Drugs List](https://www.gov.pl/web/zdrowie/obwieszczenia-ministra-zdrowia-lista-lekow-refundowanych).
 
 ###### Philippines
 
@@ -1950,7 +1831,7 @@ Advertisements for licensed over-the-counter (“OTC”) medications are permitt
 ###### Singapore
 
 *   Cosmetic products are allowed with restrictions.
-*   Only licensed hospitals, medical clinics, clinical laboratories, and healthcare institutions that are listed in the [HCI Directory](http://hcidirectory.sg/hcidirectory/) may advertise medical services.
+*   Only licensed hospitals, medical clinics, clinical laboratories, and healthcare institutions that are listed in the [HCI Directory](https://eservices.healthhub.sg/public/directory) may advertise medical services.
 
 ###### Slovenia
 
@@ -1963,10 +1844,10 @@ Advertisements for licensed over-the-counter (“OTC”) medications are permitt
 
 *   Promotion of OTC drugs (no scheduled substance, schedule 0 or schedule 1 substance) is permitted
     *   Advertisers must be licensed by SAPHRA
-    *   Advertising must comply with [South African Code of Marketing Practice for Health Products](https://www.marketingcode.co.za/wp-content/uploads/2018/08/MCA-CODE-OF-MARKETING-PRACTICE-v15-approved-AGM-2022.pdf) as well as any other relevant local laws such as the Consumer Protection Act of 2008
+    *   Advertising must comply with [South African Code of Marketing Practice for Health Products](https://www.marketingcode.co.za/the-code-and-guidelines-for-interpretation/) as well as any other relevant local laws such as the Consumer Protection Act of 2008
 *   Promotion of online and offline pharmacies is permitted
     *   Advertisers must be registered with the South African Pharmacy Council and SAHPRA
-    *   Advertising should also comply with applicable local laws including the regulations of [Good Pharmacy Practice in South Africa](https://pharmcouncil.co.za/Media/Default/Documents/Rules%20published%20in%20terms%20of%20section%2035A%20of%20the%20Pharmacy%20Act%2053%20of%201974.pdf) and [Codes of Conduct](https://www.pharmcouncil.co.za/media/default/documents/Code_of_Conduct_for_pharmacists_and_registered_persons_\(2008\).pdf) and the [South African Code of Marketing Practice for Health Products](https://www.marketingcode.co.za/wp-content/uploads/2018/08/MCA-CODE-OF-MARKETING-PRACTICE-v15-approved-AGM-2022.pdf).
+    *   Advertising should also comply with applicable local laws including the regulations of [Good Pharmacy Practice in South Africa](https://pharmcouncil.co.za/Media/Default/Documents/Rules%20published%20in%20terms%20of%20section%2035A%20of%20the%20Pharmacy%20Act%2053%20of%201974.pdf) and [Codes of Conduct](https://www.pharmcouncil.co.za/media/default/documents/Code_of_Conduct_for_pharmacists_and_registered_persons_\(2008\).pdf) and the [South African Code of Marketing Practice for Health Products](https://www.marketingcode.co.za/the-code-and-guidelines-for-interpretation/).
 
 ###### South Korea
 
@@ -2068,7 +1949,7 @@ Using our [Ads Policy](https://support.x.com/articles/20169693-twitter-ads-polic
 
 If you are interested in advertising on ‎\>x<‎ and want to learn more, please visit [business.x.com](https://business.x.com/).
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -2100,7 +1981,7 @@ Political Content ads and Political Campaigning ads are subject to this policy:
 
 ##### **How does this policy vary from country to country?**
 
-##### Political content ads
+###### Political content ads
 
 Political Content ads are permitted in the following countries: Argentina, Australia, Chile, Colombia, Ecuador, Ghana, India, Indonesia, Israel, Japan, Mexico, Peru, Saudi Arabia, South Africa, United Arab Emirates, United Kingdom and the United States. Kindly refer to country specific nuances for details.
 
@@ -2112,15 +1993,15 @@ Advertisements are subject to following restrictions:
     *   False or misleading information intended to undermine public confidence in an election.
 *   Advertisers must comply with any applicable laws regarding disclosure and content requirements. Such compliance is the sole responsibility of the advertiser.
 
-##### India
+###### India
 
 *   Advertisements from government official entities or agencies are permitted. Such advertisers must obtain pre-approval to run ads by first getting [certified](https://ads.x.com/en/help/ads-pre-authorization/political-ads-certification).
 
-##### Israel
+###### Israel
 
 *   Advertisers must obtain pre-approval to run ads by first getting [certified](https://ads.x.com/en/help/ads-pre-authorization/political-ads-certification).
 
-##### **Political campaigning ads**
+###### **Political campaigning ads**
 
 Political campaigning ads are permitted in the following countries: Argentina, Australia, Colombia, Ecuador, Ghana, Japan, Indonesia, Israel, Mexico, Panama, Peru, South Africa, United Kingdom and the United States. Kindly refer to country specific nuances for details.
 
@@ -2144,11 +2025,11 @@ Political campaigning ads are permitted in the following countries: Argentina, A
 ###### Israel
 
 *   Advertisers must comply with transparency and other requirements as required by Israeli law. Specifically, during election periods (i.e. 90 days prior to election day through election day itself):
-*   the identity of the person/entity that ordered the election ad and their contact information must be shown within the ad,
-*   the ad must not feature children under 15, and,
-*   the ad must not feature the name or image of a member of the Israeli security forces who was injured or killed due to being a member of the security forces or the name or image of a victim of hostile action, without their explicit written consent (or family consent if deceased, with no family objections). Ads also must not portray the Israeli Defence Forces as affiliated with or identified with any party or candidate.
+    *   the identity of the person/entity that ordered the election ad and their contact information must be shown within the ad,
+    *   the ad must not feature children under 15, and,
+    *   the ad must not feature the name or image of a member of the Israeli security forces who was injured or killed due to being a member of the security forces or the name or image of a victim of hostile action, without their explicit written consent (or family consent if deceased, with no family objections). Ads also must not portray the Israeli Defence Forces as affiliated with or identified with any party or candidate.
 
-##### **Political Ads Library**
+###### **Political Ads Library**
 
 In order to give the public an opportunity to find out details about all political campaigning ads running on our platform, users can access the disclosure report [here](https://business.x.com/en/business-and-advertising/political-ads-disclosure).
 
@@ -2168,7 +2049,7 @@ Review our guidelines and make sure you understand the requirements for your bra
 
 If you are an advertiser whose account or Posts are under review and you would like to check on the status or request an expedited review, please log in to [ads.x.com](http://ads.x.com/) and file a support ticket using the Help button in the top right corner of your ads dashboard.
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
 
@@ -2243,6 +2124,6 @@ Tobacco accessories and paraphernalia ads promote products used with tobacco or 
 
 If you have questions about our policies, please click [here](https://x.com/messages/compose?recipient_id=1673849423359623170) to DM @AdSupport
 
-###### Ready to get started?
+##### Ready to get started?
 
 [Create your ad](https://ads.x.com/)
