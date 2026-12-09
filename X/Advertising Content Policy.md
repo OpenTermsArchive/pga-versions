@@ -5,8 +5,6 @@ X Ads policies
 
 X Advertising Policies apply to monetization on X and X’s paid advertising products.
 
-###### Note
-
 Advertisers on X are responsible for their [X Ads](https://business.x.com/en/business-and-advertising/how-x-ads-work). This means following all applicable laws and regulations, creating honest ads, and advertising safely and respectfully. This article describes our advertising policies. Our policies require you to follow the law, but they are not legal advice.
 
 In addition to X Ads Policies, advertisers must follow X’s [Terms of Service](https://twitter.com/en/tos), [X Rules](https://business.x.com/en/rules-and-policies/x-rules), and all the policies on our [Help Center](https://business.x.com/en/business-and-advertising) governing use of our services. Please take a moment to review them.
