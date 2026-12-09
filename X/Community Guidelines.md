@@ -2592,8 +2592,6 @@ Moments is about highlighting the smart, witty, and innovative content created b
 
 Some Moments created by the ‎\>x<‎ Curation team may include additional text beneath the title or between posts, called Annotations. This text is meant to add context to the Moment and may be a summary of a developing situation, historical details, or a translation of a post in the Moment. If Annotations are not sourced from a post in the Moment, they should be easily verifiable or attributed to a source.
 
-###### Note
-
 If you have a comment, question, or concern about the curated content you see on ‎\>x<‎ Moments, let us know.
 
 - - -
