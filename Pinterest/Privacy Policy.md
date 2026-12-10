@@ -8,7 +8,7 @@ Table of contents
 State Privacy Law Disclosure & Notice at Collection
 ===================================================
 
-**This applies only if you are a resident of a US state governed by a state-level privacy law. This page also serves as our California Notice at Collection.**
+**This US State Privacy Law Disclosure & Notice at Collection applies only if you are a resident of a US state governed by a state-level privacy law. This page also serves as our California Notice at Collection.**
 
 Summary of changes
 ==================
@@ -20,15 +20,14 @@ Thank you for using Pinterest!
 
 Our mission is to bring everyone the inspiration to create a life they love. To do that, we show you personalised content and ads we think you’ll be interested in based on information we collect from you and other parties.
 
-We wrote this policy to help you understand what information we collect, how we use it and what choices you have regarding it. Some of the concepts below are a little technical, but we’ve tried our best to explain things in a simple and clear way.  
-  
+We wrote this policy to help you understand what information we collect, how we use it and what choices you have regarding it. Some of the concepts below are a little technical, but we’ve tried our best to explain things in a simple and clear way.
 
 Scope of the Privacy Policy
 ===========================
 
-This is Pinterest’s global Privacy Policy, and it covers Pinterest websites, apps, services (including our advertising technology services), technologies, APIs, widgets or any other , such as Shuffles, or features that we and our affiliated companies offer (collectively with our affiliates, “Pinterest” and “Services”). We have highlighted below where a particular section applies to you based on where you live.
+This is Pinterest’s global Privacy Policy, and it covers Pinterest websites, apps, services (including our advertising technology services), technologies, APIs, widgets or any other products or services, such as Shuffles, or features that we and our affiliated companies offer (collectively with our affiliates, “Pinterest” and “Services”). We have highlighted below where a particular section applies to you based on where you live.
 
-For the purposes of the General Data Protection Regulation (‘**GDPR**’), if you are a resident in the EEA, Switzerland, and the UK, Pinterest Europe Ltd. and Pinterest, Inc. are joint data controllers of your personal data. Pinterest Europe Ltd. is an Irish company with its registered office at Waterloo Exchange, 3rd Floor, Waterloo Road, Dublin 4, Ireland. Pinterest, Inc. is a US company with its registered office at 651 Brannan St., San Francisco, CA 94107, USA. Pinterest Europe Ltd is the responsible controller for fulfilling key obligations under the GDPR. If you have any questions about our data processing activities, please contact our .
+For the purposes of the General Data Protection Regulation (‘**GDPR**’), if you are a resident in the EEA, Switzerland, and the UK, Pinterest Europe Ltd. and Pinterest, Inc. are joint data controllers of your personal data. Pinterest Europe Ltd. is an Irish company with its registered office at Waterloo Exchange, 3rd Floor, Waterloo Road, Dublin 4, Ireland. Pinterest, Inc. is a US company with its registered office at 651 Brannan St., San Francisco, CA 94107, USA. Pinterest Europe Ltd is the responsible controller for fulfilling key obligations under the GDPR. If you have any questions about our data processing activities, please contact our Data Protection Officer.
 
 We collect information in a few different ways
 ==============================================
@@ -37,7 +36,7 @@ We collect information in a few different ways
 
 When you use our Services, you voluntarily share certain information.
 
-*   **Account information**: When you join our Services, we collect information such as your name, email address, date of birth, gender, country of residence, interests and preferred language. Depending on where you live, you may also have the option to provide your , and if you have a business account to add race and ethnicity information to your profile.
+*   **Account information**: When you join our Services, we collect information such as your name, email address, date of birth, gender, country of residence, interests and preferred language. Depending on where you live, you may also have the option to provide your phone number, and if you have a business account to add race and ethnicity information to your profile.
 *   **Content**: We collect information when you save or upload Pins, photos or other content, interact with Pins or other content (for example, commenting or adding a Pin), or where you send messages and interact with other users or features that are supported by generative artificial intelligence technology.
 *   **Precise location information**: Depending on where you live, you can choose to share your precise location using your device settings.
 *   **Your communications with us**: If you contact us for customer support or otherwise communicate with us, we collect the content of these communications.
@@ -48,8 +47,8 @@ When you use our Services, you voluntarily share certain information.
 When you use a website, mobile application, connected TV or other internet service, certain internet and electronic network activity information gets created and logged automatically. This is also true when you use Pinterest or other websites, apps or devices that use our Services. Here are some of the types of information we collect:
 
 *   **Device information**: We collect information about the devices you use to access our Services, including the type of device, operating system, network service provider, settings and unique device identifiers.
-*   **Log data**: Our servers record information (“log data”), including information that your browser automatically sends whenever you visit a website, or that your mobile app or device automatically sends when you’re using it. This log data includes, for example, your Internet Protocol (IP) address, activity on websites or apps you visit that incorporate our Services (such as the “Save” button) browser type and settings, and the date and time of when you accessed the Services. You can .
-*   **Information from cookies and similar technologies**: We also use ‘cookies’ or similar technologies to obtain log data. For example, we use cookies to store your language preferences or other settings so you don‘t have to set them up every time you visit Pinterest. For more information about how we use cookies, please review our .
+*   **Log data**: Our servers record information (“log data”), including information that your browser automatically sends whenever you visit a website, or that your mobile app or device automatically sends when you’re using it. This log data includes, for example, your Internet Protocol (IP) address, activity on websites or apps you visit that incorporate our Services (such as the “Save” button) browser type and settings, and the date and time of when you accessed the Services. You can learn more about the log data we collect here.
+*   **Information from cookies and similar technologies**: We also use ‘cookies’ or similar technologies to obtain log data. For example, we use cookies to store your language preferences or other settings so you don‘t have to set them up every time you visit Pinterest. For more information about how we use cookies, please review our Cookie Policy.
 *   **Usage data and inferences**: We use your activity – such as which Pins you click on, terms you search for, boards you create, voice transcripts and any text that you add in a comment or description – along with other information you’ve provided when you first signed up and information from our partners and advertisers to make inferences about you and your preferences. For example, if you create a board about travel, we may infer that you are a travel enthusiast. We may also infer other information, such as your education or professional experience. We may also collect data about how you use and interact with our Services to detect suspicious behaviour and prevent fraud.
 *   **Location information**: We use your IP address to infer your approximate location, even if you don't choose to share your precise location, and photos that you share may include information about the location where they were taken.
 *   **User choices**: We will keep a record of choices you’ve selected in your settings, including privacy settings and whether you have enabled notifications.
@@ -58,11 +57,11 @@ When you use a website, mobile application, connected TV or other internet servi
 
 We also receive information about you and your activity outside Pinterest from our affiliates, advertisers, partners and other third parties we work with. For example:
 
-*   **Third-party platforms**: If you register for or log in to the Service using a third-party platform (such as Facebook or Google), they will furnish certain information to us to facilitate your account creation or login with us. In addition, if you to our Services, we may use information from those accounts to improve your experience. Further, some third-party applications use Pinterest features such as our ‘Save’ button, or you can install our ‘Save’ button for your browser. If so, we collect log data from those sites or apps, including usage data.
-*   **Technical service partners**: We sometimes receive information about you from technical service partners, including from marketing firms, as well as from partners that help us power the ads we show to you on and off Pinterest (learn more ).
-*   **Advertisers or other partners**: Online advertisers and other third parties provide information to us about you to measure, report on or improve the performance of ads that we show you on and off Pinterest, or to help us better understand what kinds of ads to show you. For example, we may receive information about your visits to an advertiser's site, or purchases you made from them, or information about your interests from a third-party service, which we might use to help show you ads on and off Pinterest. Sometimes we get this information through a tag (a piece of code an advertiser puts on their site) or similar technologies that may collect personal data, such as identifiers, as well as insights for us and our ad partners about activity on their website or app. and the types of information that advertisers or other third parties share with us. Depending on where you live, we may also receive information from data providers.
+*   **Third-party platforms**: If you register for or log in to the Service using a third-party platform (such as Facebook or Google), they will furnish certain information to us to facilitate your account creation or login with us. In addition, if you connect your third-party accounts to our Services, we may use information from those accounts to improve your experience. Further, some third-party applications use Pinterest features such as our ‘Save’ button, or you can install our ‘Save’ button for your browser. If so, we collect log data from those sites or apps, including usage data.
+*   **Technical service partners**: We sometimes receive information about you from technical service partners, including from marketing firms, as well as from partners that help us power the ads we show to you on and off Pinterest (learn more here).
+*   **Advertisers or other partners**: Online advertisers and other third parties provide information to us about you to measure, report on or improve the performance of ads we show you on and off Pinterest, or to help us better understand what kinds of ads to show you. For example, we may receive information about your visits to an advertiser's site, or purchases you made from them, or information about your interests from a third-party service, which we might use to help show you ads on and off Pinterest. Sometimes we get this information through the Pinterest tag (a piece of code an advertiser puts on their site) or an affiliate tag, which delivers personal data, such as identifiers, as well as insights to us and our ad partners about actions that a person takes on their website after viewing an ad on our Services. Learn more about the Pinterest Tag and the types of information advertisers or other third parties share with us. Depending on where you live, we may also receive information from data providers.
 
-You can control how we use this information to personalise your experience and the ads you see on Pinterest in your .
+You can control how we use this information to personalise your experience and the ads you see on Pinterest in your Privacy and Data Settings.
 
 How we use the info we collect
 ==============================
@@ -70,20 +69,20 @@ How we use the info we collect
 **We’re committed to showing you content that’s relevant, interesting and personal to you. To do that, we use your information to provide and improve your experience, including to:**
 
 *   Identify you when you use our Services.
-*   Recommend Pins, boards or content you might like based on your activity on our Services and your off-site behaviour. For example, if we see you’re into cooking-related ads or content on Pinterest, we may suggest food-related Pins to you. Similarly, if you visit websites that sell electric guitars, we may suggest guitar Pins to you. For more information on how we recommend content to you, please visit our . We also use the YouTube API Services to serve content (governed by ).
+*   Recommend Pins, boards or content you might like based on your activity on our Services and your off-site behaviour. For example, if we see you’re into cooking-related ads or content on Pinterest, we may suggest food-related Pins to you. Similarly, if you visit websites that sell electric guitars, we may suggest guitar Pins to you. For more information on how we recommend content to you, please visit our Terms of Service. We also use the YouTube API Services to serve content (governed by Google’s Privacy Policy).
 *   respond to your questions or comments.
 *   Build your community on our Services. We use your info to suggest other people who have similar interests. For example, if you follow interior design boards, we may suggest interior designers that you might like. We also use data to help your friends and contacts find you on Pinterest. For example, people can search for your account on Pinterest using your email address. If you previously chose to sync your contacts with your Pinterest account, we will process certain information about your contacts who are Pinterest users to help you find them on our Services.
 *   Allow searching with photos, if you choose. For example, if you take a photo of a pair of shoes or a piece of furniture you like, you can ask us to show you similar items. You can opt in to this in your device operating system settings.
 *   Depending on where you live, and with your consent, identify your precise location and customise your experience on our Services. For example, if we know that you’re near a retailer, we may show you Pins from that retailer that may be of interest to you. You can opt in to (and out of) this in your device operating system settings.
-*   Improve the products and services of our family of companies and offer new features. For example, using information (such as Pins, regardless of when they were posted) to train, develop and improve our technology such as our machine learning models and our generative artificial intelligence models. This includes, for example, Pinterest’s , which is trained on images in Pins posted to our Services. Learn more about our features supported by our generative artificial intelligence technology .
+*   Improve the products and services of our family of companies and offer new features. For example, using information (such as Pins, regardless of when they were posted) to train, develop and improve our technology such as our machine learning models and our generative artificial intelligence models. This includes, for example, Pinterest’s body type technology, which is trained on images in Pins posted to our Services. Learn more about our features supported by our generative artificial intelligence technology here.
 *   Create aggregated or de-identified information that cannot reasonably be used to identify you. Pinterest processes, maintains and uses this information only in a de-identified fashion for the purposes set out in this Privacy Policy and will not attempt to re-identify such information.
-*   Send you updates, including by email, push notification, SMS or phone. You can unsubscribe from our promotional emails at any time and decide to by updating your .
+*   Send you updates, including by email, push notification, SMS or phone. You can unsubscribe from our promotional emails at any time and decide to stop getting other notifications by updating your settings.
 
 **We use your information in our efforts to improve our Services, keep our users and the public safe, and protect legal interests. To do so, we:**
 
 *   Monitor your activity and messages on our Services to detect spam, enforce our Terms and policies, such as removing you if you are underage, or activity that poses a risk to our community or the public. This can include working with law enforcement to keep Pinterest safe. We may also use, or work with vendors who use, automated tools to scan and analyse your messages to detect harmful or unlawful content.
 *   Analyse users’ log data, device information and usage data to identify and investigate suspicious behaviour, fraudulent activity or violations of our policies or Terms.
-*   Conduct , as appropriate. This may include facial age estimation and matching your face against a government ID.
+*   Conduct age verification, as appropriate. This may include facial age estimation and matching your face against a government ID.
 *   May access and share user information in relation to a legal claim, litigation, regulatory proceeding or policy violation.
 *   Conduct analytics and research on who is using our Services and what they are doing. For example, by logging how often people use two different versions of a feature on Pinterest, we can understand which version is better.
 
@@ -91,13 +90,13 @@ How we use the info we collect
 
 Specifically, we use the information we collect to:
 
-*   Decide which ads to show you directly on Pinterest, and, depending on where you live, enabling Pinterest directly or through partners to show you ads both and Pinterest. For example, if you show an interest in camping tents on Pinterest or browse sleeping bags on one of our partner’s websites, we may show you ads for other outdoor products on Pinterest, or, for example, depending on your location, when you’re streaming a show on your connected TV. Depending on your age, location and privacy settings, we customise the ads we show you by identifying your interests based on your on-site and off-site activities, associating devices that may relate to the same person or household, as well as by using information we receive from ad partners or other third parties. We also offer features supported by generative artificial intelligence to enable our advertisers to add limited content to their ads. Where we use cookies to identify your off-site interests, we’ll get your consent where required.
-*   Advertise Pinterest products and services to you on other sites and apps. To do this, we disclose information such as cookie IDs, your IP address or a hashed version of your email address to third parties, such as Facebook Ads, Google Marketing Platform and others, who may combine that information with other information they already have about you and deliver ads about Pinterest to you. about our marketing practices off Pinterest and how to opt out.
-*   Tell our ad partners how their ads are doing, and how to make them better. We disclose information about the ads you see or interact with to our advertisers and third-party companies to improve the performance of the ads that we or they use to measure or improve the delivery and performance of ads or content on websites and apps. Some of this information is aggregated. For example, we would report to an advertiser that a certain percentage of people who viewed a Pin went on to visit that advertiser's site. Depending on where you live and your settings, we may also disclose this information at an individual level. For example, we would let an advertiser know that a particular Pin has been saved by certain people. To find out more about reporting on ads please .
+*   Decide which ads to show you directly on Pinterest, and, depending on where you live, enabling Pinterest directly or through partners to show you ads both on and off Pinterest. For example, if you show an interest in camping tents on Pinterest or browse sleeping bags on one of our partner’s websites, we may show you ads for other outdoor products on Pinterest, or, for example, depending on your location, when you’re streaming a show on your connected TV. Depending on your age, location and privacy settings, we customise the ads we show you by identifying your interests based on your on-site and off-site activities, associating devices that may relate to the same person or household, as well as by using information we receive from ad partners or other third parties. We also offer features supported by generative artificial intelligence to enable our advertisers to add limited content to their ads. Where we use cookies to identify your off-site interests, we’ll get your consent where required.
+*   Advertise Pinterest products and services to you on other sites and apps. To do this, we disclose information such as cookie IDs, your IP address or a hashed version of your email address to third parties, such as Facebook Ads, Google Marketing Platform and others, who may combine that information with other information they already have about you and deliver ads about Pinterest to you. Learn more about our marketing practices off Pinterest and how to opt out.
+*   Tell our ad partners how their ads are doing, and how to make them better. We disclose information about the ads you see or interact with to our advertisers and third-party companies to improve the performance of the ads that we or they use to measure or improve the delivery and performance of ads or content on websites and apps. Some of this information is aggregated. For example, we would report to an advertiser that a certain percentage of people who viewed a Pin went on to visit that advertiser's site. Depending on where you live and your settings, we may also disclose this information at an individual level. For example, we would let an advertiser know that a particular Pin has been saved by certain people. To find out more about reporting on ads please visit the Help Centre.
 
-Some of these activities may be considered ‘targeted advertising’, ‘sharing’ or ‘selling’, as those terms are defined under certain state privacy laws in the US. You can opt out of Pinterest using and disclosing your information for these purposes. To do so, visit your .
+Some of these activities may be considered ‘targeted advertising’, ‘sharing’ or ‘selling’, as those terms are defined under certain state privacy laws in the US. You can opt out of Pinterest using and disclosing your information for these purposes. To do so, visit your Privacy and Data Settings.
 
-When we use cookies to learn about your behaviour on or off of our services, we or our partners will obtain consent that we may need under applicable law. To find out more about how we use cookies, please see our .
+When we use cookies to learn about your behaviour on or off of our services, we or our partners will obtain consent that we may need under applicable law. To find out more about how we use cookies, please see our Cookie Policy.
 
 Additional info for EEA, Swiss and UK data subjects: Legal bases we rely on where we use your information
 =========================================================================================================
@@ -128,7 +127,7 @@ It is in our interest and in the interest of Pinterest users to receive a person
 *   Content
 *   Location information
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -151,7 +150,7 @@ It is in our interest to help you make connections you may know in order to deli
 *   Location information
 *   Your contacts
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -160,7 +159,7 @@ It is in our interest to help you make connections you may know in order to deli
 To make and keep Pinterest safe, we:
 ------------------------------------
 
-*   Work with law enforcement and researchers. We may get requests for user information from law enforcement authorities such as the police or courts, or from researchers to study activity on Pinterest. To find out more about how we respond to law enforcement requests, please see our .
+*   Work with law enforcement and researchers. We may get requests for user information from law enforcement authorities such as the police or courts, or from researchers to study activity on Pinterest. To find out more about how we respond to law enforcement requests, please see our Law Enforcement Guidelines.
 *   Analyse users’ log data, usage data, inferences and device information to identify and investigate suspicious behaviour or violation of our policies or Terms.
 *   Monitor your activity and messages on our Services to detect spam, enforce our Terms and policies, such as removing you if you are underage, or activity that poses a risk to the safety of you, our community and/or members of the public. We may also use, or work with vendors who use, automated tools to scan and analyse your messages to detect harmful or unlawful content.
 *   Conduct age verification. This may include facial age estimation and matching your face against a government ID.
@@ -179,7 +178,7 @@ The actual information used depends on the factual circumstances, but could incl
 *   Location information
 *   Your communications with us
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -190,8 +189,8 @@ To improve, innovate and develop our Services, we:
 
 *   Conduct analytics and research on who is using Pinterest and what they are doing. For example, by logging how often people use two different versions of a feature on Pinterest, we can understand which version is better.
 *   Improve the products and services of our family of companies and offer new features. For example, using information to train, develop and improve our technology such as our machine learning models, regardless of when Pins were posted. Some of this information may be aggregated or de-identified. Here are some ways in which Pinterest uses your information in order to improve its products and services, including to offer new features:
-    *   As part of improving the existing search feature, Pinterest uses machine learning technology to categorise images in Pins into different . For this purpose, Pinterest uses any Pins on Pinterest.
-    *   Pinterest also has features that are supported by generative artificial intelligence technology. Learn more .
+    *   As part of improving the existing search feature, Pinterest uses machine learning technology to categorise images in Pins into different body types. For this purpose, Pinterest uses any Pins on Pinterest.
+    *   Pinterest also has features that are supported by generative artificial intelligence technology. Learn more here.
 
 #### Legitimate interests relied on
 
@@ -204,7 +203,7 @@ It is in our interest and the interests of Pinterest’s users that we improve, 
 *   Location information
 *   Your communications with us
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -214,7 +213,7 @@ To seek legal advice or protect Pinterest in litigation or other disputes, we:
 ------------------------------------------------------------------------------
 
 *   Preserve and share information when we seek legal advice or seek to protect ourselves in the context of litigation and other disputes. This includes violations of our Terms and policies.
-*   Work with copyright owners on alleged copyright infringements. To find out more about the information we share when responding to claims of copyright infringement, please see our .
+*   Work with copyright owners on alleged copyright infringements. To find out more about the information we share when responding to claims of copyright infringement, please see our Copyright Policy.
 
 **Legitimate interests relied on**
 
@@ -230,7 +229,7 @@ The actual information used depends on the factual circumstances, but could incl
 *   Location information
 *   Your communications with us
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -240,7 +239,7 @@ To communicate with you, we:
 ----------------------------
 
 *   respond to your questions or comments.
-*   Send you updates (such as when certain activity, like saves or comments, happens on Pinterest) and news by email or push notification, depending on your settings. For example, we send weekly updates that include Pins you may like. Depending on where you live, this may be marketing and in certain cases we will obtain your consent. You can decide to by updating your .
+*   Send you updates (such as when certain activity, like saves or comments, happens on Pinterest) and news by email or push notification, depending on your settings. For example, we send weekly updates that include Pins you may like. Depending on where you live, this may be marketing and in certain cases we will obtain your consent. You can decide to stop getting these notifications by updating your settings.
 
 **Legitimate interests relied on**
 
@@ -254,7 +253,7 @@ To communicate with you, we:
 *   Location information
 *   Your communications with us
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -276,7 +275,7 @@ It is in our interest and in the interest of Pinterest users to receive relevant
 *   Location information
 *   Your communications with us
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -285,7 +284,7 @@ It is in our interest and in the interest of Pinterest users to receive relevant
 To provide measurement and ad analytics, we:
 --------------------------------------------
 
-*   Use aggregated information from our measurement providers to tell our ad partners how their Pinterest ads are performing and how to make them better. For example, we would report to an advertiser that a certain percentage of people who viewed a Pin went on to visit that advertiser's site. To find out more about reporting on ads, please .
+*   Use aggregated information from our measurement providers to tell our ad partners how their Pinterest ads are performing and how to make them better. For example, we would report to an advertiser that a certain percentage of people who viewed a Pin went on to visit that advertiser's site. To find out more about reporting on ads, please visit the Help Centre.
 
 **Legitimate interests relied on**
 
@@ -297,7 +296,7 @@ It is in our interest to enable business accounts and advertisers to view and un
 *   Content
 *   Location information
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   Data from other sources (third-party platforms; technical service partners; advertisers and other partners)
@@ -317,7 +316,7 @@ We have a legitimate interest in delivering ads that are relevant, interesting a
 *   Content
 *   Location information
 *   Log data
-*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our
+*   Information from cookie data and similar technologies – to find out more about how we use cookies, please see our Cookie Policy
 *   Device information
 *   Usage data and inferences
 *   User choices
@@ -371,9 +370,9 @@ Where we rely on consent, you can withdraw that consent at any time.
 Your rights and choices
 =======================
 
-We offer you certain choices to control your data. Depending on where you live (e.g. EEA, Switzerland, UK, USA), these choices may also be privacy rights that you have under local law. To exercise these rights, please visit your and, if you still need help, our .
+We offer you certain choices to control your data. Depending on where you live (e.g. EEA, Switzerland, UK, USA), these choices may also be privacy rights that you have under local law. To exercise these rights, please visit your account settings and, if you still need help, our Help Centre.
 
-*   **Access**: You can request access to the information that we collect and hold about you in a portable format. You can find more information about this .
+*   **Access**: You can request access to the information that we collect and hold about you in a portable format. You can find more information about this through our Help Centre.
 *   **Correction/rectification**: You can correct your information by updating information in your profile.
 *   **Deletion/erasure**: You can have your information deleted. In your settings, select 'Delete your data and account' and follow the instructions.
 *   **Opt out of ‘targeted advertising’, ‘sharing’ or ‘sale’**: As explained above some of our activities may constitute ‘targeted advertising’, ‘sharing’ or ‘selling’ as those terms are defined under certain state privacy laws in the USA. You can opt out at any time by following the instructions in your Privacy and Data Settings menu. Note that you will still see ads on our Services, but they will not be informed by off-site data.
@@ -384,18 +383,18 @@ Additional rights in the EEA, Switzerland and the UK
 
 If you live in the EEA, the UK or Switzerland, you also have some additional rights:
 
-*   **Right to object or restrict processing**: You can object to direct marketing from us or where we rely on legitimate interests to process your information, such as where features supported by generative artificial intelligence are based on legitimate interests. You can object through this .
+*   **Right to object or restrict processing**: You can object to direct marketing from us or where we rely on legitimate interests to process your information, such as where features supported by generative artificial intelligence are based on legitimate interests. You can object through this form.
 *   **Right to withdraw consent**: Where we rely on consent as a legal basis for processing your data, you can withdraw your consent at any stage. The lawfulness of Pinterest’s processing before you withdraw your consent will not be affected by such withdrawal.
 *   **Right to portability**: You can have the information you provided to us sent to another organisation, where we hold this information with your consent or for the performance of a contract with you and where it's technically feasible for us to do so.
 *   **Right to lodge a complaint**: If you reside in the EEA, Switzerland or the UK, you have the right to lodge a complaint with the supervisory authority of your country.
-    *   In the UK, the relevant data protection authority is the Information Commissioner's Office, Wycliffe House, Water Lane, Wilmslow, Cheshire, SK9 5AF, +44 0303 123 1113, email: .
-    *   In Ireland, the relevant data protection authority is the Data Protection Commission, 21 Fitzwilliam Square South, Dublin 2, D02 RD28, +353 (0)1 7650100 / + 353 1800 437737, email: info@dataprotection.ie or by using the following online form: .
+    *   In the UK, the relevant data protection authority is the Information Commissioner's Office, Wycliffe House, Water Lane, Wilmslow, Cheshire, SK9 5AF, +44 0303 123 1113, email: casework@ico.org.uk.
+    *   In Ireland, the relevant data protection authority is the Data Protection Commission, 21 Fitzwilliam Square South, Dublin 2, D02 RD28, +353 (0)1 7650100 / + 353 1800 437737, email: info@dataprotection.ie or by using the following online form: Forms for Data Protection.
 
 For any of the privacy rights and choices referenced, you can also submit a request to our DPO regarding the use and disclosure of your information.
 
 We will not discriminate against you if you choose to exercise your rights or options related to your personal information. These rights may be limited, for example if fulfilling your request would reveal personal data about another person, where they would infringe the rights of a third party (including our rights) or if you ask us to delete information which we are required by law to keep or have compelling legitimate interest to keep. If we deny your request to exercise your rights, you may have the right to appeal our decision by contacting us at .
 
-You have choices regarding your information on Pinterest. If you have a Pinterest account, many of these controls are built directly into Pinterest or your settings. For example, you can: , from other services (such as Facebook or Google), , and . We also support settings such as tracking settings on iOS and Android devices.
+You have choices regarding your information on Pinterest. If you have a Pinterest account, many of these controls are built directly into Pinterest or your settings. For example, you can: Edit information in your profile, Link or unlink your Pinterest account from other services (such as Facebook or Google), Edit secret board settings, and Close your account at any time. We also support settings such as tracking settings on iOS and Android devices.
 
 You may also have choices available to you through your devices or software you use. For example:
 
@@ -410,10 +409,10 @@ How and when we share information
 
 Anyone can see the public content you post, such as boards and Pins you create and public profile information you give us. Depending on where you live, we also make this public information available through what are called APIs (a technical way to share information quickly). For example, a partner can study what their most popular Pins are or how their Pins are being shared on Pinterest by using a Pinterest API. We also share the categories of information described above:
 
-*   With other services, at your direction. For example, when you decide to to third-party services, or when you publish your content on Pinterest to such services, you direct disclosure of certain information to those services. Creators may direct us to share information with advertisers or other partners for paid engagements.
-*   Depending on where you live, and your privacy settings, we share data for advertising and related purposes, including showing you ads about our services on third-party services, enabling partners to show you ads both and Pinterest, and helping advertisers understand how their ads perform. For example, when you fill in a lead ad form, or click on an ad on Pinterest, we’ll share information related to that action with advertising partners. We may also provide partners with information about you so that advertisers can show you ads on or off of Pinterest. Learn more about how we support third-party advertising and the settings you have to manage it .
+*   With other services, at your direction. For example, when you decide to link your Pinterest account to third-party services, or when you publish your content on Pinterest to such services, you direct disclosure of certain information to those services. Creators may direct us to share information with advertisers or other partners for paid engagements.
+*   Depending on where you live, and your privacy settings, we share data for advertising and related purposes, including showing you ads about our services on third-party services, enabling partners to show you ads both on and off Pinterest, and helping advertisers understand how their ads perform. For example, when you fill in a lead ad form, or click on an ad on Pinterest, we’ll share information related to that action with advertising partners. We may also provide partners with information about you so that advertisers can show you ads on or off of Pinterest. Learn more about how we support third-party advertising and the settings you have to manage it here.
 *   With vendors that we employ to process information on our behalf based on our instructions and for the purposes described in this Privacy Policy. For example, we share data with security consultants to help us get better at identifying spam. Some information that we acquire may be collected by vendors on our behalf.
-*   With law enforcement agencies, government agencies, researchers or other parties in compliance with laws, rules or regulations. For example, we may get requests for user information from law enforcement authorities such as the police or courts. We only disclose information in response to such requests if we believe that disclosure is reasonably necessary to comply with a law, regulation or legal request; to protect the safety, rights or property of the public, any person or Pinterest; or to detect, prevent or otherwise address fraud, security or technical issues. We may also share information if we believe that it is necessary to prevent imminent and serious bodily harm to a person in emergency situations. To find out more about how we respond to law enforcement requests, please see our . We may share your publicly accessible information with independent researchers who meet certain criteria, to combat societal harms.
+*   With law enforcement agencies, government agencies, researchers or other parties in compliance with laws, rules or regulations. For example, we may get requests for user information from law enforcement authorities such as the police or courts. We only disclose information in response to such requests if we believe that disclosure is reasonably necessary to comply with a law, regulation or legal request; to protect the safety, rights or property of the public, any person or Pinterest; or to detect, prevent or otherwise address fraud, security or technical issues. We may also share information if we believe that it is necessary to prevent imminent and serious bodily harm to a person in emergency situations. To find out more about how we respond to law enforcement requests, please see our Law Enforcement Guidelines. We may share your publicly accessible information with independent researchers who meet certain criteria, to combat societal harms.
 *   With our corporate family of companies, including wholly owned subsidiaries and affiliates. If we were to engage in a merger, acquisition, bankruptcy, dissolution, reorganisation or similar transaction or proceeding that involves the transfer of the information described in this Privacy Policy, we would share your information with a party involved in such a process (for example, a potential purchaser).
 
 Transferring your information
@@ -425,8 +424,8 @@ Additional steps for data transfers in the EEA, Switzerland and the UK
 
 If you live in the EEA, Switzerland or the UK, we take additional steps related to data transfers. Information controlled by Pinterest Europe Limited will be transferred or transmitted to, or stored and processed in, the United States or other countries outside of where you live for the purposes as described in this policy. Safeguards which we rely on in ensuring your information benefits from an adequate level of protection includes the following:
 
-*   Adequacy decisions. These are decisions issued from the European Commission under Article 45 GDPR (or equivalent decisions under other laws) where they recognise that a country offers an adequate level of data protection. We transfer your information as described in “How we use the info we collect” to some countries with such adequacy decisions, such as the countries listed ; or
-*   Data Privacy Frameworks. For transfers of personal data of EEA, Switzerland and UK (and Gibraltar) residents to the USA, Pinterest relies on and has certified to the US Department of Commerce that it adheres to: the EU-US Data Privacy Framework (EU-US DPF), the UK (and Gibraltar) Extension to the EU-US DPF (UK Extension), and the Swiss-US Data Privacy Framework (Swiss-US DPF) (together the ‘Data Privacy Frameworks’). Pinterest, Inc. complies with Data Privacy Frameworks. To find out more about the Data Privacy Framework (DPF) programme, and to view our certification, please visit . The Data Privacy Frameworks are discussed in more detail below.
+*   Adequacy decisions. These are decisions issued from the European Commission under Article 45 GDPR (or equivalent decisions under other laws) where they recognise that a country offers an adequate level of data protection. We transfer your information as described in “How we use the info we collect” to some countries with such adequacy decisions, such as the countries listed here; or
+*   Data Privacy Frameworks. For transfers of personal data of EEA, Switzerland and UK (and Gibraltar) residents to the USA, Pinterest relies on and has certified to the US Department of Commerce that it adheres to: the EU-US Data Privacy Framework (EU-US DPF), the UK (and Gibraltar) Extension to the EU-US DPF (UK Extension), and the Swiss-US Data Privacy Framework (Swiss-US DPF) (together the ‘Data Privacy Frameworks’). Pinterest, Inc. complies with Data Privacy Frameworks. To find out more about the Data Privacy Framework (DPF) programme, and to view our certification, please visit https://www.dataprivacyframework.gov/. The Data Privacy Frameworks are discussed in more detail below.
 *   Standard contractual clauses (‘SCCs’). The European Commission has approved contractual clauses under Article 46 of the GDPR that allows companies in the EEA to transfer data outside the EEA. These (and their approved equivalent for Switzerland and the UK) are called standard contractual clauses. We rely on standard contractual clauses to transfer information as described in ‘How we use the info we collect’ to third parties in countries without an adequacy decision.
 
 While transfers to countries that don’t have an adequacy decision typically take place on the basis of SCCs, in certain circumstances, transfers can also take place on the basis of exemptions provided under data protection law. For example, sharing with law enforcement, in emergency situations where we learn that a person’s life is at risk.
@@ -442,9 +441,9 @@ For a copy of these adequacy decisions or SCCs, please contact us via the detail
 
 In compliance with the Data Privacy Frameworks, Pinterest, Inc. commits to resolve DPF Principles-related complaints about our collection and use of your information. EU, UK and Swiss individuals with enquiries or complaints regarding our handling of personal data received in reliance on the Data Privacy Frameworks should first contact Pinterest Inc. at .
 
-Pinterest, Inc. commits to refer unresolved complaints concerning our handling of personal data received in reliance on the Data Privacy Frameworks to JAMS, an alternative dispute resolution provider based in the United States. If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit for more information or to file a complaint. The services of JAMS are provided at no cost to you.
+Pinterest, Inc. commits to refer unresolved complaints concerning our handling of personal data received in reliance on the Data Privacy Frameworks to JAMS, an alternative dispute resolution provider based in the United States. If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://www.jamsadr.com/DPF-Dispute-Resolution for more information or to file a complaint. The services of JAMS are provided at no cost to you.
 
-The Federal Trade Commission has jurisdiction over Pinterest, Inc.’s compliance with the Data Privacy Frameworks. Under certain conditions, it may be possible to invoke binding arbitration for complaints regarding DPF compliance not resolved by any of the other DPF mechanisms, see for additional information.
+The Federal Trade Commission has jurisdiction over Pinterest, Inc.’s compliance with the Data Privacy Frameworks. Under certain conditions, it may be possible to invoke binding arbitration for complaints regarding DPF compliance not resolved by any of the other DPF mechanisms, see here for additional information.
 
 Pinterest, Inc. remains responsible if its agent, when acting on its behalf, processes personal information in a manner inconsistent with the DPF Principles, unless it is not responsible for the event giving rise to the damage.
 
@@ -470,7 +469,7 @@ We keep your information for only as long as necessary for the purposes identifi
 Our policy on children's information
 ====================================
 
-Children under 13 are not allowed to use Pinterest. If you are based in a state or country with an older age requirement, you can only use the Services if you are at or over the age at which you can provide consent to data processing. Please visit the for more information.
+Children under 13 are not allowed to use Pinterest. If you are based in a state or country with an older age requirement, you can only use the Services if you are at or over the age at which you can provide consent to data processing. Please visit the Help Centre for more information.
 
 How we make changes to this policy
 ==================================
@@ -480,9 +479,9 @@ We may change this policy from time to time, and if we do, we’ll post any chan
 Contact us
 ==========
 
-The best way to get in touch with us or to exercise your options described above is through the . If you live in the United States, Pinterest, Inc. is responsible for your information. You can contact Pinterest Inc. at 651 Brannan Street, San Francisco, CA 94107, USA.
+The best way to get in touch with us or to exercise your options described above is through the Help Centre. If you live in the United States, Pinterest, Inc. is responsible for your information. You can contact Pinterest Inc. at 651 Brannan Street, San Francisco, CA 94107, USA.
 
-You can also contact our .
+You can also contact our Data Protection Officer.
 
 Effective date: 12 November 2026
 
