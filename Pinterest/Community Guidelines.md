@@ -5,12 +5,10 @@ Community Guidelines
 
 Table of contents
 
-_These updated Community Guidelines will be effective from 12 November 2026. Until the effective date, you can view our current Community Guidelines ._
-
 Our mission
 ===========
 
-Pinterest's mission is to provide everyone with the inspiration to create a life they love. Having said that, not all content is inspiring – so we have community guidelines to outline what we do and don’t allow on Pinterest. These guidelines are our acceptable use policy, so if you find content that shouldn’t be on Pinterest, please . We appreciate your feedback and work hard to review your report and take appropriate action in a timely fashion. We use your reports to learn and evolve our standards, and work with subject matter experts to inform and update our guidelines. You can learn more about how we enforce these guidelines in our biannual .
+Pinterest's mission is to provide everyone with the inspiration to create a life they love. Having said that, not all content is inspiring – so we have community guidelines to outline what we do and don’t allow on Pinterest. These guidelines are our acceptable use policy, so if you find content that shouldn’t be on Pinterest, please report it to us. We appreciate your feedback and work hard to review your report and take appropriate action in a timely fashion. We use your reports to learn and evolve our standards, and work with subject matter experts to inform and update our guidelines. You can learn more about how we enforce these guidelines in our biannual transparency report.
 
 Content safety
 ==============
@@ -19,9 +17,9 @@ Pinterest isn’t a place for antagonistic, explicit, false or misleading, harmf
 
 We do not allow accounts that belong to violent actors, hate groups or malicious misinformation actors. We may consider off-platform actions in assessing enforcement against a Pinterest account belonging to one of these groups or associated individuals.
 
-You can read more about how we put our Community Guidelines into practice on our Enforcement page .
+You can read more about how we put our Community Guidelines into practice on our Enforcement page here.
 
-We’re committed to presenting you with clear and transparent expectations that are easy to understand and follow. If you have questions or encounter problems on Pinterest, please .
+We’re committed to presenting you with clear and transparent expectations that are easy to understand and follow. If you have questions or encounter problems on Pinterest, please contact us.
 
 ### Adult sexual content and nudity
 
@@ -35,7 +33,7 @@ Pinterest isn’t a place for sexual content or visible intimate body parts. We 
 *   Instructions, tools or services for creating sexually explicit or nudity content (e.g. “nudifiers”).
 *   Instructions, tools or services for intimate image abuse or financial sextortion.
 *   Sexual enhancement products.
-*   Non-consensual creation and/or distribution of intimate images including intimate image abuse (referred to as “NCII” or “IBSA”), upskirting, down-blousing and hidden camera images, or the threat to do so (referred to as “sextortion”). We’ve put together and if you come across NCII, .
+*   Non-consensual creation and/or distribution of intimate images including intimate image abuse (referred to as “NCII” or “IBSA”), upskirting, down-blousing and hidden camera images, or the threat to do so (referred to as “sextortion”). We’ve put together some resources for you and if you come across NCII, please report it to us.
 
 ### Dangerous goods and activities
 
@@ -67,7 +65,7 @@ Pinterest isn’t a place for practices and products that may be harmful or proh
 
 **Animal exploitation**
 
-*   The sale of wild animals or protected and endangered wildlife. For a full list of prohibited wildlife products, please visit our partner, the .
+*   The sale of wild animals or protected and endangered wildlife. For a full list of prohibited wildlife products, please visit our partner, the World Wildlife Fund.
 *   Corpses, animal parts or products derived from cat or dog parts, or protected and endangered wildlife, including ivory.
 *   Irresponsible and harmful animal tourism or otherwise exploitative practices such as organised animal fighting.
 
@@ -98,13 +96,13 @@ Pinterest isn’t a place to attack, insult or antagonise individuals or groups 
 *   Cyberbullying and other targeted harassment.
 *   Manipulated, fabricated or synthetic content used to degrade, shame, humiliate or sexualise an identifiable person or group.
 *   Appearance-based degradation and body shaming, including degrading language, humiliating comparisons or visual highlighting that insults a person’s body, physical features or overall appearance.
-*   Shaming a person for their actual or perceived sexual or romantic history.
+*   Shaming a person for their actual or perceived  sexual or romantic history.
 *   Unwanted sexual harassment, including unsolicited sexual commentary, objectification and non-commercial sexual advances or solicitations
 *   Personal attacks, including severe name-calling, profanity or other insulting language or imagery directed at a person or identifiable group.
 *   Mocking or shaming someone for experiencing grief, sadness, loss, outrage, illness, trauma or other personal hardship.
 *   Inciting or encouraging others to target a person or identifiable group with harassment.
 
-We’ve also put together for you to protect yourself.
+We’ve also put together some resources for you to protect yourself.
 
 ### Child safety
 
@@ -121,9 +119,9 @@ Pinterest does not tolerate child sexual exploitation of any kind. That means we
 
 In addition to enforcing strict policies for content or accounts that may exploit or endanger minors, Pinterest strives to provide minors with safe, age-appropriate experiences on our services. These efforts include:
 
-*   Requiring users to be to use Pinterest.
-*   Accounts for users under 16 are set to private, and we offer stricter privacy and safety .
-*   Offering parents and carers the ability to provide guidance on your teenager's account by setting up a .
+*   Requiring users to be at least 13 years old to use Pinterest.
+*   Accounts for users under 16 are set to private, and we offer stricter privacy and safety settings for teenagers.
+*   Offering parents and carers the ability to provide guidance on your teenager's account by setting up a parental passcode.
 
 ### Private information
 
@@ -137,11 +135,11 @@ We don’t allow content or behaviour that reveals personally identifiable infor
 *   Personal financial information, such as credit card or bank account numbers, or any financial account details
 *   Other private information considered personal or confidential
 
-If you come across unwanted photos of or information about you, you can . Minors or their authorised representatives can also email about unwanted photos or information.
+If you come across unwanted photos of or information about you, you can report it to us. Minors or their authorised representatives can also email about unwanted photos or information.
 
 ### Self-injury and harmful behaviour
 
-**If you or someone you know is struggling with suicidal thoughts or is considering hurting themselves, we have in our Help Centre, where you can get free, confidential and immediate support.**
+**If you or someone you know is struggling with suicidal thoughts or is considering hurting themselves, we have resources in our Help Centre, where you can get free, confidential and immediate support.**
 
 Pinterest isn’t a place for content that displays, rationalises or encourages self-harm including suicide, self-injury, eating disorders or substance abuse. We’ll remove or limit the distribution of such content, including:
 
@@ -228,7 +226,7 @@ We don’t allow accounts that impersonate or misrepresent their affiliation wit
 
 We allow fan, parody or commentary accounts for public figures or brands in certain contexts. It should be clear through your username or other account details that you aren’t officially affiliated with them.
 
-If you have identified an account you believe to be impersonating you or someone else, you can .
+If you have identified an account you believe to be impersonating you or someone else, you can report it to us.
 
 ### Scams, deceptive goods and practices
 
@@ -245,6 +243,8 @@ Pinterest isn’t a place for exploitative schemes, coercive tactics or dishones
 *   Academic or professional dishonesty services intended to bypass testing, certification or originality standards.
 *   Engagement manipulation, including the artificial inflation of metrics through automated, paid or incentivised means to mimic authentic activity.
 
+To support our commitment to authenticity and community integrity, we’ve put together some resources for you to protect yourself from scams on Pinterest.
+
 ### Comments
 
 All of our Community Guidelines apply in comments posted on Pins. In addition, comments should be relevant. We may remove comments that violate our guidelines, including those that contain:
@@ -255,19 +255,19 @@ All of our Community Guidelines apply in comments posted on Pins. In addition, c
 *   Self-harm content
 *   Misinformation
 *   Hateful activities
-*   Harassment or privacy violations, including
+*   Harassment or privacy violations, including cyberbullying
 *   Copyright or trademark infringement
 
 ### Messages
 
-All of our apply to messages sent between Pinners. Messages should also be welcomed and relevant. In addition to Pinners’ ability to unwelcome messages, we may warn or suspend accounts that violate our guidelines, including by sending messages that contain:
+All of our Community Guidelines apply to messages sent between Pinners. Messages should also be welcomed and relevant. In addition to Pinners’ ability to block someone from sending additional unwelcome messages, we may warn or suspend accounts that violate our guidelines, including by sending messages that contain:
 
 *   Spam
 *   Sharing or solicitation of sexually explicit content
 *   Self-harm or suicide content
 *   Misinformation
 *   Hateful activities such as racial slurs
-*   Harassing content or behaviour, including
+*   Harassing content or behaviour, including cyberbullying
 *   Exploitation of private information
 *   Provoking or threatening violence
 
@@ -278,7 +278,7 @@ To respect the rights of people on and off Pinterest, please:
 
 *   Don’t infringe anyone's intellectual property, privacy or other rights.
 *   Don’t do anything or post any content that violates laws or regulations.
-*   Don’t use Pinterest’s name, logo or trademark in a way that confuses people (check out our for more details).
+*   Don’t use Pinterest’s name, logo or trademark in a way that confuses people (check out our brand guidelines for more details).
 
 Site security and access
 ========================
@@ -286,7 +286,7 @@ Site security and access
 To protect the Pinterest platform, we ask that you please:
 
 *   Don’t access, use or tamper with our systems or our technical providers’ systems.
-*   Don’t break or circumvent our security measures or test the vulnerability of our systems or networks, except as part of an authorised Pinterest .
+*   Don’t break or circumvent our security measures or test the vulnerability of our systems or networks, except as part of an authorised Pinterest bug bounty program.
 *   Don’t use any undocumented or unsupported method to access, search, scrape, download or change any part of Pinterest.
 *   Don’t try to reverse-engineer our software.
 *   Don’t try to interfere with people on Pinterest or our hosts or networks, such as by sending a virus, overloading, spamming or email-bombing.
@@ -294,7 +294,7 @@ To protect the Pinterest platform, we ask that you please:
 *   Don’t share your password, let anyone access your account or do anything that might put your account at risk.
 *   Don’t attempt to buy or sell access to your account, boards or usernames, or otherwise transfer account features for compensation.
 
-You can’t use Pinterest if it would be prohibited by . Personal accounts and business accounts are currently not available in North Korea. Business accounts are currently not available in Crimea, Cuba, Donetsk People's Republic, Iran, Luhansk People's Republic, North Korea or Syria.
+You can’t use Pinterest if it would be prohibited by US sanctions. Personal accounts and business accounts are currently not available in North Korea. Business accounts are currently not available in Crimea, Cuba, Donetsk People's Republic, Iran, Luhansk People's Republic, North Korea or Syria.
 
 Spam
 ====
@@ -308,7 +308,7 @@ Prohibited activities include:
 We want activity on Pinterest to be trustworthy, inspirational and engaging. Coordinated or scaled activity that aims to manipulate search results, flood Pinterest with repetitive content or otherwise overwhelm our systems violates Spam policy.
 
 *   Don’t operate multiple accounts or coordinate with other people with the purpose of manipulating the Pinterest platform.
-*   Don't use automation that hasn't been explicitly approved by Pinterest. This includes unauthorised services that automatically perform actions on your behalf. You can find information on approved partner tools on our .
+*   Don't use automation that hasn't been explicitly approved by Pinterest. This includes unauthorised services that automatically perform actions on your behalf. You can find information on approved partner tools on our Partners website.
 
 **Mass comments and messaging**
 
@@ -321,7 +321,7 @@ Content and activity should remain authentic, helpful and provide meaningful val
 
 *   Don't create or operate accounts that aren't authentic, create accounts en masse, or create new accounts for the purpose of violating these guidelines.
 *   Don't attempt to make money from Pinners or Pinner web traffic in ways that are misleading, detract from the Pinner experience or don't add value for Pinners.
-*   Don't create, save or distribute content that is repetitive, deceptive or irrelevant in an attempt to make money. To learn how to make great Pins, please refer to our .
+*   Don't create, save or distribute content that is repetitive, deceptive or irrelevant in an attempt to make money. To learn how to make great Pins, please refer to our creative best practices.
 *   Do not create Pins that cause deception or otherwise trick Pinners into engaging.
 *   Don’t use any other dishonest tactics to attempt to improperly influence distribution, clicks or other metrics, including: buying or selling engagement, "stuffing" irrelevant keywords or generating inauthentic traffic.
 
