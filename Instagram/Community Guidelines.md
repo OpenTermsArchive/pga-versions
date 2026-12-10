@@ -3827,7 +3827,7 @@ CHANGE LOG
 
 Policy Rationale
 
-We recognize that the safety of our users includes the security of their personal information, accounts, profiles and other Meta entities they may manage, as well as our products and services more broadly. Attempts to gather sensitive personal information or engage in unauthorized access by deceptive or invasive methods are harmful to the authentic, open and safe atmosphere that we want to foster.
+We recognize that the safety of our users includes the security of their personal information, accounts, profiles and other Meta entities they may manage, as well as the integrity of our products and services more broadly. Attempts to gather sensitive personal information or engage in unauthorized access by deceptive or invasive methods are harmful to the authentic, open and safe atmosphere that we want to foster. We also do not allow attempts to manipulate Meta's enforcement, support, or account recovery processes through unauthorized means.
 
 We do not allow:
 
@@ -3839,7 +3839,7 @@ Attempts to compromise or access accounts via unauthorized means, including:
     
     *   Phishing, defined as the practice of creating communications or websites that are designed to look like more trusted or reputable communications or websites for the purpose of fraudulently acquiring sensitive user information.
         
-    *   Social Engineering, such as repeated or consistent attempts to harvest or acquire the answers to common account or password recovery questions.
+    *   Social Engineering, including but not limited to consistent attempts to harvest or acquire the answers to common account or password recovery questions.
         
     *   Malware, Greyware, Spyware or other malicious code, as described below.
         
@@ -3857,6 +3857,11 @@ Attempts to share, develop, host, or distribute malicious or harmful code, inclu
         
     
 
+*   Attempts to manipulate Meta's enforcement, support, or account recovery processes, including but not limited to:
+    
+    *   Operating, advertising, or using third-party services that offer to access, restore, or modify the status of Meta accounts, profiles, or other Meta entities through means other than Meta's designated support and appeals processes or other legitimate channels — including but not limited to services marketing account reactivation, restriction removal, verification, or account restoration.
+        
+    
 *   Creating, sharing or hosting malicious software including browser extensions and mobile applications, on or off the platform that put our users or products and services at risk.
     
 *   Threatening, admitting to, or enabling hacking - Including by sharing or advertising software, courses, or products that enable people to circumvent security systems, including software that encourages hacking of software or credentials
