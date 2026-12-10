@@ -3,7 +3,8 @@ European Ad Information & Options
 
 The [Digital Services Act ("DSA")](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package) is a European Union (EU) law that requires online services like Twitch to provide a number of safety and transparency-related features to EU residents. As required by the DSA, Twitch provides enhanced ad information and options for users in the EU.
 
-### On this page:
+On this page:
+-------------
 
 *   [Ad Information](#information)
 *   [Ad Preferences](#preferences)
@@ -13,9 +14,9 @@ The [Digital Services Act ("DSA")](https://digital-strategy.ec.europa.eu/en/poli
 Ad Information
 --------------
 
-Twitch advertisements have an “Ad ⓘ” icon prominently displayed when playing. This disclosure is designed to notify you that the content is an ad, as well as to provide you with additional information and options, when the icon is clicked. (Note that [Branded Content](https://help.twitch.tv/s/article/branded-content-policy) is identified by the “Includes Paid Promotion” disclosure, rather than the “Ad ⓘ” icon.)
+Twitch advertisements have an “ⓘ Ad” icon prominently displayed when playing. This disclosure is designed to notify you that the content is an ad, as well as to provide you with additional information and options, when the icon is clicked. (Note that [Branded Content](https://help.twitch.tv/s/article/branded-content-policy) is identified by the “Includes Paid Promotion” disclosure, rather than the “ⓘ Ad” icon.)
 
-If you are viewing an ad from the EU, clicking on the “Ad ⓘ” icon will open a window with information about why you’re being shown the ad, the name of the advertiser, and who paid for the ad.
+If you are viewing an ad from the EU, clicking on the “ⓘ Ad” icon will open a window with information about why you’re being shown the ad, the name of the advertiser, and who paid for the ad.
 
 Ad Preferences
 --------------
