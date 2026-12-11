@@ -8,19 +8,19 @@ Table of contents
 Thank you for using Pinterest!
 ==============================
 
-These Terms of Service ("Terms") govern your access to and use of any website, app, service, technology, API, widget, platform, channel or any other products or features owned, operated, branded or offered by Pinterest (“Pinterest” or the “Service”), except where we expressly state that separate terms (and not these) apply. For the purposes of these Terms, “we” or “us” refers to the party with whom you are entering into this agreement, per Section 13(e) (Parties). Please read these Terms carefully and contact us if you have any questions.
+These Terms of Service ("Terms") govern your access to and use of any website, app, service, technology, API, widget, platform, channel or any other or features owned, operated, branded or offered by Pinterest (“Pinterest” or the “Service”), except where we expressly state that separate terms (and not these) apply. For the purposes of these Terms, “we” or “us” refers to the party with whom you are entering into this agreement, per Section 13(e) (Parties). Please read these Terms carefully and contact us if you have any questions.
 
 You may not use the Service to do or share anything that is contrary to these Terms. For clarity, these Terms include, and incorporate by reference, the following policies:
 
-*   Our Community Guidelines, which explain what is and isn’t allowed on Pinterest;
-*   Our Advertising Guidelines and Merchant Guidelines, which explain additional policies that apply to ads and merchants on Pinterest;
-*   Our Commercial and Branded Content Guidelines, which explain additional policies that apply to sponsored, branded or otherwise commercial content;
-*   Our Enforcement practices, which explain how we put our policies into practice, including restrictions we may impose on your content on or use of Pinterest; and
-*   Our GenAI Acceptable Use Guidelines, which explain how you may and may not use Pinterest’s generative AI tools.
+*   Our , which explain what is and isn’t allowed on Pinterest;
+*   Our and , which explain additional policies that apply to ads and merchants on Pinterest;
+*   Our , which explain additional policies that apply to sponsored, branded or otherwise commercial content;
+*   Our practices, which explain how we put our policies into practice, including restrictions we may impose on your content on or use of Pinterest; and
+*   Our , which explain how you may and may not use Pinterest’s generative AI tools.
 
 By accessing or using Pinterest, you agree to comply with and be bound by these Terms and you will not attempt to circumvent them. If you do not agree to our Terms, you must not access or use Pinterest.
 
-If you reside outside of the EEA, Switzerland and the United Kingdom, your acceptance of these Terms constitutes your consent to the processing activities described in our Privacy Policy under the laws of your jurisdiction.
+If you reside outside of the EEA, Switzerland and the United Kingdom, your acceptance of these Terms constitutes your consent to the processing activities described in our under the laws of your jurisdiction.
 
 More simply put
 
@@ -29,7 +29,7 @@ Every company has its terms. These are ours. They include these Terms of Service
 1\. The Service
 ===============
 
-Pinterest helps to bring everyone the inspiration to create a life they love. To do that, we show you things we think will be relevant, interesting and personal to you based on your on-site and off-site activity. To provide the Service, we need to be able to identify you and your interests, and we use your personal data to do this. For more information, please read our Privacy Policy. Some of the things we show you are promoted by advertisers. As part of the Service, we try to ensure that even promoted content is relevant and interesting to you. You can identify promoted content because it will be clearly labelled.
+Pinterest helps to bring everyone the inspiration to create a life they love. To do that, we show you things we think will be relevant, interesting and personal to you based on your on-site and off-site activity. To provide the Service, we need to be able to identify you and your interests, and we use your personal data to do this. For more information, please read our . Some of the things we show you are promoted by advertisers. As part of the Service, we try to ensure that even promoted content is relevant and interesting to you. You can identify promoted content because it will be clearly labelled.
 
 More simply put
 
@@ -60,9 +60,12 @@ You may not permit Pinterest to be used by or for the benefit of unauthorised th
 
 ### c. Commercial use of Pinterest
 
-If you want to use Pinterest for commercial purposes, you must create a business account and agree to our Business Terms of Service. If you do open an account for a company, organisation or other entity, "you" includes you and that entity, and you represent and warrant that you are authorised to grant all permissions and licences provided in these Terms and bind the entity to these Terms, and that you agree to these Terms on the entity's behalf. To the extent that any provisions in the Business Terms of Service conflict with these Terms, the Business Terms of Service shall govern to the extent of the conflict.
+If you want to use Pinterest for commercial purposes, you must create a business account and agree to our . If you do open an account for a company, organisation or other entity, "you" includes you and that entity, and you represent and warrant that you are authorised to grant all permissions and licences provided in these Terms and bind the entity to these Terms, and that you agree to these Terms on the entity's behalf. To the extent that any provisions in the conflict with these Terms, the shall govern to the extent of the conflict.
 
-If you post content on Pinterest that is sponsored or branded – such as when a business partner pays or incentivises you to post it – or is in any way commercial in nature, you are subject to our Commercial and Branded Content Guidelines.
+If you post content on Pinterest that is sponsored or branded – such as when a business partner pays or incentivises you to post it – or is in any way commercial in nature, you are subject to our .
+
+  
+  
 
 More simply put
 
@@ -73,9 +76,9 @@ These Terms are an agreement between you and us. You cannot use Pinterest if you
 
 ### a. Posting User Content
 
-Pinterest allows you to post content, including photos, videos, comments, links and other materials. For the purpose of these Terms, anything that you post or otherwise make available on Pinterest is referred to as "User Content". You retain all rights in, and are solely responsible for, the User Content you post to Pinterest. All User Content must comply with these Terms and our policies, including our Community Guidelines.
+Pinterest allows you to post content, including photos, videos, comments, links and other materials. For the purpose of these Terms, anything that you post or otherwise make available on Pinterest is referred to as "User Content". You retain all rights in, and are solely responsible for, the User Content you post to Pinterest. All User Content must comply with these Terms and our policies, including our .
 
-You will only post User Content that you have the rights to post, and you won’t post User Content that infringes the intellectual property rights of others (e.g. copyright infringement, trademark infringement or counterfeit), or that is otherwise unlawful, unless an exception or limitation applies under applicable law. We can take action against User Content that violates these Terms or our policies or where we are permitted or required by law, such as by removing, restricting or limiting access to, or distribution of, the content. We can also suspend or terminate accounts of users who repeatedly or seriously infringe third-party intellectual property rights, violate the law, these Terms or our policies, or where permitted or required to do so by law. We are a neutral intermediary and we do not review all User Content before or after it is published on the Service, so we are not responsible for or liable to any third party for the content or accuracy of any User Content posted by you or any other Pinterest user. For more information about how we enforce our policies or otherwise take action on content on Pinterest, see our Enforcement page. Where appropriate, you can appeal the decisions you think were made in error. You may have a right under local law to bring a claim for breach of contract if you believe we have breached these Terms by removing, restricting or limiting access to, or distribution of, your User Content, or suspending or terminating your account. Pinterest cannot provide you with legal advice.
+You will only post User Content that you have the rights to post, and you won’t post User Content that infringes the intellectual property rights of others (e.g. copyright infringement, trademark infringement or counterfeit), or that is otherwise unlawful, unless an exception or limitation applies under applicable law. We can take action against User Content that violates these Terms or our policies or where we are permitted or required by law, such as by removing, restricting or limiting access to, or distribution of, the content. We can also suspend or terminate accounts of users who repeatedly or seriously infringe third-party intellectual property rights, violate the law, these Terms or our policies, or where permitted or required to do so by law. We are a neutral intermediary and we do not review all User Content before or after it is published on the Service, so we are not responsible for or liable to any third party for the content or accuracy of any User Content posted by you or any other Pinterest user. For more information about how we enforce our policies or otherwise take action on content on Pinterest, see our . Where appropriate, you can appeal the decisions you think were made in error. You may have a right under local law to bring a claim for breach of contract if you believe we have breached these Terms by removing, restricting or limiting access to, or distribution of, your User Content, or suspending or terminating your account. Pinterest cannot provide you with legal advice.
 
 More simply put
 
@@ -83,7 +86,7 @@ If you post your Content on Pinterest, it still belongs to you. In using Pintere
 
 ### b. How we and other users can use your User Content
 
-By providing any User Content on the Service, you grant us and our affiliates and service providers, and our users, a non-exclusive, royalty-free, transferable, sublicensable, worldwide licence to use, store, publicly perform or display, reproduce, save, modify, create derivative works, monetise, download, translate and distribute your User Content, including for the purpose of promoting and redistributing part or all of the Pinterest Service. Nothing in these Terms: (i) entitles you to any payment or the right to share in any revenue from any monetisation of User Content; (ii) restricts other legal rights we may have to User Content, for example under other licences. We reserve the right to remove, limit distribution of or modify User Content, or change the way it’s used on Pinterest. This not only includes User Content that we believe violates these Terms, but also our Community Guidelines, our Copyright Policy, our Trademark Policy or any of our other policies, or other circumstances where we feel such action is in the best interest of Pinterest or our Users.
+By providing any User Content on the Service, you grant us and our affiliates and service providers, and our users, a non-exclusive, royalty-free, transferable, sublicensable, worldwide licence to use, store, publicly perform or display, reproduce, save, modify, create derivative works, monetise, download, translate and distribute your User Content, including for the purpose of promoting and redistributing part or all of the Pinterest Service. Nothing in these Terms: (i) entitles you to any payment or the right to share in any revenue from any monetisation of User Content; (ii) restricts other legal rights we may have to User Content, for example under other licences. We reserve the right to remove, limit distribution of or modify User Content, or change the way it’s used on Pinterest. This not only includes User Content that we believe violates these Terms, but also our , our , our or any of our other policies, or other circumstances where we feel such action is in the best interest of Pinterest or our Users.
 
 Content recommendations on Pinterest are made based on a combination of factors. Your recommendations are mainly influenced by how you engage with our Service, the topics we think you’re interested in and how interested you are in them, and what other users who share your similar characteristics and interests like. The relative importance of these criteria is influenced by how you engage with our Service, including how often you engage, your saves and your hides.
 
@@ -95,7 +98,8 @@ If you post your User Content on Pinterest, we can show it to people and others 
 
 ### c. How long we keep your User Content for
 
-Following termination or deactivation of your account, or User Content removal from Pinterest, we may keep your User Content for a reasonable period of time for backup, archival or audit purposes. We and our users may retain and continue to use, store, display, reproduce, save, modify, create derivative works, perform and distribute any of your User Content that you or other users have stored or shared on Pinterest.
+Following termination or deactivation of your account, or User Content removal from Pinterest, we may keep your User Content for a reasonable period of time for backup, archival or audit purposes. We and our users may retain and continue to use, store, display, reproduce, save, modify, create derivative works, perform and distribute any of your User Content that you or other users have stored or shared on Pinterest.  
+  
 
 More simply put
 
@@ -107,7 +111,7 @@ We value hearing from our users and are always interested in learning about ways
 
 ### e. Our reporting channels
 
-Pinterest offers reporting channels that you can use to tell us about content on Pinterest that you think violates these Terms, our policies or local law. We will review your report and take any appropriate action in a timely fashion. In using these channels, you agree to submit reports in good faith and not misuse any reporting or appeals channel by making baseless reports or appeals. Visit our Help Centre to find out more about how to report content on Pinterest.
+Pinterest offers reporting channels that you can use to tell us about content on Pinterest that you think violates these Terms, our policies or local law. We will review your report and take any appropriate action in a timely fashion. In using these channels, you agree to submit reports in good faith and not misuse any reporting or appeals channel by making baseless reports or appeals. Visit our Help Centre to find out more about on Pinterest.
 
 More simply put
 
@@ -118,7 +122,7 @@ We appreciate your feedback and will use your suggestions and reporting to make 
 
 ### a. Copyright Policy and Trademark Policy
 
-Pinterest has adopted and implemented our Copyright Policy and Trademark Policy in accordance with applicable intellectual property laws.
+Pinterest has adopted and implemented our and in accordance with applicable intellectual property laws.
 
 ### b. Pinterest intellectual property
 
@@ -137,12 +141,15 @@ We care about the security of our users. While we work to protect the security o
 
 More simply put
 
-You can help us keep your account and Pinterest secure by bearing these security tips in mind.
+You can help us keep your account and Pinterest secure by bearing in mind.
 
 6\. Third-party links, sites and services
 =========================================
 
-Pinterest may contain links to third-party websites, advertisers, services, software components, special offers or other events or activities that are not owned or controlled by us. We don’t endorse or assume any responsibility for any such third-party websites, information, materials, products or services. If you access any third-party website, service or content, etc. from Pinterest, you do so at your own risk and you agree that we have no liability arising from your use of, purchase from or access to any third-party website, service or content, etc. By accessing YouTube content on Pinterest, you also agree to be bound by YouTube’s Terms of Service.
+Pinterest may contain links to third-party websites, advertisers, services, software components, special offers or other events or activities that are not owned or controlled by us. We don’t endorse or assume any responsibility for any such third-party websites, information, materials, products or services. If you access any third-party website, service or content, etc. from Pinterest, you do so at your own risk and you agree that we have no liability arising from your use of, purchase from or access to any third-party website, service or content, etc. By accessing YouTube content on Pinterest, you also agree to be bound by YouTube’s .
+
+  
+  
 
 More simply put
 
@@ -151,11 +158,14 @@ We allow users to include links to content outside of Pinterest. We're not respo
 7\. Termination
 ===============
 
-We may terminate or suspend your right to access or use Pinterest for any violation of these Terms. Where appropriate, we will provide you with written notice and you can appeal a decision that you think was made in error. For more information about how we enforce our policies or otherwise take action on content on Pinterest, please see our Enforcement page.
+We may terminate or suspend your right to access or use Pinterest for any violation of these Terms. Where appropriate, we will provide you with written notice and you can appeal a decision that you think was made in error. For more information about how we enforce our policies or otherwise take action on content on Pinterest, please see our .
 
-You can also terminate or delete your account at any time. You can find out how to delete your account in our Help Centre.
+You can also terminate or delete your account at any time. You can find out in our Help Centre.
 
 Upon termination, Sections 3, 8, 9, 10, 11, 12 and 13 of these Terms will continue to be in operation.
+
+  
+  
 
 More simply put
 
@@ -164,7 +174,10 @@ We reserve the right to refuse Service to anyone and will provide notice of term
 8\. Indemnity
 =============
 
-If you use Pinterest for commercial purposes without agreeing to our Business Terms as required by Section 2(c) of these Terms, you agree to indemnify and hold harmless Pinterest, Inc., Pinterest Europe Ltd. and their affiliates from any claims (including reasonable legal fees) relating to your use of our Service. Pinterest reserves the right, at its own cost, to assume the exclusive defence and control of any matter otherwise subject to indemnification, in which event you will fully cooperate with Pinterest.
+If you use Pinterest for commercial purposes without agreeing to our as required by Section 2(c) of these Terms, you agree to indemnify and hold harmless Pinterest, Inc., Pinterest Europe Ltd. and their affiliates from any claims (including reasonable legal fees) relating to your use of our Service. Pinterest reserves the right, at its own cost, to assume the exclusive defence and control of any matter otherwise subject to indemnification, in which event you will fully cooperate with Pinterest.
+
+  
+  
 
 More simply put
 
@@ -200,7 +213,7 @@ If we cause damage to you and you're a consumer in the EEA or UK, the above does
 
 More simply put
 
-We are building the best Service we can, but it won't always be perfect. We're not liable for various losses or damages.
+We are building the best Service we can, but it won't always be perfect. We're not liable for various losses or damages.  
 
 11\. Arbitration
 ================
@@ -244,6 +257,9 @@ If you are a consumer in the EEA, Switzerland or the UK, these Terms and your us
 
 In all other cases, these Terms and your use of the Service shall be governed by the laws of the State of California, without respect to its conflict of laws principles. For any actions not subject to Section 11 (Arbitration), the exclusive place of jurisdiction for any claim, dispute or controversy arising from or in connection with these Terms or the Service is San Francisco County, California, or the United States District Court for the Northern District of California, and such disputes will be determined under California law.
 
+  
+  
+
 More simply put
 
 The Bay Area is beautiful at this time of year. In fact, it doesn't matter what time of year it is, that's what's so great! Let’s resolve any disputes in California. If you are a consumer in the EEA, Switzerland or the UK, however, you can file disputes in your home courts.
@@ -275,7 +291,8 @@ No waiver of any provision of these Terms shall be deemed a further or continuin
 
 ### e. Parties
 
-If you live in the United States, these Terms are a contract between you and Pinterest, Inc., 651 Brannan Street, San Francisco, California 94107. If you live outside the United States, these Terms are a contract between you and Pinterest Europe Ltd., an Irish company with its registered office at Waterloo Exchange, 3rd Floor, Waterloo Road, Dublin 4, Ireland. As Pinterest is a worldwide service, you agree that any rights and licenses granted hereunder benefit Pinterest, Inc. and all of its worldwide subsidiaries and affiliates.
+If you live in the United States, these Terms are a contract between you and Pinterest, Inc., 651 Brannan Street, San Francisco, California 94107. If you live outside the United States, these Terms are a contract between you and Pinterest Europe Ltd., an Irish company with its registered office at Waterloo Exchange, 3rd Floor, Waterloo Road, Dublin 4, Ireland. As Pinterest is a worldwide service, you agree that any rights and licenses granted hereunder benefit Pinterest, Inc. and all of its worldwide subsidiaries and affiliates.  
+  
 
 More simply put
 
