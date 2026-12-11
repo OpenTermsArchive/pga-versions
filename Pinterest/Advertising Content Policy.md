@@ -17,7 +17,7 @@ Authenticity means being truthful and honest about the product or service you're
 
 #### Be honest about your relationship with Pinterest
 
-Your ads should stick to our brand guidelines and shouldn't suggest that Pinterest is sponsoring your promotion or is formally affiliated with it. Basically, your design should look like it came from your business, not from Pinterest. You can use the word "Pinterest", but not our wordmark.
+Your ads should stick to our and shouldn't suggest that Pinterest is sponsoring your promotion or is formally affiliated with it. Basically, your design should look like it came from your business, not from Pinterest. You can use the word "Pinterest", but not our wordmark.
 
 #### Disclose your billing practices
 
@@ -61,17 +61,13 @@ Bear in mind that age, gender and familial status are protected, in addition to 
 Be careful with any data usage
 ==============================
 
-When using data to target or measure ads on Pinterest, you must follow our Ad Data Terms and, if applicable, our Lead Ad Terms. This applies to features such as our tag, audiences and app install campaigns.
+When using data to target or measure ads on Pinterest, you must follow our  and, if applicable, our . This applies to features such as our tag, audiences and app install campaigns.
 
 #### Follow all measurement and audience-targeting rules
 
 Anywhere you collect data used with a Pinterest ads service, you must disclose and get legally required consent from each individual for that data collection, sharing and use.
 
-If you use the Pinterest tag or send us mobile app activity, you must tell your website and app visitors that their information will be shared with third parties for online behavioural advertising, and that they can opt out of online behavioural advertising through their Pinterest personalisation settings, the AdChoices website optout.aboutads.info (if you use the Pinterest tag) or their mobile ad identifier settings (if you share app activity data with us).  
-  
-  
-  
-Don’t give us information that relates to sensitive categories – such as medical condition or ethnic origin – or that’s collected from a child-directed site or app, or from anyone who’s under 13 or the legal age of consent in your country (if higher). Only pass us user identifiers (such as Mobile Ad IDs or hashed emails) in designated fields and according to our documentation.
+If you use the Pinterest tag or send us mobile app activity, you must tell your website and app visitors that their information will be shared with third parties for online behavioural advertising, and that they can opt out of online behavioural advertising through their Pinterest , the AdChoices website (if you use the Pinterest tag) or their mobile ad identifier settings (if you share app activity data with us). Don’t give us information that relates to sensitive categories – such as medical condition or ethnic origin – or that’s collected from a child-directed site or app, or from anyone who’s under 13 or the legal age of consent in your country (if higher). Only pass us user identifiers (such as Mobile Ad IDs or hashed emails) in designated fields and according to our documentation.
 
 Do not send Pinterest customer lists that are based on user activity from an app or website on an iOS device. Do not send Pinterest information about any individual who has exercised an option to opt out of having such data used for targeted advertising purposes.
 
@@ -87,7 +83,7 @@ You can't:
 
 If you receive any data from Pinterest tied to a unique identifier (e.g. campaign reporting data linked to a mobile device ID), you can’t use it to market products or services, or for any purpose besides measuring Pinterest campaigns, and you must delete it no later than 6 months after receiving it.
 
-Advertisers using ad products that ask for user information have to follow all Advertising Guidelines.
+Advertisers using ad products that ask for user information have to follow all .
 
 Advertisers must have a legitimate business reason for collecting the data, respecting the data minimisation principle. Asking for home address and date of birth is allowed with restrictions.
 
@@ -113,7 +109,7 @@ In addition, advertisers must not reference or ask via the Pinterest ads service
 *   Relationship status
 *   Military status
 
-Advertisers should not collect personal data that is not covered in the Pinterest Privacy Policy. If you are not sure whether certain information is covered in the Privacy Policy, please email .
+Advertisers should not collect personal data that is not covered in the . If you are not sure whether certain information is covered in the Privacy Policy, please email .
 
 For Pinterest lead ads:
 
@@ -153,7 +149,7 @@ Advertisers must not ask for the following information via a lead ad:
 Be thoughtful with your editorial
 =================================
 
-To keep ads inspiring and actionable, we set high standards for the editorial quality of ads on Pinterest. For tips, check out our creative best practices and boards from The Studio.
+To keep ads inspiring and actionable, we set high standards for the editorial quality of ads on Pinterest. For tips, check out our creative and .
 
 #### Professional and neatly edited images
 
@@ -200,8 +196,7 @@ We don’t allow the advertising of:
 *   Products in the shape of certain body parts (genitals, bottoms or female breasts)
 *   Adult or pornographic videos, publications, live shows
 *   Sexual enhancement products
-*   Services or tools that facilitate casual sex, international matchmaking, or escort services
-*   Any AI or synthetic tools that generate explicit content, enable sexually explicit interactions or services, or simulate emotional relationships or dependency with virtual beings
+*   Services that provide casual sex, international matchmaking or escorts
 *   Implied sexual activity (clothed or unclothed)
 *   The objectification of a person in a sexual manner to sell a product or service
 
@@ -211,7 +206,7 @@ We also don't allow:
 *   Implied sexual activity (clothed or unclothed)
 *   Any focus on certain body parts (genitals, pubic hair, male or female buttocks and female breasts)
 
-You can advertise modelled clothing such as bathing suits and lingerie, as long as the products or creatives aren't adult-themed or overtly suggestive. We do not allow imagery featuring minors in underwear. Additionally, ads for dating apps, lingerie and swimwear cannot target minors.
+You can advertise modelled clothing such as swimwear and lingerie, as long as the products aren't adult-themed or overtly sexual. However, we don’t allow any imagery featuring minors in underwear and we don't allow imagery featuring minors in swimwear unless accompanied by adults in the image.
 
 ### Clickbait
 
@@ -236,7 +231,7 @@ We don’t allow the advertising of:
 
 ### Endangered species and live animals
 
-We don’t allow the advertising of live animals or products designed to inflict physical harm on animals in the name of training. We also don’t allow products made from tortoise shell, ivory, coral, crocodile skin, pangolin, tiger, polar bear or sea otter fur, and other endangered wildlife. This includes medicinal products made from rhinos, tigers or Asiatic black bears. For a full list of prohibited wildlife products, please visit our partner, the World Wildlife Fund.
+We don’t allow the advertising of live animals or products designed to inflict physical harm on animals in the name of training. We also don’t allow products made from tortoise shell, ivory, coral, crocodile skin, pangolin, tiger, polar bear or sea otter fur, and other endangered wildlife. This includes medicinal products made from rhinos, tigers or Asiatic black bears. For a full list of prohibited wildlife products, please visit our partner, the .
 
 ### Illegal products and services
 
@@ -292,7 +287,7 @@ We don't allow ads that promote the following products, services or business mod
 *   Predatory financial products
     *   Binary options
     *   Payday loans
-    *   All cryptocurrency products and services except those explicitly allowed in our Financial Products and Services Policy
+    *   All cryptocurrency products and services except those explicitly allowed in our
 *   Exploitative schemes
     *   Penny or bidding fee auctions
 *   Legal system exploitation
@@ -301,7 +296,7 @@ We don't allow ads that promote the following products, services or business mod
 
 In addition to the above, promotions must adhere to the following:
 
-*   Follow all Community Guidelines and Advertising Guidelines
+*   Follow all and
 *   Promotions cannot be sweepstakes or trade-in offers, or advertise discounts on free products
 *   Promotions/promo codes must be generally available to Pinners and must reflect the advertised promotion on the advertiser’s landing page and at checkout
 *   Discounts offered can’t be more than 90% off
@@ -355,11 +350,7 @@ Restricted content guidelines
 
 ### Alcohol
 
-We allow the advertising of alcohol, including beer, wine, spirits, liqueurs and alcohol memberships.  
-  
-  
-  
-In all cases, you're responsible for complying with applicable federal and local laws and regulatory guidelines, including age gating where necessary.
+We allow the advertising of alcohol, including beer, wine, spirits, liqueurs and alcohol memberships. In all cases, you're responsible for complying with applicable federal and local laws and regulatory guidelines, including age gating where necessary.
 
 Alcohol ads on Pinterest:
 
@@ -467,7 +458,9 @@ If your ad is shown in Albania, we don't allow:
 *   Baby food
 *   Baby bottles and pacifiers
 *   Supplements
-*   Condoms and Lubricants
+*   Condoms and Lubricants  
+      
+    
 *   Over-the-counter (OTC) medicines
 *   Brick-and-mortar pharmacies
 *   Online pharmacies
@@ -697,7 +690,9 @@ If your ad is shown in Canada, we allow the following with restrictions:
 *   Provincial gambling operators running ads promoting responsible gambling practices must secure prior permission from Pinterest and ensure the ad is lawful in the region, province or territory they wish to target
     *   Ads can only target Pinners aged 18 years or older
     *   Ads must not appeal to minors
-    *   Ads will only be eligible for certain Pinterest ad formats
+    *   Ads will only be eligible for certain Pinterest ad formats  
+          
+        
 
 **Chile**
 
@@ -1185,6 +1180,32 @@ If your ad is shown in Kazakhstan, we allow the following with restrictions:
 *   Over-the-counter (OTC) medicines
     *   Ads can only target Pinners aged 18 years or older
     *   must hold relevant authorisation/licence
+
+**Kyrgyzstan**
+
+If your ad is shown in Kyrgyzstan, we don't allow:
+
+*   Alcohol
+*   Baby formula, baby food, baby bottles and pacifiers
+*   Energy drinks
+*   Food supplements
+*   Financial services
+*   Over-the-counter (OTC) medicines
+*   Medical devices
+*   Condoms & lubricants
+*   Brick-and-mortar pharmacies
+*   Online pharmacies
+*   Telehealth
+*   Bricks-and-mortar casinos
+*   Healthcare services such as hospitals, clinics, dentists/dental technicians or doctors.
+*   Services providing mediation between living and deceased people or spirits, such as shamanism
+
+If your ad is shown in Kyrgyzstan, we allow the following with restrictions:
+
+*   Ads must be in either Kyrgyz or Russian.
+*   Lingerie
+    *   ads can only target Pinners 18 years or older
+    *   Must be culturally appropriate
 
 **Kuwait**
 
@@ -1900,7 +1921,7 @@ If your ad is shown in Vietnam, we allow the following with restrictions:
 
 **Trade sanctions**
 
-You can’t use Pinterest ads products if it would be prohibited by US sanctions. Our ad service currently isn’t available in:
+You can’t use Pinterest ads products if it would be prohibited by . Our ad service currently isn’t available in:
 
 *   Crimea
 *   Cuba
