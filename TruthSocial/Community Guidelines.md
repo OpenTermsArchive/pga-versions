@@ -5,11 +5,11 @@ Our Guidelines regulate your connection with and use of TRUTH Social, in additio
 
 Our objective is to offer all users with an inviting, nonpartisan "Big Tent" of ideas. Our objective has always been to provide a social platform in the spirit of the First Amendment to the United States Constitution, for free thinking and the ability to share ideas freely.
 
-Our preference is that the removal of users or user-provided content be kept to the absolute minimum. Our preference is to leave choices regarding what is seen and who is heard to each individual person. In no instance will TRUTH Social determine what content will be removed or filtered, or whose account will be eliminated, on the basis of the point of view shared within the content at issue. TRUTH Social\\'s policies are, to use a popular concept in First Amendment law, viewpoint-neutral and fully inclusive
+Our preference is that the removal of users or user-provided content be kept to the absolute minimum. Our preference is to leave choices regarding what is seen and who is heard to each individual person. In no instance will TRUTH Social determine what content will be removed or filtered, or whose account will be eliminated, on the basis of the point of view shared within the content at issue. TRUTH Social's policies are, to use a popular concept in First Amendment law, viewpoint-neutral and fully inclusive
 
 We do not marshal your feed; we do not pretend to be qualified to do so. Our team believes only you are qualified to monitor your feed, therefore we offer you the tools you need to do it on your own. TRUTH Social provides a variety of features and functions -- including the ability to mute or block other users, or to mute or block all comments containing terms of your choice -- and we encourage you to use these tools whenever you wish to control your content.
 
-At TRUTH Social, we\\'re committed to continuous improvement toward meeting our goals. Accordingly, these Guidelines are subject to modification or updating, unilaterally by TRUTH Social, at any time.
+At TRUTH Social, we're committed to continuous improvement toward meeting our goals. Accordingly, these Guidelines are subject to modification or updating, unilaterally by TRUTH Social, at any time.
 
 TRUTH #1
 --------
