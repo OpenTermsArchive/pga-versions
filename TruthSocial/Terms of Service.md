@@ -262,7 +262,7 @@ The following terms apply with respect to an App obtained from either the Apple 
 
 (5) you must comply with applicable third-party terms of agreement when using the App, e.g., if you have a VoIP application, then you must not be in violation of their wireless data service agreement when using the App;
 
-6) you acknowledge and agree that the App Distributors are third-party beneficiaries of these Terms of Service, and that each App Distributor will have the right (and will be deemed to have accepted the right) to enforce these Terms of Service against you as a third-party beneficiary thereof.
+6.  you acknowledge and agree that the App Distributors are third-party beneficiaries of these Terms of Service, and that each App Distributor will have the right (and will be deemed to have accepted the right) to enforce these Terms of Service against you as a third-party beneficiary thereof.
 
 12\. SOCIAL MEDIA
 -----------------
