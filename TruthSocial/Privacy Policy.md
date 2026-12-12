@@ -76,7 +76,6 @@ We may receive or collect Personal Data from you when you utilize the Website an
     
     Truth Social may collect Personal Data through the use of cookies or other tracking technologies. For complete information about our cookie policy, see Section E of this Privacy Policy.
     
-
 7.  Information that you post
     
     Our Website and Apps store content you post until you delete it. Additionally, Truth Social may store backup copies of content that you post through our Website and Apps for archival and data redundancy purposes.
@@ -100,8 +99,14 @@ We may use your User Registration Data, Account Information, Personal Data, as w
 *   To provide and improve the Website and Apps and to develop new products and services.
 *   To customize and personalize the advertising and other content we deliver to you both on the Website and Apps and on other services offered by our publishing partners. We use this information to provide you with relevant and interesting advertising and other content.
 *   To fulfill your requests for certain products and services, such as distributing electronic newsletters and enabling you to participate in surveys and public forums.
-*   To send you information that you requested or agreed to receive. To alert you to the latest developments and features on our Website and Apps and to notify you of administrative information, such as security or support and maintenance advisories.
-*   To invite you to participate in events or special promotions related to products we think you may like or in which you may be interested. To advertise and market to you, which includes sending promotional communications and advertisements.
+*   To send you information that you requested or agreed to receive.
+
+To alert you to the latest developments and features on our Website and Apps and to notify you of administrative information, such as security or support and maintenance advisories.
+
+*   To invite you to participate in events or special promotions related to products we think you may like or in which you may be interested.
+
+To advertise and market to you, which includes sending promotional communications and advertisements.
+
 *   To allow our business partners to offer you certain products, services or promotions.
 *   To transfer Personal Data in the event of a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding.
 *   To measure, analyze, and improve our services.
@@ -312,7 +317,9 @@ Only a Consumer, or a person registered with the California Secretary of State t
 
 *   Provide sufficient information that allows us to reasonably verify the Consumer is the person about whom we collected Personal Information or an authorized representative
 *   Describe the Consumer’s request with sufficient detail that allows us to properly understand, evaluate, and respond to it
-*   We cannot respond to a Consumer request or provide a Consumer with the required information if we cannot:
+
+We cannot respond to a Consumer request or provide a Consumer with the required information if we cannot:
+
 *   Verify a Consumer identity or authority to make the request; and,
 *   Confirm that the Personal Information relates to the requesting Consumer
 
