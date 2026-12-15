@@ -122,7 +122,7 @@ What are some things that may violate this policy?
 
 Note: Content that depicts violence but doesn't violate this policy (as described above) should be labeled Not Safe for Work (“NSFW”). Additionally, we may allow appropriately labelled graphic content that has public interest value, such as legitimate news reporting, historical documentation, or citizen journalism, provided it is not used to mock victims, celebrate violence, or promote a perpetrator’s message or ideology.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A post including violent imagery that encourages others to take action against an individual or a group.
 *   Creating a community that praises a mass shooter as a hero.
@@ -134,7 +134,7 @@ Note: Content that depicts violence but doesn't violate this policy (as describe
 *   A post sharing a meme or image meant to celebrate a known killer. 
 *   A community dedicated to so-called consensual non-consent ("CNC") sexual interactions.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A post discussing a war, with graphic images from the event correctly labeled as NSFW.
 *   A user expressing thoughts of self-harm in the context of seeking help in a support community.
@@ -323,7 +323,7 @@ What are some things that may violate this policy?
 
 Note: Information being available somewhere else does not automatically make it okay to post on Reddit if doing so could create a safety risk for someone. Limited exceptions may apply to public figures, such as sharing links to official, public-facing professional contact channels for a public official or company CEO. These exceptions do not permit sharing private information about them or their families, such as their minor children’s locations, private medical details, real-time location, or private contact information. Even when discussing public figures, do not invite or encourage harassment, harass anyone, or cheer on or upvote obvious vigilantism.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Posting a photo of someone else’s passport with personal details visible.
 *   Posting “u/example is my coworker, Jane Smith” without a clear indication of consent from the identified redditor.
@@ -333,7 +333,7 @@ Note: Information being available somewhere else does not automatically make it 
 *   Asking for screenshots of someone’s social media posts after they made their account private.
 *   Posting “this is where she lives” with a link to a page showing someone’s home address.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   Sharing your own public-facing business contact or personal website.
 *   Broadly discussing someone’s whereabouts (e.g., city, state) without identifying where they could currently be found.
@@ -428,7 +428,7 @@ What are some things that may violate this policy?
 
 Note: We enforce this policy against a range of harmful content and behaviors. Some of our prohibitions go above and beyond legally-defined requirements. However, in some cases, we do rely on contextual information or signals from the community to determine the inappropriate nature of the content or behaviors. We also recognize that child sexual exploitation and related topics may be discussed in the context of preventative education, news stories, or societal concern, and we may allow this discourse to happen as long as it does not violate the letter or spirit of the prohibitions listed above.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   An animation depicting a child in a sexual act.
 *   A comment rating the attractiveness or sexual maturity of a child in a school photo or dance video.
@@ -439,7 +439,7 @@ Note: We enforce this policy against a range of harmful content and behaviors. S
 *   “Grooming” of a minor by an adult, such as through chat messages that may include a combination of flattery, requests for personal information, or to meet in person.
 *   A profile or username advertising access to “young” content, or a megathread of links described as under-18 material.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   News reporting, court records, or documentary discussion of a child exploitation case, shared without exploitative imagery or sexualizing commentary.
 *   A survivor describing their own experience, or an adult recounting something that happened to them when they were underage.
@@ -473,7 +473,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -482,7 +482,7 @@ What are some of the criteria taken into consideration when determining violatio
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
