@@ -275,6 +275,10 @@ Creators and publishers can only monetize content consumed by their natural, aut
 
 Creators and publishers may lose the ability to monetize if their audience significantly consists of fake engagement, including, but not limited to, likes, follows, and views.
 
+**Avoid repetitive mass-posting**
+
+Creators and publishers sharing mass-produced content at a high-volume level may be ineligible or lose their eligibility to monetize. We define mass-produced content as repetitive content made to a template, formula or automated process, where the substance does not meaningfully require the creator’s individual creative, editorial or expert contribution. This policy applies regardless of the tools used — creators and publishers may use any tool available to them (including AI), provided the finished content still reflects their own creative vision and otherwise meets our policies.
+
 **Follow our Payment Terms**
 
 Monetizing Creators and publishers must comply with Instagram from Meta's rules for making and receiving payments.
