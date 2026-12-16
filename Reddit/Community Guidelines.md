@@ -76,7 +76,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -86,7 +86,7 @@ Note: Public figures may be subject to robust criticism and scrutiny related to 
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
@@ -122,7 +122,7 @@ What are some things that may violate this policy?
 
 Note: Content that depicts violence but doesn't violate this policy (as described above) should be labeled Not Safe for Work (“NSFW”). Additionally, we may allow appropriately labelled graphic content that has public interest value, such as legitimate news reporting, historical documentation, or citizen journalism, provided it is not used to mock victims, celebrate violence, or promote a perpetrator’s message or ideology.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A post including violent imagery that encourages others to take action against an individual or a group.
 *   Creating a community that praises a mass shooter as a hero.
@@ -134,7 +134,7 @@ Note: Content that depicts violence but doesn't violate this policy (as describe
 *   A post sharing a meme or image meant to celebrate a known killer. 
 *   A community dedicated to so-called consensual non-consent ("CNC") sexual interactions.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A post discussing a war, with graphic images from the event correctly labeled as NSFW.
 *   A user expressing thoughts of self-harm in the context of seeking help in a support community.
@@ -428,7 +428,7 @@ What are some things that may violate this policy?
 
 Note: We enforce this policy against a range of harmful content and behaviors. Some of our prohibitions go above and beyond legally-defined requirements. However, in some cases, we do rely on contextual information or signals from the community to determine the inappropriate nature of the content or behaviors. We also recognize that child sexual exploitation and related topics may be discussed in the context of preventative education, news stories, or societal concern, and we may allow this discourse to happen as long as it does not violate the letter or spirit of the prohibitions listed above.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   An animation depicting a child in a sexual act.
 *   A comment rating the attractiveness or sexual maturity of a child in a school photo or dance video.
@@ -439,7 +439,7 @@ Note: We enforce this policy against a range of harmful content and behaviors. S
 *   “Grooming” of a minor by an adult, such as through chat messages that may include a combination of flattery, requests for personal information, or to meet in person.
 *   A profile or username advertising access to “young” content, or a megathread of links described as under-18 material.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   News reporting, court records, or documentary discussion of a child exploitation case, shared without exploitative imagery or sexualizing commentary.
 *   A survivor describing their own experience, or an adult recounting something that happened to them when they were underage.
