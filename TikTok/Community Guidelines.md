@@ -172,23 +172,10 @@ YesNo
 
 - - -
 
-Youth Safety and Well-Being
-===========================
-
 Community Guidelines
 
-*   Overview
-*   Community Principles
-*   Youth Safety and Well-Being
-*   Safety and Civility
-*   Mental and Behavioral Health
-*   Sensitive and Mature Themes
-*   Integrity and Authenticity
-*   Regulated Goods, Services, and Commercial Activities
-*   Privacy and Security
-*   For You feed Eligibility Standards
-*   Accounts and Features
-*   Enforcement
+Youth Safety and Well-Being
+===========================
 
 Released August 25, 2026
 
@@ -225,10 +212,6 @@ We don’t allow content that could [harm young people](https://www.tiktok.com/s
 **Learn more** **at our [Teen Safety Center](https://www.tiktok.com/safety/en/tools-and-guides/teen-safety-center?lang=en) and [Guardian’s Guide](https://www.tiktok.com/safety/en/tools-and-guides/guardians-guide?lang=en).**
 
 * * *
-
-### Was it helpful?
-
-YesNo
 
 - - -
 
