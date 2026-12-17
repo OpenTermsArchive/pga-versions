@@ -316,7 +316,7 @@ If you ever come across suspected CSAM, [report](https://support.tiktok.com/en/s
 If you or someone you know has experienced abuse:
 
 *   **Call emergency services right away if someone is in immediate danger**
-*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault)**
+*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault-resources)**
 *   **If you think your intimate privacy has been violated on TikTok, report it to us [here](https://www.tiktok.com/legal/report/privacy?lang=en)**
 
 More information
@@ -332,7 +332,7 @@ We are committed to providing a space that embraces gender equity, supports heal
 If you or someone you know has experienced abuse:
 
 *   **Call emergency services if someone is in immediate danger**
-*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault?lang=en)**
+*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault-resources?lang=en)**
 *   **If you think your intimate privacy has been violated on TikTok, report it to us [here](https://www.tiktok.com/legal/report/privacy?lang=en)**
 
 More information
