@@ -121,7 +121,7 @@ Along with [optout.aboutads.info](https://optout.aboutads.info/?c=2&lang=EN), yo
 
 **Important:** To view or change web settings for your ‎\>x<‎ account, you'll need to log in to the web browser. Changing your ‎\>x<‎ settings in the web browser when you’re logged out will only affect behavior on that browser while you aren't logged in to ‎\>x<‎. Read our article on how to access your [personalization and data settings](https://help.x.com/en/personalization-data-settings) for more.
 
-The cookies you encounter depend on the features and functionality you use. The most commonly used cookies on ‎\>x<‎ services are described in this [chart](https://cdn.sanity.io/files/kjy2lb0k/production/7e858e112eba12cdc56315b5c2cb0315f04a3b02.pdf?dl=), which we update from time to time. Cookie lifespans are capped at 13 months in certain areas.
+The cookies you encounter depend on the features and functionality you use. The most commonly used cookies on ‎\>x<‎ services are described in this [chart](https://help.x.com/assets/cookie-description-list-en.pdf), which we update from time to time. Cookie lifespans are capped at 13 months in certain areas.
 
 | Name | Description | Controller | Learn More (Privacy Policy URL) | Web Domain |
 | --- | --- | --- | --- | --- |
