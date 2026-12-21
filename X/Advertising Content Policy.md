@@ -1140,6 +1140,19 @@ _Advertisers need to obtain a prior authorization from ‎\>x<‎ by getting [ce
     *   Blockchain games based on skill are permitted
     
 
+###### Prediction Markets
+
+rediction Markets are platforms or products that let users buy, sell, or trade real-money contracts whose payout depends on the outcome of a real-world event, such as politics or elections, economic and financial indicators, climate or weather, sports, entertainment, pop culture, or current affairs.  
+Unlike traditional sportsbooks, casinos, or lotteries, users trade event-outcome contracts whose price reflects the market’s implied probability of the event occurring, either directly on an exchange or through a brokerage or trading app offering access to those contracts.
+
+###### Prohibited
+
+*   Prediction markets advertising for binary options, pure games of chance, informational/signal/affiliate sites, unregulated offshore or “perps” venues that bypass the regulated event-contract structure is **prohibited**.
+
+###### Permitted with restrictions
+
+*   Prediction markets advertising is permitted in certain markets with restrictions. Advertisers need to obtain a prior authorization from X by getting [certified](https://ads.x.com/en/help?ref=BTC).
+
 ###### What other ‎\>x<‎ resources relate to this policy?
 
 [Housing, Lending, and Credit Opportunities Policy](https://business.x.com/en/business-and-advertising/housing-lending-and-employment-opportunities) (the US and Canada only)
