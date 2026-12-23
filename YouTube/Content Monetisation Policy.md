@@ -36,7 +36,7 @@ Our reviewers will check your channel and content against our policies. Since th
 *   Video metadata (including titles, thumbnails, and descriptions)
 *   Channel’s “About” section
 
-The above are just examples of content our reviewers may assess. Note that our reviewers can, and may check other parts of your channel to see whether it fully meets our policies.
+The above are just examples of content our reviewers may assess. Note that our reviewers can, and may check other parts of your channel to see whether it fully meets our policies. The review process for the YouTube Partner Program typically takes about one month, though high application volumes or the need for more in-depth evaluation can cause delays. During this time, avoid deleting videos or making major changes to your metadata or account settings. You can monitor your application status in the "Earn" tab of YouTube Studio.
 
 Follow the YouTube Community Guidelines
 ---------------------------------------
@@ -197,7 +197,7 @@ Creator integrity
 
 We expect creators in the YouTube Partner Program to be who they say they are and not misrepresent themselves by manipulating their on-platform activity or engaging in deceptive practices.
 
-This means creators should not [artificially inflate](https://support.google.com/youtube/answer/3399767) a channel’s engagement, such as views, subs, likes, watch time, and ad impressions. Similarly, creators should not encourage organic engagement on non-compliant content before deleting or obfuscating that content. Engaging in this type of behavior may result in removal from the YouTube Partner Program or termination of your channels. See our [program policies](https://support.google.com/adsense/answer/48182?ctx=checklist) for more info
+This means creators should not [artificially inflate](https://support.google.com/youtube/answer/3399767) a channel’s engagement, such as views, subs, likes, watch time, and ad impressions. Similarly, creators should not encourage organic engagement on non-compliant content before deleting or obfuscating that content. Engaging in this type of behavior may result in removal from the YouTube Partner Program or termination of your channels. See our [program policies](https://support.google.com/adsense/answer/48182) for more info
 
 Creators should also not mislead users or YouTube by participating in financially abusive behaviors, such as using our monetization features for illegal, fraudulent, or deceptive transactions. If you violate this policy, we may remove you from the YouTube Partner Program or terminate your channels.
 
@@ -224,6 +224,8 @@ We may withhold or adjust any of your earnings associated with violations of the
 
 For any such violations, we need some time to investigate whether the earnings need to be withheld, adjusted, or offset. This may result in payment delays of up to 90 days or until we’ve resolved any third-party rights disputes.
 
+Note that engagement metrics and revenue reporting also have standard processing times. YouTube Analytics reports generally finalize within 24–72 hours, while the "Earn" tab can take up to a week to update. Finalized revenue typically appears between the 7th and 12th of the following month, and may differ from estimates due to tax requirements or deductions for invalid traffic. For current activity, you can use the "Realtime" card in YouTube Analytics.
+
 Examples of violations where we might need to withhold or adjust your earnings include (but aren’t limited to) instances of:
 
 *   [Invalid traffic](https://support.google.com/youtube/answer/10285842) on your content
@@ -247,7 +249,7 @@ Violation of our YouTube channel monetization policies may result in monetizatio
 
 #### Data retention
 
-If your monetization agreement with YouTube is terminated, you still can request your YouTube Analytics data from the time you were in the program by contacting Creator Support.
+If your monetization agreement with YouTube is terminated, you still can request your YouTube Insights data from the time you were in the program by contacting Creator Support.
 
 For more information about suspensions, including troubleshooting tips and details about how to reapply to join the program, see: [Monetization is disabled for my channel](https://support.google.com/youtube/answer/1727191)
 
@@ -269,7 +271,7 @@ If you're in the [YouTube Partner Program](https://support.google.com/youtube/an
 Whether you're facing a specific problem or you want to find out how to get the most out of YouTube as a creator, we're here to help you:
 
 *   Optimize how you use YouTube
-*   Understand how to get the best out of our [Analytics tools](https://support.google.com/youtube/answer/14645915)
+*   Understand how to get the best out of our [Insights tools](https://support.google.com/youtube/answer/14645915)
 *   Get tips on technical or service aspects of YouTube
 *   Find out how to navigate policy and copyright guidelines
 *   Get answers on account and channel management questions
