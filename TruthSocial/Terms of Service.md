@@ -55,7 +55,7 @@ By using the Service, you represent and warrant that:
 
 (3) you have the legal capacity and you agree to comply with these Terms of Service;
 
-(4) you are not under the age of 18. The Service is intended for users who are at least 18 years of age. All users who are minors in the jurisdiction in which they reside (generally under the age of 18) must have the permission of, and be directly supervised by, their parent or guardian to use the Service. If you are a minor, you must have your parent or guardian read and agree to these Terms of Service prior to you using the Service;
+(4) you are not under the age of 18. The Service is intended for users who are at least 18 years of age.
 
 (5) not a minor in the jurisdiction in which you reside, or if a minor, you have received parental permission to use the Site, if applicable;
 
