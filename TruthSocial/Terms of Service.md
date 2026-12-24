@@ -22,7 +22,7 @@ The information provided on the Site and the Apps are not intended for distribut
 
 Accordingly, those persons who choose to access the Service from other locations do so on their own initiative and are solely responsible for compliance with local laws, if and to the extent local laws are applicable.
 
-The Service is intended for users who are at least 18 years of age. All users who are minors in the jurisdiction in which they reside (generally under the age of 18) must have the permission of, and be directly supervised by, their parent or guardian to use the Service. If you are a minor, you must have your parent or guardian read and agree to these Terms of Service prior to you using the Service.
+The Service is intended for users who are at least 18 years of age.
 
 2\. INTELLECTUAL PROPERTY RIGHTS
 --------------------------------
