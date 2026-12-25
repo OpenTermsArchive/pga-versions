@@ -866,7 +866,6 @@ Your merchandise and its descriptors must not include the following:
 *   _Adult or Sexually Explicit Content_. Examples include sexual merchandise, pornography, sexual services, and items displaying nudity or implied sexual acts.
 *   _Alcohol_. Examples include alcoholic beverages, alcohol-infused foods, and alcohol-branded merchandise.
 *   _Illegal and Regulated Goods and Services_. Examples include body branding devices, UV tanning devices, drugs, live animals, endangered animals, human remains, counterfeit luxury, replica, surveillance products, unauthorized ticket resale, used motor vehicles, airbags, catalytic converters, stolen, pirated digital, or unauthorized goods.
-*   _Employment, Business and Income Opportunities_. Examples include job postings, recruitment offers, multi-level marketing, affiliate schemes, paid surveys, casting calls.
 *   _Financial Instruments and Documents_. Examples include NFTs, cryptocurrency, gift cards, mortgages, and replicas of official documents like passports.
 *   _Fundraising and Donations_. Examples include crowdfunding campaigns, soliciting, or collecting donations.
 *   _Gambling_. Examples include lotto scratchers, fantasy sports, lotteries, raffles, casinos, poker and bingo games. Gambling-related items like playing cards, dice, etc. that can be used for purposes other than for games that result in the payment of money or prizes of value are permitted.
