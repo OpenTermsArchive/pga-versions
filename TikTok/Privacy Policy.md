@@ -1,6 +1,6 @@
 Privacy Policy
 
-This Privacy Policy goes into effect on January 14, 2027. To view the current policy, please click [here](https://www.tiktok.com/legal/privacy-policy-eea-archive).
+This Privacy Policy goes into effect on January 14, 2027. To view the current policy, please click [here](https://www.tiktok.com/legal/privacy-policy-row-archive).
 
 Last updated: _January 14, 2027_
 
@@ -45,7 +45,7 @@ We collect information to provide, personalise, and improve the Platform. The in
 
 **Inferred Information.** We infer information about you such as your age, gender, location, interests based on the information we have about you. We use inferences, for example, to keep the Platform safe, to show you relevant information, and, where permitted, to serve you personalised ads.
 
-**Cookies**. We and our partners use cookies and similar tracking technologies to operate and provide the Platform. For example, we use cookies to remember your language preferences, make sure you don’t see the same video more than once, and for security purposes. We also use these technologies for marketing purposes, to provide you with advertising on and off the Platform, and measure the effectiveness of ads and other content. To learn more about our use of cookies, please see our [Cookies Policy](https://www.tiktok.com/legal/tiktok-website-cookies-policy). We will obtain your consent to our use of cookies where required by law.
+**Cookies**. We and our partners use cookies and similar tracking technologies to operate and provide the Platform. For example, we use cookies to remember your language preferences, make sure you don’t see the same video more than once, and for security purposes. We also use these technologies for marketing purposes, to provide you with advertising on and off the Platform, and measure the effectiveness of ads and other content.
 
 ### **Information From Other Sources**
 
@@ -109,6 +109,8 @@ We share [Information You Provide](#info-you-provide), [Automatically Collected 
 
 If you have a public account, advertisers may also use search functionality to discover this information about you, including [Information You Provide](#info-you-provide) which mentions them or topics they are interested in. You can learn about account types and privacy settings [here](https://support.tiktok.com/account-and-privacy/account-privacy-settings).
 
+We share certain categories of [Automatically Collected Information](#auto-collect-info) and [Information From Other Sources](#info-from-other) with advertisers and advertising partners (including advertising networks) to enable them to bid on ad opportunities where permitted under applicable law.
+
 ### **Measurement and Marketing Vendors**
 
 **Measurement Vendors.** Where we show you ads, we share [Information You Provide](#info-you-provide), [Technical Information](#tech-info) and [Usage Information](#usage-info) with third-party measurement providers who create aggregate reports that help us measure advertising served on the Platform and help our advertisers understand their effectiveness and their audience.
@@ -153,186 +155,17 @@ To support our global operations:
 
 These entities commit to processing information in compliance with applicable privacy laws and to implementing appropriate security measures to protect your information.
 
-When we transfer your information outside of the EEA, the UK, or Switzerland, we ensure it benefits from an adequate level of data protection by relying on:
-
-*   Adequacy decisions. These are decisions from the [European Commission](https://ec.europa.eu/info/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) (or equivalent decisions under other laws) where they recognise that a country offers an adequate level of data protection. We transfer your information as described in “What Information We Collect" to some countries with adequacy decisions; or
-*   Derogations. In the absence of an adequacy decision, we rely on derogations to transfer Purchase Information as described in “What Information We Collect" to sellers and transaction fulfilment providers in countries without an adequacy decision when necessary to provide shopping features to facilitate the purchase and delivery of products, goods and services, or to process your orders; or
-*   Standard contractual clauses. The European Commission has approved [contractual clauses](https://commission.europa.eu/document/download/e60b1cd4-d802-44d5-9cac-ddd3c943a5ef_en?filename=1_en_annexe_acte_autonome_cp_part1_v5_0.pdf) that allow companies in the EEA to transfer data outside the EEA. These (and their approved equivalents for the UK and Switzerland) are called standard contractual clauses. We rely on standard contractual clauses to transfer information as described in “What Information We Collect” to certain entities in our Corporate Group and third parties in countries without an adequacy decision.
-
-### Storage and Limited Remote Access within our Corporate Group
-
-**Storage**
-
-We provide our Corporate Group entities located in the EEA, Thailand, United States, Malaysia and Singapore with the information described in “What Information We Collect” under standard contractual clauses so that they can store it for us on secure servers.
-
-**Limited Remote Access**
-
-Adequacy decisions. Certain entities in our Corporate Group located in Canada**,** Brazil**,** UK**,** [Israel](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011D0061)**,** [Japan](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2019.076.01.0001.01.ENG&toc=OJ:L:2019:076:TOC) and [South Korea](https://ec.europa.eu/info/files/decision-adequate-protection-personal-data-republic-korea-annexes_en) are granted limited remote access to information described in “[What Information We Collect](#info-collected)” to provide important functions. We rely on the European Commission [adequacy decisions](https://ec.europa.eu/info/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) (or equivalent decisions under other laws) to grant these entities remote access.
-
-Standard contractual clauses. Certain entities in our Corporate Group located in countries without an adequacy decision are granted, under standard contractual clauses, limited remote access to information described in “[What Information We Collect](#info-collected)” to provide important functions. These entities are located in Australia, China, Malaysia, Philippines, Singapore, and the United States.
-
-For a copy of these adequacy decisions or standard contractual clauses, please contact us via the details provided in the “[Contact us](#contact-us)” section below.
-
 **Our Legal Bases and How We Process Your Information**
 -------------------------------------------------------
 
-We only use your information when we have a valid legal reason or “legal basis” to do so. Depending on how and why we process your information, we will rely on different legal basis.
-
-Below we explain each legal basis we rely on, the types of information involved, and the specific rights you have in each case. For more information on how to exercise your rights, check out the “[Your Rights and Choices](#your-rights)” section below.
-
-### **Contractual Necessity**
-
-If you have the legal capacity to enter into an enforceable contract, we use [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other) to perform the contract you enter into (our Terms of Service) for the purposes explained below.
-
-When we use your information to fulfil our contract with you, you have the right to download a copy of it and transfer it to another service.
-
-*   **Provide and administer the Platform.** We use your information to allow you to access and use the Platform, including to create, share, search, and consume content, interact with others, utilise social features, and provide you with products and services you purchase. We also use the information we have to administer the Platform, such as to communicate with you on service related matters, provide you with updates and support regarding any purchase you make on or through the Platform, and respond to and process your queries, claims or disputes.
-*   **Personalise features and content.** We use your information to show you content and suggest accounts that we think you would be interested in and personalise features such as the "For You" and other feeds (see [here](https://support.tiktok.com/using-tiktok/exploring-videos/for-you) for more information).
-*   **Process product orders and deliveries.** We use your information to process orders, such as to facilitate the purchase and delivery of products, and communicate with you about your orders. This includes sharing [Purchase Information](#purchase-info) with sellers, payment and transaction fulfilment providers, and other service providers.
-*   **Enforce our Terms of Service, Community Guidelines, or policies.** We use your information to enforce our Terms of Service, Community Guidelines, and policies (including through automated means and human moderation). This may include age restricting or removing content, maintaining our For You feed eligibility standards, or suspending or banning your account if we determine that you are violating our Terms of Service or Community Guidelines.
-
-### **Legitimate Interests**
-
-We use your information where this is necessary to achieve our legitimate interests or the legitimate interests of third parties provided these interests are not outweighed by your interests or fundamental rights and freedoms.
-
-When we use your information on the basis that it is necessary for legitimate interests, you can object to, and request restriction of, such usage.
-
-We rely on legitimate interests when we use your information to:
-
-**Enable users to create content with interactive features**. Interactive features, like Duet and Stitch, enable other users to include your content in their content (if you allow this in your settings).
-
-*   **Legitimate Interest relied upon**: To provide users with tools to inspire creativity, collaboration, and enjoyment, and to create opportunities for users to reach new audiences.
-*   **Information used**: [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info).
-
-**Suggest your account to others**. We may suggest your account or content to others, for example when a user chooses to sync their contacts with the Platform or to advertisers for potential collaboration opportunities.
-
-*   **Legitimate Interest relied upon**: To enable users to quickly and efficiently find and connect with other users and to help advertisers connect with users where there are opportunities for collaboration.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Provide all users with generic advertising**. We show all users generic ads, including those who have chosen not to receive personalised ads.
-
-*   **Legitimate Interest relied upon**: We show generic ads to keep the Platform free of charge. We use limited information, such as your country or language, to make sure you see ads in a language you understand and advertisers can reach the right general audience. Click [here](https://www.tiktok.com/privacy/ads-and-your-data/) to learn more.
-*   **Information used**: [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info).
-
-**Provide measurement and analytics services**. We use your information to provide measurement and analytics services to our creators, sellers and advertisers.
-
-*   **Legitimate Interest relied upon**: To show creators, sellers and advertisers how their ads and content performed and how the audience interacted with their ads and content. We also use this information to enable sellers and advertisers find creators for collaboration opportunities. This is so that they can make informed decisions (such as what kinds of ad campaigns they may want to run, the type of audience they want to reach and the types of content that users enjoy the most) and understand customer engagement. This helps keep the advertising and other content we show users relevant and entertaining, and keeps the Platform free for all users.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Ensure the safety and well-being of our community**. We use your information to ensure the safety and well-being of our community, including by reviewing [User Content](#user-content), Inferred Information, (and if permitted under applicable law, [Messages](#message) and associated metadata) for breaches of our Terms of Service, Community Guidelines, and other policies. We also infer your age range, and in certain circumstances, we may ask you to provide additional information to confirm your age.
-
-*   **Legitimate Interest relied upon**: To keep our community safe, review compliance with our Community Guidelines, and identify misuse of the Platform.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Ensure the security and stability of the Platform**. We use your information to ensure the stability and security of the Platform, including by identifying and combating technical or security issues (such as technical bugs, and detecting abuse, fraud, spam, and illegal activity).
-
-*   **Legitimate Interest relied upon**: To ensure the ongoing stability and security of the Platform and to ensure it is continuously available and functioning.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Review, improve, promote, and develop the Platform**. We use the information that we have to promote and develop our Platform, including to:
-
-*   develop, test, train and improve new features and our technology, such as our machine learning models and algorithms.
-*   promote the use of the Platform, popular topics, and emerging trends, and offer certain personalised features.
-*   review messages you exchange with customer support to improve our supporting technologies and to assess customer satisfaction levels.
-
-*   **Legitimate Interest relied upon**: To improve, promote, and develop the Platform in an informed way.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Facilitate independent research.** We share your information with independent researchers to facilitate research that meets certain criteria, including where such researchers have demonstrable experience and expertise in their area. Click [here](https://developers.tiktok.com/doc/about-research-api/) to learn more.
-
-*   **Legitimate Interest relied upon**: To facilitate independent research that aims to develop society’s collective knowledge, including in the areas of misinformation and disinformation, violence, cybercrime, and social trends.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info)**.**
-
-**Share your information with third parties**. We share your information with third party tools and services integrated into our Platform, such as when you log in with another app or use an embedded feature.
-
-*   **Legitimate Interest relied upon**: To optimise your experience, allow your content to be shared on other platforms, enable third parties to authenticate users, and to fulfil our commercial agreements.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Protect the Platform and defend legal rights.** We may use your information in connection with preparing for, taking and defending actual or anticipated legal claims or proceedings (including investigating any potential claims we may have or be aware of).
-
-*   **Legitimate Interest relied upon**: to protect the Platform and defend the legal rights and commercial interests of us, our Corporate Group, our users and the public.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**Marketing communications**. You may receive marketing messages about the Platform and third party products we think you will like. Where required, we will obtain your consent to send you such communications.
-
-*   **Legitimate Interest relied upon**: To promote the Platform and third party products and services.
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other).
-
-**If you are under the age of majority (under 18 in most relevant countries), with a limited ability to enter into an enforceable contract only, where we may be unable to process your information on the grounds of contractual necessity, we rely on legitimate interests and use [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other) to:**
-
-**Provide and administer the Platform.**
-
-We use your information to allow you to access and use the Platform, including to create, share, search, and consume content, interact with others, utilise social features, and provide you with products and services you purchase. We also use the information we have to administer the Platform, such as to communicate with you on service related matters, provide you with updates and support regarding any purchase you make on or through the Platform, and respond to and process your queries, claims or disputes.
-
-*   **Legitimate Interests relied upon**: To provide, support, and maintain products and features that enable users who can’t enter into an enforceable contract with us to communicate, discover, and engage with content and express themselves. We also rely on the legitimate interest of our users in being able to access the Platform in an easy and intuitive manner. To share meaningful updates with our users who can’t enter into an enforceable contract with us about service-related matters, and process their queries, claims and disputes.
-
-**Personalise features and content.** We use your information to personalise certain features and content on the Platform, such as providing your “For You” and other feeds, which shows you videos that we think you would be interested in (see [here](https://support.tiktok.com/using-tiktok/exploring-videos/for-you) for more information) and by suggesting accounts to you.
-
-*   **Legitimate Interests relied upon**: To provide, support, and maintain products and features that enable users who can’t enter into an enforceable contract with us to communicate, discover, create and engage with content and users relevant to their interests. We also rely on the legitimate interest of our users who can’t enter into an enforceable contract with us in being able to access the Platform and content relevant to their interests.
-
-**Enforce our Terms, Guidelines, or policies.** We use your information to enforce our Terms, Guidelines, and policies (including through automated means and human moderation). This may include age restricting or removing content, maintaining our For You feed eligibility standards, or suspending or banning your account if we determine that you are violating our Terms or Guidelines.
-
-*   **Legitimate Interests relied upon**: To keep the Platform free of harmful or inappropriate content, to investigate suspicious activity or breaches of our Terms, Guidelines, or policies and to protect the safety of users who can’t enter into an enforceable contract with us, including to prevent exploitation or other harm to which such individuals may be particularly vulnerable. It is also in the legitimate interests of our users who can’t enter into an enforceable contract with us, and the public at large, to prevent bad experiences and promote safety, integrity and security.
-
-### **Your Consent**
-
-We ask for your consent to access or use your information for specific purposes. When we use your information based on your consent, you can withdraw your consent through your device permissions or in app settings at any time. However, this will not affect the lawfulness of processing your information based on your consent prior to its withdrawal.
-
-You also have the right to port information you have provided to us that we use based on your consent.
-
-**Personalised advertising**.
-
-*   With your consent, we serve you personalised ads on the Platform based on your activity on and off the Platform. Click [here](https://www.tiktok.com/privacy/ads-and-your-data/) to learn more. Also, with your consent and in regions where it is available, we use certain information associated with your TikTok user account to personalise ads served via our advertising network. For more information see the [TikTok Ad Network Privacy Policy](https://www.tiktok.com/legal/tiktok-ad-network-privacy-policy). You can withdraw your consent for personalised ads related settings by following these [instructions](https://support.tiktok.com/account-and-privacy/personalized-ads-and-data/personalization-and-data).
-*   **Information used**: [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other) for this purpose.
-
-**Retain your payment card information.** With your consent, we store your payment card information to facilitate future transactions through our Platform.
-
-*   **Information used:** [Information You Provide](#info-you-provide)
-
-**Sellers’ marketing communications.** With your consent, we facilitate the sending of marketing communications to you by sellers on our Platform and/or share your email address with sellers for the purpose of sending marketing communications to you.
-
-*   **Information used:** [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info),
-
-**Device permissions.** We collect information that you allow us to receive through your device-based settings (such as access to your camera, photos and location services) which we use for subsequent purposes as described in this Privacy Policy.
-
-*   **Information used:** [Information You Provide](#info-you-provide), [Automatically Collected Information](#auto-collect-info), and [Information From Other Sources](#info-from-other)
-
-### **Compliance with a legal obligation**
-
-We may use your information including your [Account Information](#account-info) or [User Content](#user-content) where it is necessary to comply with a legal obligation. This includes situations where we have obligations to communicate with you, take measures to ensure the safety of our users, or comply with a valid legal request such as an order or disclosure request from regulators, law enforcement agencies or courts. We generally use [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info), although it depends on the specific situation.
-
-### **To perform a task in the public interest**
-
-We may use your information where it is necessary to perform a task in the public interest, including undertaking research, preventing and detecting crime, safeguarding children and promoting public safety, security, and integrity as laid down by applicable law. We generally use [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info), although it depends on the specific situation.
-
-When we use your information on the basis that it is necessary for a task carried out in the public interest, you have the right to object to, and seek restriction of, our usage.
-
-### **To protect someone's vital interests**
-
-We may use your information where it is necessary to protect your or someone else's life, physical integrity, or safety. This could include scanning [Messages](#message) and associated metadata where permitted by law. Click [here](https://support.tiktok.com/account-and-privacy/account-privacy-settings/direct-message) to learn more. This could also include providing law enforcement agencies or emergency services with information in urgent situations to protect health or life. We generally provide [Information You Provide](#info-you-provide) and [Automatically Collected Information](#auto-collect-info), although it depends on the specific situation.
+We collect, use, and share personal data under the lawful basis pursuant to applicable laws. Where applicable to your jurisdiction, these include (i) performance of contract; (ii) compliance with legal obligations (iii) consent you may have provided to us (iv) legitimate interests, (v) the performance of a task in public interest; and/or (vi) to protect vital interests.
 
 **Your Rights & Choices**
 -------------------------
 
-You're in control of your information. TikTok gives you a variety of ways to manage your privacy, from in-app settings that control who can view your videos, message you, or comment on your content, to tools that let you access, download, or delete your data. Some of these rights are available to you generally, while others apply only in certain circumstances and may be subject to limited exceptions.
+You're in control of your information. TikTok gives you a variety of ways to manage your privacy, from in-app settings that control who can view your videos, message you, or comment on your content, to tools that let you access, download, or delete your data. You can unsubscribe from our marketing emails at any time by clicking the “unsubscribe” link included at the bottom of each email we send and you can also adjust your preferences regarding certain types of personalized advertising by using the Ads tools in Settings . You may also have additional rights under applicable privacy laws — such as the right to correct, port, restrict, or object to the processing of your information, depending on where you live. Some of these rights are available to you generally, while others apply only in certain circumstances and may be subject to limited exceptions. You can exercise many of these rights directly through your account settings or by contacting us through our [privacy webform](https://www.tiktok.com/legal/report/privacy). For more information about managing your account and privacy settings, please visit our Account and Privacy Settings page at [https://support.tiktok.com/en/account-and-privacy](https://support.tiktok.com/account-and-privacy).
 
-**Access your information.** You can ask us to confirm what information we process about you and to receive a copy of it. You can also access your information that is available to other users in the "**Me**" tab on your account or download a copy of your data using the “**Download your data**” tool. [Learn more](https://www.tiktok.com/support/faq_detail?id=7543597460594285112&category=web_account).
-
-**Delete your information.** You can delete your content or your account through your in-app settings. [Learn more](https://www.tiktok.com/support/faq_detail?id=7543538137965058566). Where you may require our help, you can request the deletion of a particular piece of content using the in-app reporting feature (more information is available [here](https://support.tiktok.com/safety-hc/report-a-problem))
-
-**Rectify your information.** Where your information isn't accurate, you can change it through in-app settings - or ask us to correct it.
-
-**Port your information.** Where we rely on contractual necessity or consent, you can receive your information in a structured, machine-readable format and share it with a third party. You can do this through "Download your data" or via TikTok's Data Portability API. [Learn more.](https://www.tiktok.com/support/faq_detail?id=7543597460594285112&category=web_account)
-
-**Object to the processing of your information**. You can object to our processing of your information where we rely on legitimate interests, public interest, or scientific/historical research. We'll stop unless we have compelling grounds to continue or need it for legal claims. [Learn more](https://www.tiktok.com/legal/right-to-object).
-
-**Restrict the processing of your information**. You can ask us to restrict the processing of your information where you're challenging its accuracy, where it has been unlawfully processed but you oppose its deletion, where you need it retained for a legal claim, or where you've objected to processing and are awaiting the outcome.
-
-To exercise any of the above rights, please contact us through our [webform](https://www.tiktok.com/legal/report/privacy). We may need to verify your identity first. If you're not satisfied with our response, you can contact us or lodge a complaint with the Irish Data Protection Commission or your local supervisory authority. TikTok Ireland will be responsible for responding to your request within the relevant periods provided by law. If necessary to resolve your request, TikTok Ireland will liaise with TikTok UK.
-
-**Your choice regarding the use of information across different services.**
-
-_If you are a user in the EU, we offer you the choice of whether to combine and cross-use your TikTok activity data with our affiliated services, like TikTok Shop, where legally required. [Learn more](https://www.tiktok.com/legal/tiktok-shop-dma)_.
+You can manage or disable cookies through your browser settings. Because each browser is different, check your browser's instructions for details. If you use our mobile app, you may need to manage certain tracking choices through your device settings or app permissions instead. Your cookie choices apply only to the browser or device where you make them, so you may need to set them separately on each browser or device. If you disable cookies, some features of the Platform may not function properly.
 
 **Data Security & Retention**
 -----------------------------
@@ -340,17 +173,6 @@ _If you are a user in the EU, we offer you the choice of whether to combine and 
 We built security into the Platform to protect your information. We maintain appropriate technical, administrative, and physical security measures that are designed to protect your information from unauthorised access, theft, disclosure, modification, or loss. These measures are regularly reviewed and take into account the risks to your rights and freedoms. While we use measures such as encryption, no internet transmission is completely secure.
 
 We retain your information for as long as necessary to provide the Platform and for the purposes set out in this Privacy Policy, including to comply with legal obligations, protect our legitimate business interests (such as improving the Platform and enhancing its safety and security), and for the exercise or defence of legal claims. Retention periods may vary depending on the law in your jurisdiction, the type of information and how we use it. For example, we keep your [Account Information](#account-info), [User Content](#user-content), and [Messages](#message) for as long as you have an account and if you violate our Terms of Service, Community Guidelines, or other policies, we may remove your information from public view immediately but retain it as necessary to process the violation.
-
-**Information relating to children and teens**
-----------------------------------------------
-
-You must be at least 13 years old to use the Platform. In certain cases this age may be higher due to local regulatory requirements. If you believe that there is a user who is below this minimum age, please contact us using this [webform](https://support.tiktok.com/safety-hc/report-a-problem/report-underage-accounts-on-tiktok).
-
-To provide users younger than 18 with an age-appropriate experience, certain features are not available. Further details are available in our [Help Centre](https://support.tiktok.com/account-and-privacy/account-privacy-settings/privacy-and-safety-settings-for-users-under-age-18).
-
-Where applicable under the laws of your country or region, if you are under the local age of majority or digital consent (typically between 13 and 21 years of age), you may only access or use the Platform, and submit personal information to us, with the explicit consent and under the supervision of your parent or legal guardian; otherwise, you must cease accessing the Platform immediately.
-
-If you are a parent or guardian, our [Guardian's Guide](https://www.tiktok.com/safety/guardians-guide/) contains information and resources to help you understand the Platform and the tools and controls you can use.
 
 **Privacy Policy update**
 -------------------------
@@ -361,8 +183,6 @@ We may amend or update this Privacy Policy from time to time. We will notify you
 -----------
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us at: [https://www.tiktok.com/legal/report/privacy](https://www.tiktok.com/legal/report/privacy). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
-
-_Data Protection Officer (DPO)._ If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
 
 **Data Controller(s)**:
 
