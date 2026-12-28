@@ -1866,6 +1866,7 @@ Advertisements for licensed over-the-counter (“OTC”) medications are permitt
 *   Promotion of cosmetic procedures including medical and dental services are permitted if the advertiser holds the necessary license(s) issued by the Ministry of Health and Welfare ("MOHW") and are required to undergo a mandatory prior review by a review committee established by the relevant industry association (e.g., the Korean Medical Association).
 *   Aggregator websites / apps promoting cosmetic procedures are permitted with restrictions.
 *   Promoting sanitary aids and cosmetics is permitted with restrictions.
+*   Promotion of medical devices is permitted in South Korea provided the advertiser holds the necessary license(s).
 
 ###### Spain
 
