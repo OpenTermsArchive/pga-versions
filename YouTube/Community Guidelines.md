@@ -1622,7 +1622,7 @@ Please remember these are just some examples, and don't post content if you thin
 Age-restricted content
 ----------------------
 
-Sometimes content doesn't violate our policies, but it may not be appropriate for viewers under 18.
+Sometimes content doesn't violate our policies, but it may not be appropriate for viewers under 18. 
 
 Examples of age-restricted content
 ----------------------------------
