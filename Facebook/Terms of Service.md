@@ -253,7 +253,7 @@ Return to top
 *   : These Terms apply if you have a subscription for no ads.
 *   : These terms apply when you use self-serve advertising interfaces to create, submit, or deliver advertising or other commercial or sponsored activity or content.
 *   : These guidelines apply if you create or administer a Facebook Page, group, or event, or if you use Facebook to communicate or administer a promotion.
-*   : These terms apply to the use of the set of APIs, SDKs, tools, plugins, code, technology, content, and services that enables others to develop functionality, retrieve data from MetaProducts, or provide data to us.
+*   : These terms apply to the use of the set of APIs, SDKs, tools, plugins, code, technology, content, and services that enables others to develop functionality, retrieve data from Meta Products, or provide data to us.
 *   : These terms apply to developers of applications that use Facebook Payments.
 *   [Meta Brand Resources](https://about.meta.com/brand/resources/?entry_point=POLICY_SECTION%3Asection_5): These guidelines outline the policies that apply to use of Meta trademarks, logos, and screenshots.
 *   Recommendations Guidelines: The and outline our standards for recommending and not recommending content.
