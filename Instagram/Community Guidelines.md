@@ -941,7 +941,7 @@ Content that:
     
 *   Attempts to buy, sell, gift, exchange, transfer, coordinate, speaks positively about, encourages the use of or provides access to 3D printing or computer-aided manufacturing instructions for firearms or firearms parts regardless of context or poster.
     
-*   Attempts to buy, sell, trade, donate, gift, asks for or admits ownership machine gun conversion devices.
+*   Attempts to buy, sell, trade, donate, gift, asks for or admits ownership machine gun conversion devices and weaponized drones.
     
 
 For the following content, we restrict visibility to adults 21 years of age and older:
@@ -2141,9 +2141,9 @@ Note: This policy does not apply to individuals who are part of designated organ
         
     *   Attacks through derogatory terms related to sexual activity (for example: whore, slut).
         
-    *   Claims that a violent tragedy did not occur.
+    *   Claims that a violating violent event did not occur.
         
-    *   Claims that individuals are lying about being a victim of a violent tragedy or terrorist attack, including claims that they are:
+    *   Claims that individuals are lying about being a victim of a violating violent event, including claims that they are:
         
         *   Acting or pretending to be a victim of a specific event, or
             
